@@ -11,12 +11,12 @@
       "use_speaker_boost": true
     },
     "por_linea": {
-      "L01": {"nombre": "Ted - Warm, Reflective Narrator", "voice_id": "HRZ6pqnQAMQQtVJ5Hm1E", "estado": "propuesta"},
-      "L02": {"nombre": "James - Warm American Audiobook Narrator", "voice_id": "fmw7mkozgSaRNelICZS5", "estado": "propuesta"},
-      "L03": {"nombre": "Janine - Relaxed", "voice_id": "nBOeY06yTDJ9DWjmVNCw", "estado": "propuesta"},
-      "L04": {"nombre": "Daniel - Warm, Calm Meditation Guide", "voice_id": "OXPdlAN5VVnIIFF93wAw", "estado": "propuesta"},
-      "L05": {"nombre": "Emily E - Soft Female Storytelling", "voice_id": "shxiT2u2pmW8clQB3bvD", "estado": "propuesta"},
-      "L06": {"nombre": "Simone - Calm, Warm Narrator", "voice_id": "UrHwYe995WqRWGlA4spv", "estado": "propuesta"}
+      "L01": {"nombre": "Ted - Warm, Reflective Narrator", "voice_id": "HRZ6pqnQAMQQtVJ5Hm1E", "estado": "confirmada"},
+      "L02": {"nombre": "James - Warm American Audiobook Narrator", "voice_id": "fmw7mkozgSaRNelICZS5", "estado": "confirmada"},
+      "L03": {"nombre": "Janine - Relaxed", "voice_id": "nBOeY06yTDJ9DWjmVNCw", "estado": "confirmada"},
+      "L04": {"nombre": "Daniel - Warm, Calm Meditation Guide", "voice_id": "OXPdlAN5VVnIIFF93wAw", "estado": "confirmada"},
+      "L05": {"nombre": "Emily E - Soft Female Storytelling", "voice_id": "shxiT2u2pmW8clQB3bvD", "estado": "confirmada"},
+      "L06": {"nombre": "Simone - Calm, Warm Narrator", "voice_id": "UrHwYe995WqRWGlA4spv", "estado": "confirmada"}
     }
   },
   "montaje": {

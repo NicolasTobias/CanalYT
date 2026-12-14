@@ -37,12 +37,12 @@ Vídeos **emocionales, ligeros y para ver varias veces**: 3-6 minutos en la mayo
 | Nombre del canal | Mongrid (canal existente de nico; no se cambia) |
 | Idioma del contenido | Inglés de EEUU |
 | Horario de publicación | Lunes, miércoles y viernes, 7 p. m. hora del Este (punto de partida, ajustar con los datos) |
-| Voz L01 Estoicismo | *propuesta:* Ted (`HRZ6pqnQAMQQtVJ5Hm1E`) |
-| Voz L02 Filosofía del consuelo | *propuesta:* James (`fmw7mkozgSaRNelICZS5`) |
-| Voz L03 Cartas al cuidador | *propuesta:* Janine (`nBOeY06yTDJ9DWjmVNCw`) |
-| Voz L04 Audios guiados | *propuesta:* Daniel (`OXPdlAN5VVnIIFF93wAw`) |
-| Voz L05 Historias | *propuesta:* Emily E (`shxiT2u2pmW8clQB3bvD`) |
-| Voz L06 Psicología práctica | *propuesta:* Simone (`UrHwYe995WqRWGlA4spv`) |
+| Voz L01 Sabiduría antigua | Ted (`HRZ6pqnQAMQQtVJ5Hm1E`) |
+| Voz L02 Consuelo | James (`fmw7mkozgSaRNelICZS5`) |
+| Voz L03 Cartas para ti | Janine (`nBOeY06yTDJ9DWjmVNCw`) |
+| Voz L04 Rituales y audios guiados | Daniel (`OXPdlAN5VVnIIFF93wAw`) |
+| Voz L05 Parábolas e historias | Emily E (`shxiT2u2pmW8clQB3bvD`) |
+| Voz L06 Pequeñas prácticas | Simone (`UrHwYe995WqRWGlA4spv`) |
 | Config. para los scripts | [config.json](config.json) (voces, modelo, ajustes de montaje). Si cambias una voz aquí, cámbiala también allí. |
 | Imagen ancla de estilo (Midjourney `--sref`) | *pendiente: URL de la imagen ancla* |
 | Enlace Ko-fi | *pendiente* |
