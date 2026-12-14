@@ -1,11 +1,17 @@
-# Los archivos de audio, imagen y vídeo se quedan en local (pesan mucho).
-# En git solo van los .md que describen cada etapa.
-*.mp3
+# Audio, imagen y vídeo pesan mucho. En git solo van:
+# - los clips de voz finales (04-voz/output/<id>/Enn.mp3 + Enn.json), unos 7 MB por vídeo
+# - las imágenes en JPG (05-visuales/output/<id>/Enn.jpg), unos 10 MB por vídeo
+# Así el montaje automático de GitHub Actions las encuentra. El vídeo final no se sube:
+# se descarga del resultado de la ejecución de Actions.
 *.wav
 *.m4a
 *.png
-*.jpg
 *.jpeg
 *.webp
 *.mp4
 *.mov
+*.mp3
+*.jpg
+!04-voz/output/**/*.mp3
+!05-visuales/output/**/*.jpg
+!_referencias/musica/*.mp3

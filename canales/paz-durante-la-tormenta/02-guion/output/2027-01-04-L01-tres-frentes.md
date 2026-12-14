@@ -1,134 +1,141 @@
 ---
-titulo: No estás cansado de cuidar, estás peleando en tres frentes
-linea: 01 Estoicismo
-modelo: Los tres conflictos
-estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
-duracion_objetivo: 10 min
-fecha_publicacion: 2027-01-04 (propuesta)
-pregunta_origen: "No puedo con todo" (queja frecuente de cuidadores; confirmar con comentarios reales)
-fuentes: Epicteto, Enquiridión, cap. 1 (distinción entre lo que depende de nosotros y lo que no)
-voz: ElevenLabs (voz del canal)
-etiqueta_sintetico: no
+title: You're Not Tired of Caregiving. You're Fighting on Three Fronts.
+line: 01 Stoicism
+model: The three conflicts
+status: escenas   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
+language: en-US (adapted from the Spanish draft, Dec 2026)
+target_length: 7-10 min
+publish_date: 2027-01-04 (proposed)
+source_question: "I can't handle all of this" (a common caregiver complaint; confirm with real comments)
+sources: Epictetus, Enchiridion, ch. 1 (what is up to us and what is not)
+voice: ElevenLabs, L01 voice (see ../../CLAUDE.md)
+synthetic_label: no
 ---
 
-<!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/los-tres-conflictos.md -->
+<!-- Stage 02-guion · Rules in ../../_referencias/workflow.md · Model in ../../_referencias/modelos/los-tres-conflictos.md -->
 
-## Gancho (0:00-0:30)
+## Hook (0:00-0:30)
 
-¿Y si no estás cansado de cuidar, sino de pelear en tres frentes a la vez?
+What if you're not tired of caregiving, but tired of fighting on three fronts at once?
 
-Piensa en un martes cualquiera. Por la mañana, tu hermano te escribe que este fin de semana tampoco puede venir. A mediodía, en el hospital, te dicen que la prueba se retrasa otra semana. Y por la noche, cuando por fin te sientas, te sale un pensamiento que no le contarías a nadie: "Lo estoy haciendo fatal".
+Think about an ordinary Tuesday. In the morning, your brother texts that he can't make it this weekend. Again. At noon, at the hospital, they tell you the test has been pushed back another week. And at night, when you finally sit down, a thought comes up that you'd never say out loud: "I'm doing this all wrong."
 
-Tres golpes distintos. Pero llegan juntos, y pesan como uno solo.
+Three different blows. But they land together, and they weigh like one.
 
-## Promesa (0:30-0:45)
+## Promise (0:30-0:45)
 
-Hoy vamos a desenredar ese nudo. Vamos a separarlo en tres hilos, y vamos a ver cuál de ellos puedes soltar, aunque sea un poco.
+Today, we're going to untangle that knot. We'll pull it apart into three threads, and see which one you can let go of, even just a little.
 
-## Desarrollo
+## Body
 
-### El nudo (0:45-1:30)
+### The knot (0:45-1:30)
 
-Hace casi dos mil años, un hombre que había nacido esclavo, Epicteto, empezaba su pequeño manual de vida con una idea muy sencilla: hay cosas que dependen de nosotros, y cosas que no.
+Almost two thousand years ago, a man who was born a slave, Epictetus, opened his little handbook for living with a very simple idea: some things are up to us, and some things are not.
 
-Parece obvio. Pero cuando cuidas a alguien, esa frontera se borra. Todo parece depender de ti. Que coma. Que duerma. Que no se agobie. Que la familia se entere. Que los papeles lleguen a tiempo. Y si algo sale mal, sientes que es culpa tuya.
+It sounds obvious. But when you're caring for someone, that line disappears. Everything feels like it's on you. That they eat. That they sleep. That they don't get upset. That the family stays in the loop. That the paperwork gets in on time. And if anything goes wrong, it feels like your fault.
 
-Por eso hoy no vamos a hablar de hacer más. Vamos a hablar de ver mejor. Porque casi todo lo que te pesa está en uno de estos tres hilos: los demás, las circunstancias, y tú.
+So today, we're not going to talk about doing more. We're going to talk about seeing more clearly. Because almost everything weighing on you sits on one of these three threads: other people, your circumstances, and you.
 
-Empecemos por el que más ruido hace.
+Let's start with the loudest one.
 
-### Primer hilo: con los demás (1:30-3:30)
+### First thread: other people (1:30-3:30)
 
-El hermano que no viene. La amiga que dejó de llamar. El familiar que opina mucho y ayuda poco. El médico que habló deprisa. Incluso, a veces, la persona a la que cuidas, cuando no quiere tomarse algo, o te contesta mal, o no te da las gracias.
+The brother who doesn't show up. The friend who stopped calling. The relative with lots of opinions and very little help. The doctor who talked too fast. Sometimes, even the person you're caring for, when they won't take something, or they snap at you, or they never say thank you.
 
-Con los demás duele de una forma especial, porque esperamos algo. Y cuando no llega, sentimos que nos han dejado solos.
+Other people hurt in a special way, because we're expecting something. And when it doesn't come, we feel like we've been left alone.
 
-Aquí va la parte incómoda: lo que hacen los demás no depende de ti. Lo que sí depende de ti es lo que pides, y cómo lo pides.
+Here's the uncomfortable part: what other people do is not up to you. What is up to you is what you ask for, and how you ask.
 
-Muchas veces no pedimos. Esperamos que se den cuenta. Y la gente, casi siempre, no se da cuenta. No por maldad. Porque no ve lo que tú ves cada día.
+A lot of the time, we don't ask. We wait for them to notice. And people, almost always, don't notice. Not because they're bad. Because they don't see what you see every single day.
 
-Así que una pregunta práctica: ¿has pedido algo concreto? No "a ver si me ayudas más", sino "¿puedes quedarte con mamá el jueves de cinco a ocho?".
+So here's a practical question: have you asked for something specific? Not "I could use more help," but "Can you stay with Mom on Thursday from five to eight?"
 
-Si después de pedirlo la respuesta es no, ese no es suyo. No tuyo.
+And if the answer is no, that no belongs to them. Not to you.
 
-[DETALLE PROPIO: una situación concreta de pedir ayuda y lo que pasó]
+[PERSONAL DETAIL: a specific time you asked for help, and what happened]
 
-Pasemos al segundo hilo, el que no tiene cara.
+Let's move to the second thread. The one with no face.
 
-### Segundo hilo: con las circunstancias (3:30-5:30)
+### Second thread: circumstances (3:30-5:30)
 
-Las esperas. Las llamadas que no llegan. El papeleo. El dinero. Los horarios que cambian. Y, por encima de todo, la propia enfermedad, que va a su ritmo y no pide permiso.
+The waiting. The calls that never come. The paperwork. The insurance. The bills. The schedules that keep changing. And above all, the illness itself, which moves at its own pace and doesn't ask permission.
 
-Este hilo agota porque no tiene a nadie delante con quien hablar. Es como empujar una pared.
+This thread wears you down because there's no one in front of you to talk to. It's like pushing against a wall.
 
-Epicteto diría que este es, casi entero, el terreno de lo que no depende de ti. Y eso, que suena a rendición, en realidad es un permiso. Si no depende de ti, no tienes que cargarlo como si fuera tuyo.
+Epictetus would say this is almost entirely the territory of what's not up to you. And that sounds like giving up, but it's actually permission. If it's not up to you, you don't have to carry it as if it were yours.
 
-No significa que no te importe. Significa que dejas de pelearte con la pared, y guardas la fuerza para lo que sí puedes tocar: preparar las preguntas para la próxima consulta, apuntar lo que te dicen, preguntar dos veces si no lo has entendido. Lo pequeño. Lo tuyo.
+It doesn't mean you don't care. It means you stop fighting the wall, and you save your strength for what you can actually touch: writing down your questions before the next appointment, taking notes on what they tell you, asking twice if you didn't understand. The small things. The things that are yours.
 
-### Pausa (5:30-6:00)
+### Pause (5:30-6:00)
 
-Vamos a parar un momento.
+Let's stop for a moment.
 
-Piensa en lo que más te pesa hoy. Solo una cosa.
+Think about what's weighing on you most today. Just one thing.
 
-Ahora pregúntate: ¿en qué hilo está? ¿Es algo de los demás, de las circunstancias, o algo tuyo?
+Now ask yourself: which thread is it on? Is it about other people, your circumstances, or something in you?
 
-[PAUSA 5 segundos, música suave]
+[PAUSE 5 seconds, soft music]
 
-Ya está. Solo con ponerle sitio, pesa un poco distinto.
+That's it. Just giving it a place makes it weigh a little differently.
 
-Y ahora, el último hilo. El más silencioso.
+And now, the last thread. The quietest one.
 
-### Tercer hilo: contigo (6:00-8:30)
+### Third thread: you (6:00-8:30)
 
-Es la voz que habla cuando todo el mundo se ha ido a dormir. "Deberías tener más paciencia." "Deberías ir más a verle." "Deberías no estar tan cansado." "Deberías no pensar en ti."
+It's the voice that starts talking once everyone else has gone to sleep. "You should be more patient." "You should visit more." "You shouldn't be this tired." "You shouldn't be thinking about yourself."
 
-Este conflicto es el que menos se ve y el que más desgasta. Porque no hay tregua. Te acompaña a la ducha, al supermercado, a la cama.
+This is the conflict no one sees, and the one that wears you down the most. Because there's no break from it. It follows you into the shower, to the grocery store, to bed.
 
-Y aquí está la paradoja: es el único de los tres hilos que depende de verdad de ti. No lo que sientes, eso llega solo. Sino lo que haces con ello. Si te lo crees o no. Si te hablas como le hablarías a un amigo en tu lugar.
+And here's the paradox: it's the only one of the three threads that is truly up to you. Not what you feel. That just shows up. But what you do with it. Whether you believe it or not. Whether you talk to yourself the way you'd talk to a friend in your shoes.
 
-Haz la prueba. Si un amigo te contara que lleva meses cuidando a su padre, durmiendo mal, y que ayer perdió los nervios por una tontería, ¿qué le dirías? Seguramente algo como: "Es normal. Estás agotado. Lo estás haciendo lo mejor que puedes".
+Try this. If a friend told you they'd been caring for their dad for months, barely sleeping, and that yesterday they lost it over something small, what would you say? Probably something like: "That's normal. You're exhausted. You're doing the best you can."
 
-Esa frase también es para ti.
+That sentence is for you, too.
 
-[DETALLE PROPIO: un "debería" que reconozcas en ti o que hayas leído en comentarios]
+[PERSONAL DETAIL: a "should" you recognize in yourself, or one you've read in the comments]
 
-## Cierre y mensaje de consuelo (8:30-10:00)
+## Closing and message of comfort (8:30-10:00)
 
-Volvamos al martes del principio. El hermano que no viene. La prueba que se retrasa. La voz que dice que lo haces fatal.
+Let's go back to that Tuesday. The brother who doesn't come. The test that keeps getting pushed back. The voice telling you you're doing it all wrong.
 
-Ahora puedes verlos separados. Lo del hermano: pide algo concreto, y si dice que no, ese no es suyo. Lo de la prueba: no depende de ti, deja de empujar la pared. Y la voz: esa sí es tuya, y puedes empezar a hablarle de otra manera.
+Now you can see them separately. Your brother: ask for something specific, and if he says no, that no is his. The test: it's not up to you. Stop pushing the wall. And the voice: that one is yours. And you can start talking back to it differently.
 
-Lo que depende de ti es más pequeño de lo que creías. Y eso es una buena noticia. Porque significa que puedes soltar el resto.
+What's up to you is smaller than you thought. And that's good news. Because it means you can let go of the rest.
 
-Suelta lo que no es tuyo. Ya llevas bastante.
+Let go of what isn't yours. You're carrying enough.
 
-Si este rato te ha acompañado, el miércoles vuelvo con otra conversación para quienes cuidan. Aquí estaré.
+If this time together helped a little, I'll be back on Wednesday with another conversation for caregivers. I'll be here.
 
-## Aviso (voz, final)
+## Disclaimer (voice, at the end)
 
-Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales. Si estás pasando por un momento muy difícil, en la descripción tienes teléfonos de ayuda gratuitos.
+This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
 
-## Notas de voz, música e imágenes
+## Notes on voice, music and images
 
-- Voz pausada, sin prisa. Pausa real en el bloque de pausa.
-- Imágenes: tres hilos de colores enredados que se separan; un mensaje de móvil sin leer; una sala de espera vacía; una mesa de cocina de noche.
-- Música: piano suave, sin letra.
+- Slow, unhurried voice. A real silence in the pause block.
+- Images: three tangled colored threads that come apart; an unread text on a phone; an empty waiting room; a kitchen table at night.
+- Music: soft piano, no lyrics.
 
-## Títulos y miniaturas (propuesta)
+## Adaptation notes (Spanish → US English)
 
-- No estás cansado de cuidar, estás peleando en tres frentes
-- Cuidar a un familiar: lo que depende de ti (y lo que no)
-- "No puedo con todo": una idea estoica para quien cuida
-- Miniatura A: tres hilos enredados en unas manos · texto "No todo es tuyo"
-- Miniatura B: silueta en una ventana de noche · texto "Tres frentes"
+- "Mamá" → "Mom"; "el papeleo, el dinero" → "the paperwork, the insurance, the bills" (insurance is a central stress for US caregivers).
+- Spanish helplines (024, 112) → 988 Suicide & Crisis Lifeline (in the voice) and 988 + 911 in the description.
+- "Supermercado" → "grocery store". The rest is a close translation.
 
-## Revisión
+## Titles and thumbnails (proposal)
 
-- [ ] Detalles propios añadidos y leído en voz alta (workflow §5)
-- [ ] Citas, datos e historias verificados
-- [ ] Sin consejo médico; aviso y teléfonos en la descripción (workflow §7)
+- You're Not Tired of Caregiving. You're Fighting on Three Fronts.
+- Caring for a Parent: What's Up to You (and What Isn't)
+- "I Can't Handle All of This": A Stoic Idea for Caregivers
+- Thumbnail A: three tangled threads in open hands · text "Not all of it is yours"
+- Thumbnail B: silhouette at a window at night · text "Three fronts"
 
-## Resultados
+## Review
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+- [ ] Personal details added and read out loud (workflow §5)
+- [ ] Quotes, facts and stories checked
+- [ ] No medical advice; disclaimer and helplines in the description (workflow §7)
+
+## Results
+
+Logged in `../../08-metricas/output/metricas.csv` (at 7 and 30 days); the ranking comes out in `../../08-metricas/output/resumen.md`.
