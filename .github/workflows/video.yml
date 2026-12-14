@@ -1,0 +1,86 @@
+name: Generar voz y montar vídeo
+
+# Se lanza a mano: Actions → "Generar voz y montar vídeo" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id del vídeo (p. ej. 2027-01-04-L01-tres-frentes)"
+        required: true
+      escenas:
+        description: "Solo estas escenas (p. ej. E01-E05). Vacío = todas"
+        required: false
+        default: ""
+      generar_voz:
+        description: "Generar en ElevenLabs los clips de voz que falten (gasta créditos)"
+        type: boolean
+        default: true
+      montar:
+        description: "Montar el vídeo"
+        type: boolean
+        default: true
+      borrador:
+        description: "Montaje rápido en 720p, para revisar"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-${{ inputs.id }}
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: canales/paz-durante-la-tormenta
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+
+      - name: Generar voz (ElevenLabs)
+        if: ${{ inputs.generar_voz }}
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ID: ${{ inputs.id }}
+          ESCENAS: ${{ inputs.escenas }}
+        run: |
+          if [ -z "$ELEVENLABS_API_KEY" ]; then
+            echo "::error::Falta el secreto ELEVENLABS_API_KEY (Settings → Secrets and variables → Actions)"; exit 1
+          fi
+          python3 _herramientas/generar_voz.py "$ID" ${ESCENAS:+--escenas "$ESCENAS"}
+
+      - name: Guardar los clips de voz en el repositorio
+        if: ${{ inputs.generar_voz }}
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          git add "04-voz/output/$ID" || true
+          if git diff --cached --quiet; then echo "No hay clips nuevos"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Voz de $ID"
+          git push
+
+      - name: Montar
+        if: ${{ inputs.montar }}
+        env:
+          ID: ${{ inputs.id }}
+          ESCENAS: ${{ inputs.escenas }}
+          BORRADOR: ${{ inputs.borrador }}
+        run: |
+          python3 _herramientas/montar.py "$ID" ${ESCENAS:+--escenas "$ESCENAS"} $([ "$BORRADOR" = "true" ] && echo --borrador)
+
+      - name: Subir el vídeo
+        if: ${{ inputs.montar }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.id }}
+          path: |
+            canales/paz-durante-la-tormenta/06-montaje/output/${{ inputs.id }}/*.mp4
+            canales/paz-durante-la-tormenta/06-montaje/output/${{ inputs.id }}/*.srt
+          retention-days: 14

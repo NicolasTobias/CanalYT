@@ -1,0 +1,29 @@
+{
+  "_nota": "Configuración que leen los scripts de _herramientas/. Lo mismo, en legible, está en CLAUDE.md. Una voz fija por línea de contenido.",
+  "voz": {
+    "modelo": "eleven_v4",
+    "idioma": "en",
+    "ajustes": {
+      "stability": 0.65,
+      "similarity_boost": 0.75,
+      "style": 0.05,
+      "speed": 0.95,
+      "use_speaker_boost": true
+    },
+    "por_linea": {
+      "L01": {"nombre": "Ted - Warm, Reflective Narrator", "voice_id": "HRZ6pqnQAMQQtVJ5Hm1E", "estado": "propuesta"},
+      "L02": {"nombre": "James - Warm American Audiobook Narrator", "voice_id": "fmw7mkozgSaRNelICZS5", "estado": "propuesta"},
+      "L03": {"nombre": "Janine - Relaxed", "voice_id": "nBOeY06yTDJ9DWjmVNCw", "estado": "propuesta"},
+      "L04": {"nombre": "Daniel - Warm, Calm Meditation Guide", "voice_id": "OXPdlAN5VVnIIFF93wAw", "estado": "propuesta"},
+      "L05": {"nombre": "Emily E - Soft Female Storytelling", "voice_id": "shxiT2u2pmW8clQB3bvD", "estado": "propuesta"},
+      "L06": {"nombre": "Simone - Calm, Warm Narrator", "voice_id": "UrHwYe995WqRWGlA4spv", "estado": "propuesta"}
+    }
+  },
+  "montaje": {
+    "fundido_s": 0.8,
+    "silencio_tras_frase_s": 0.6,
+    "zoom": 1.05,
+    "musica": null,
+    "musica_db": -22
+  }
+}

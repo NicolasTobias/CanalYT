@@ -30,11 +30,12 @@ Canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un
 | Nombre del canal | *provisional: "Peace in the Storm" (comprobar disponibilidad en YouTube)* |
 | Idioma del contenido | Inglés de EEUU |
 | Horario de publicación | Lunes, miércoles y viernes, 7 p. m. hora del Este (punto de partida, ajustar con los datos) |
-| Voz L01 Estoicismo | *pendiente* |
-| Voz L02 Filosofía del consuelo | *pendiente* |
-| Voz L03 Cartas al cuidador | *pendiente* |
-| Voz L04 Audios guiados | *pendiente* |
-| Voz L05 Historias | *pendiente* |
-| Voz L06 Psicología práctica | *pendiente* |
+| Voz L01 Estoicismo | *propuesta:* Ted (`HRZ6pqnQAMQQtVJ5Hm1E`) |
+| Voz L02 Filosofía del consuelo | *propuesta:* James (`fmw7mkozgSaRNelICZS5`) |
+| Voz L03 Cartas al cuidador | *propuesta:* Janine (`nBOeY06yTDJ9DWjmVNCw`) |
+| Voz L04 Audios guiados | *propuesta:* Daniel (`OXPdlAN5VVnIIFF93wAw`) |
+| Voz L05 Historias | *propuesta:* Emily E (`shxiT2u2pmW8clQB3bvD`) |
+| Voz L06 Psicología práctica | *propuesta:* Simone (`UrHwYe995WqRWGlA4spv`) |
+| Config. para los scripts | [config.json](config.json) (voces, modelo, ajustes de montaje). Si cambias una voz aquí, cámbiala también allí. |
 | Imagen ancla de estilo (Midjourney `--sref`) | *pendiente: URL de la imagen ancla* |
 | Enlace Ko-fi | *pendiente* |
