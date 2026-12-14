@@ -10,7 +10,7 @@ Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados:
 
 ## 1 · Monday, Jan 4 · L01 Sabiduría antigua
 
-*Guion en la PR #2 (hilo de automatización del vídeo 1), que se está acortando al formato Mongrid: revisar título y capítulos cuando esté.*
+*Guion, voz (Ted) e imágenes en la PR #2. Duración actual 4:18 sin el hueco E17 de nico; cuando se añada, los capítulos desde "Circumstances" se retrasan unos 10-15 s.*
 
 **Title:** Not Everything Is Yours to Carry
 **A/B alternative:** An Old Sage's Answer for When You Can't Do It All
@@ -19,9 +19,13 @@ Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados:
 
 When everything hits at once, it can feel like you're fighting on three fronts: other people, your circumstances, and the voice in your own head. An old Stoic sage, Epictetus, left us a simple idea for nights like this: some things are up to us, and some are not.
 
-00:00 Three storms at once
-[mm:ss] What's yours, and what isn't
-[mm:ss] Letting go
+00:00 Three fronts
+00:51 The knot
+01:21 Other people
+01:53 Circumstances
+02:38 A pause
+02:55 You
+03:35 Closing
 
 Source: Epictetus, *Enchiridion*, chapter 1.
 
