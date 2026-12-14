@@ -1,9 +1,10 @@
 ---
-titulo: You Don't Have to Be Strong
-linea: 02 Filosofía del consuelo
+titulo: You Don't Have to Be Strong Tonight
+linea: 02 Consuelo
 modelo: No hay camino fácil
+formato: corto (3-6 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
-duracion_objetivo: 10 min
+duracion_objetivo: 5 min
 fecha_publicacion: 2027-01-06 (propuesta)
 pregunta_origen: "Everyone keeps telling me to stay strong" (confirmar con comentarios reales)
 fuentes: Seneca, Letters to Lucilius (Moral Letters), Letter 13 ("We suffer more often in imagination than in reality")
@@ -12,110 +13,100 @@ etiqueta_sintetico: no
 ---
 
 <!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/no-hay-camino-facil.md -->
-<!-- Guion en inglés de EEUU (versión 2: adaptada del borrador en español) -->
+<!-- Versión 3: Mongrid (formato corto, tono místico, para cualquiera en un momento difícil) -->
 
-## Gancho (0:00-0:30)
+## Gancho (0:00-0:12)
 
-How many times this week has someone told you to stay strong?
+How many times has someone told you to stay strong?
 
-In the hospital hallway. On the phone, from a cousin you haven't talked to in years. In a text with a heart emoji at the end. "Hang in there. You've got to stay strong."
+In a hallway. In a text with a heart at the end. And you said thank you, and thought: what if I can't?
 
-And you nod. You say thank you. And inside, you're thinking: what if I can't? What if there's nothing left?
+## Campana (0:12-0:20)
 
-## Promesa (0:30-0:45)
+If you need a quiet place to come back to, subscribe and tap the bell, so Mongrid is here the next time the storm comes.
 
-Today I'm not going to tell you this is easy. It isn't. I'm going to tell you why, even so, you can get through it. And it has nothing to do with being strong.
+## Apertura ritual
+
+Take a slow breath with me. You're safe here, just for these few minutes.
+
+## Promesa
+
+Tonight I'm not going to tell you this is easy. I'm going to tell you why you don't need to be strong to get through it.
 
 ## Desarrollo
 
-### The truth (0:45-3:00)
+### The truth
 
-Let's start by saying it plainly.
+Let's say it plainly. Some seasons of life are just hard. A loss. Someone you love getting sick. A fear that follows you from room to room. Nobody hands you a map for these nights.
 
-Caring for someone you love while they're seriously ill is one of the hardest things a person can go through. It's physical: short nights, lifting, driving back and forth. It's mental: the appointments, the medications list on the fridge, the calls with the insurance company that put you on hold for forty minutes. And it's something deeper, something harder to explain: watching someone you love suffer, and not being able to take it away.
+And the people around you, with all the love in the world, reach for the words they know. "Stay strong." "Everything happens for a reason." "Stay positive."
 
-Nobody prepared you for this. There's no manual. And almost everyone around you, with the best of intentions, tries to cheer you up with words that don't help. "Stay positive." "Everything happens for a reason." "You've got to be strong."
-
-Those words come from love. But sometimes, without meaning to, they leave you more alone. Because between the lines, they're telling you there's no room for what you feel. That the fear, the exhaustion, the urge to cry, are a kind of failure.
+Those words come from love. But sometimes they leave you lonelier, because between the lines they say there's no room for what you feel. As if the fear, the tiredness, the tears, were a kind of failure.
 
 They're not.
 
-And that brings us to the part nobody talks about.
+### The nights that are heavier
 
-### The bad days (3:00-5:30)
+There will be heavy nights. You've already had some. Nights you lose your patience, or snap at someone, or sit in the car a little longer because you can't go back inside yet.
 
-There are going to be bad days. There already have been.
+Those nights don't mean you're doing it wrong. They mean you're a person, not a machine.
 
-Days when you lose your patience. When you snap at someone who didn't deserve it. When you sit in the car in the hospital parking garage for five minutes because you just can't go in yet. When you think things you'd be ashamed to say out loud.
+Almost two thousand years ago, an old philosopher named Seneca wrote to a friend that we suffer more often in imagination than in reality. On the hard nights, the mind runs ahead into tomorrow, and the day after, and every "what if." And that suffering in advance is heavy too.
 
-Those days don't mean you're doing it wrong. They mean you're a person, not a machine.
+So here's the thing to hold on to: you don't have to be strong. You just have to be here, in this one night.
 
-About two thousand years ago, the philosopher Seneca wrote to his friend Lucilius that there are more things that frighten us than things that actually crush us, and that we suffer more often in imagination than in reality. When you're caregiving, your mind runs ahead. What if it gets worse? What if I can't keep up? What if I get sick too? And that suffering in advance wears you out just as much as today's.
+[PERSONAL DETAIL: una noche difícil, tuya o contada en un comentario, y algo pequeño que la hizo más llevadera. Dos o tres frases.]
 
-It's not about never thinking about the future. It's about noticing when you're living a day that hasn't come yet. And coming back, if you can, to this one.
+### Pausa
 
-[PERSONAL DETAIL: a bad day, yours or one shared in the comments, and how it passed]
-
-### Pausa (5:30-6:00)
-
-Let's stop for a moment.
-
-Think of one day when you were sure you weren't going to make it. One specific day.
+Let's stop for a moment. Breathe in. And let it go, slowly.
 
 [PAUSE 5 seconds]
 
-And you did. Maybe not well. Maybe stumbling. But you made it to the night.
+Think of one day you were sure you couldn't make it through. And you did. Maybe not gracefully. But you reached the night.
 
-That wasn't strength. It was something else. Let's look at what.
+That wasn't strength. It was something softer.
 
-### What actually holds you up (6:00-8:30)
+### What really holds you
 
-If it isn't strength, what has carried you this far?
+It's meaning: you know why you keep going. It's company: one person, one voice, one comment that says "me too." And it's rest: not as a reward, but as part of getting through. A candle doesn't burn brighter by burning faster.
 
-The first thing is meaning. You know why you're doing this. Out of love, or loyalty, or because it's simply who you are. That "why" doesn't take the tiredness away, but it gives it a place.
+None of these is being strong. All of them can be asked for, found, and protected.
 
-The second is company. We almost never get through something like this alone. Sometimes it's one person who asks and really listens. Sometimes it's a nurse who looks you in the eye. Sometimes it's a stranger in the comments who writes, "Me too." You don't need a lot of people. You need someone.
+## Cierre ritual
 
-The third is rest. Not as a reward for getting everything done, but as part of the care. An exhausted body doesn't care better; it cares worse, and it breaks sooner. Resting isn't giving up. It's how you keep going.
+So the next time someone tells you to stay strong, you can thank them. And quietly remember that you're allowed to be tired, scared, and still here.
 
-Meaning, company and rest. None of the three is "being strong." All three can be asked for, looked for and protected.
+Keep this with you tonight: you don't have to be strong. You just have to be here. And whenever the storm comes back, come back here. Mongrid will be waiting.
 
-[PERSONAL DETAIL: someone or something that held you up in a hard moment]
-
-## Cierre y mensaje de consuelo (8:30-10:00)
-
-So the next time someone tells you to stay strong, you can thank them. And remember, quietly, that it isn't true.
-
-There's no shortcut. This is hard, and it's going to stay hard for a while. But you don't have to do it with your jaw clenched or a smile you don't feel. You can do it tired. You can do it scared. You can do it crying now and then.
-
-You don't have to be strong. You just have to be you, and rest when you can.
-
-And you're not alone on this road. If this kept you company, I'll be back on Friday with a letter for you.
-
-And if you ever want to, and you're able to, support this channel, there's a link in the description. If not, just being here means a lot.
+If you ever want to, and you're able to, support this channel, there's a link in the description. If not, just being here means a lot.
 
 ## Aviso (voz, final)
 
-This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
+This isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
+
+## Short (30-60 s)
+
+How many times has someone told you to stay strong? Here's what I wish someone had told me: you don't have to be strong. You just have to be here, in this one night. Breathe. You're allowed to be tired, scared, and still here. The full video is on Mongrid.
 
 ## Notas de voz, música e imágenes
 
-- Voz cálida, más lenta en "They're not." y en la frase final.
-- Imágenes: pasillo de hospital con luz de tarde; un móvil con un mensaje de ánimo; manos sujetando una taza; un coche en un parking de hospital; un banco en un parque.
+- Voz cálida, más lenta en "They're not." y en la frase para recordar.
+- Imágenes: un pasillo en penumbra con una ventana de luna; un móvil con un mensaje de ánimo a la luz de una vela; manos sujetando una taza bajo un cielo de estrellas; una vela que no se apaga con el viento.
 - Música: cuerdas suaves, sin letra.
 
 ## Títulos y miniaturas (propuesta)
 
-- You Don't Have to Be Strong
-- "Stay Strong": What Nobody Tells Caregivers
-- Caregiving When You Have Nothing Left
-- Miniatura A: taza entre dos manos, luz cálida · texto "You don't have to be strong"
-- Miniatura B: pasillo de hospital vacío · texto "What if I can't?"
+- You Don't Have to Be Strong Tonight
+- For the Nights When "Stay Strong" Isn't Enough
+- What If You Didn't Have to Be Strong?
+- Miniatura A: una vela encendida bajo la luna · texto "You don't have to be strong"
+- Miniatura B: manos con una taza, cielo de estrellas · texto "What if I can't?"
 
 ## Revisión
 
 - [ ] Detalles propios añadidos y leído en voz alta (workflow §5)
-- [ ] Citas, datos e historias verificados (comprobar la cita de Séneca, carta 13)
+- [ ] Cita de Séneca verificada (carta 13)
 - [ ] Sin consejo médico; aviso y teléfonos en la descripción (workflow §7)
 
 ## Resultados

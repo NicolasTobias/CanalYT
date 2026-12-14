@@ -4,15 +4,16 @@ Estructuras narrativas para los guiones del canal. Están inspiradas en táctica
 
 ## Reglas comunes a todos los modelos
 
-Todo modelo, sea cual sea, cumple esto:
+Todo modelo, sea cual sea, cumple esto (orden completo en [workflow.md](../workflow.md) §3). Las tablas de tiempos de cada modelo están pensadas para 8-12 min: en un vídeo corto de Mongrid (3-6 min) se usan 2-3 partes y se comprimen en proporción.
 
 1. **Pregunta en los primeros 5 segundos.** La primera frase es una pregunta que se hace quien cuida, en sus palabras. Ejemplo: "What if what you're feeling isn't selfishness, but exhaustion?"
-2. **Reconocimiento antes de los 30 segundos.** Una escena concreta en la que se reconozca.
-3. **Promesa sencilla.** Una frase que diga qué se va a llevar.
-4. **Hilos de acompañamiento**, no suspense: cada parte anuncia con calma la siguiente.
-5. **Una pausa a mitad del vídeo** para respirar.
-6. **Final esperanzador y honesto.** Se reconoce que la situación es dura y se deja una luz pequeña y real: una frase para recordar, un gesto para hoy, la invitación a volver. Nunca "everything will be okay" ni promesas de curación.
-7. **Sin consejo médico**, sin datos alarmantes, sin culpa.
+2. **Campana hacia el segundo 15.** Una frase suave para suscribirse y activar la campana.
+3. **Apertura ritual:** "Take a slow breath with me. You're safe here, just for these few minutes."
+4. **Promesa sencilla.** Una frase que diga qué se va a llevar.
+5. **Hilos de acompañamiento**, no suspense: cada parte anuncia con calma la siguiente.
+6. **Una pausa a mitad del vídeo** para respirar, y una **frase para recordar** dicha dos veces.
+7. **Final esperanzador y honesto**, con el cierre ritual de Mongrid. Se reconoce que la situación es dura y se deja una luz pequeña y real: una frase para recordar, un gesto para hoy, la invitación a volver. Nunca "everything will be okay" ni promesas de curación.
+8. **Sin consejo médico**, sin datos alarmantes, sin culpa. **Lo místico, solo como metáfora.**
 
 ## Los modelos
 

@@ -16,8 +16,9 @@
 - `output/<id>.md` con `estado: revisado`.
 
 ## Revisión antes de pasar a 03
-- [ ] Pregunta en los primeros 5 segundos y final esperanzador.
+- [ ] Pregunta en los primeros 5 segundos, campana hacia el segundo 15, apertura y cierre rituales, final esperanzador.
 - [ ] Sin huecos `[PERSONAL DETAIL]` pendientes.
 - [ ] Citas verificadas; caso compuesto declarado si lo hay.
-- [ ] Entre 1.250 y 1.600 palabras de narración en inglés (8-12 min a ritmo pausado).
+- [ ] Vídeo corto: 450-850 palabras (3-6 min). Audio guiado: 700-1.200 palabras más silencios (8-15 min). Short de 70-140 palabras escrito al final.
+- [ ] Tono místico solo como metáfora; sin fechas ni datos que caduquen (para poder verlo varias veces).
 - [ ] Inglés americano natural (ortografía y vocabulario de EEUU), sin sonar a traducción.

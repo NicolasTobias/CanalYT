@@ -15,7 +15,7 @@ Cada escena tiene un número (`E01`, `E02`...). Ese número se repite en el text
 ### Plan
 
 - Hace falta un plan de pago: el gratuito no permite uso comercial.
-- Cálculo de uso (en inglés se lee algo más rápido, unas 150 palabras por minuto): 12 vídeos al mes × ~9 minutos ≈ **110 minutos de voz al mes**, más repeticiones. El plan más barato (Starter, unos 30 minutos al mes) se queda corto; hay que mirar el siguiente nivel en la página de precios de ElevenLabs antes de pagar, porque los precios cambian.
+- Cálculo de uso (en inglés, unas 150 palabras por minuto): con vídeos de 3-6 min, unos audios guiados más largos y los Shorts, ≈ **60-80 minutos de voz al mes**, más repeticiones. El plan más barato (Starter, unos 30 minutos al mes) se queda corto; hay que mirar el siguiente nivel en la página de precios de ElevenLabs antes de pagar, porque los precios cambian.
 
 ### Elegir las voces del canal (una sola vez)
 
@@ -59,13 +59,14 @@ YouTube pide la etiqueta de contenido alterado o sintético cuando algo realista
 
 ### Estilo del canal
 
-Ilustración cálida, no fotografía. Es más coherente, más amable y evita imágenes que parezcan personas reales.
+Ilustración mística y cálida, no fotografía. Es más coherente, más amable, encaja con el tono de Mongrid y evita imágenes que parezcan personas reales.
 
 - **Técnica:** acuarela y gouache, textura de papel.
-- **Luz:** ámbar cálido (lámparas, atardeceres, ventanas encendidas) frente a sombras azul pizarra.
+- **Luz:** noche índigo profunda con luz dorada de velas, lámparas y estrellas; luna creciente; bruma suave.
 - **Personas:** de espaldas, de lejos o solo manos. Nunca caras detalladas. Nunca pacientes en la cama ni material médico en primer plano.
 - **Composición:** sencilla, mucho espacio vacío, un solo foco de atención.
-- **Motivo recurrente:** una pequeña luz encendida en la tormenta (un farol, una lámpara, una ventana). Es la imagen del canal.
+- **Motivo recurrente:** una pequeña luz encendida en la tormenta (un farol, una vela, una ventana) bajo un cielo de estrellas. Es la imagen del canal.
+- **Símbolos místicos permitidos:** luna, estrellas, constelaciones, velas, el mar de noche, faros, bosques con niebla. Nada de cartas de tarot, signos del zodiaco ni símbolos religiosos concretos.
 - **Sin texto** dentro de la imagen.
 
 ### Imagen ancla (una sola vez)
@@ -77,14 +78,14 @@ Ilustración cálida, no fotografía. Es más coherente, más amable y evita im�
 ### Bloque de estilo (se añade al final de cada prompt)
 
 ```text
-soft watercolor and gouache illustration, warm amber light against muted slate-blue shadows, textured paper, quiet tender mood, simple composition with generous negative space, people seen from behind or only hands, no detailed faces, no text --ar 16:9 --sref [IMAGEN ANCLA]
+soft watercolor and gouache illustration, deep indigo night with warm gold candlelight and faint starlight, a thin crescent moon, gentle mist, textured paper, quiet mystical and tender mood, simple composition with generous negative space, people seen from behind or only hands, no detailed faces, no text --ar 16:9 --sref [IMAGEN ANCLA]
 ```
 
 Los prompts van en inglés porque Midjourney los entiende mejor.
 
 ### Movimiento
 
-- **Por defecto:** zoom lento (3-5 % a lo largo de la escena) o paneo suave en el editor. Es barato y encaja con el tono.
+- **Por defecto:** zoom lento (3-5 % a lo largo de la escena) o paneo suave en el editor. Es barato y encaja con el tono. Partículas de luz o estrellas muy sutiles como capa encima, si el editor lo permite.
 - **Clip animado:** solo en 2-3 escenas clave por vídeo (gancho, pausa, final): 5 segundos de movimiento sutil (lluvia, luz que parpadea, cortina) generados a partir de la imagen con Runway u otra herramienta de imagen a vídeo.
 
 ### Stock

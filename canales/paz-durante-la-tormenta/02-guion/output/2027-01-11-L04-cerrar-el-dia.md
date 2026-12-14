@@ -1,9 +1,10 @@
 ---
-titulo: A Guided Audio to Close the Day When Everything Feels Out of Order
-linea: 04 Audios guiados
+titulo: A Night Ritual to Close a Heavy Day
+linea: 04 Rituales y audios guiados
 modelo: Orden y caos
+formato: audio guiado (8-15 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
-duracion_objetivo: 11 min (con pausas largas)
+duracion_objetivo: 9 min (con pausas largas)
 fecha_publicacion: 2027-01-11 (propuesta)
 pregunta_origen: "I don't even know what day it is anymore" / "I can't switch off at night" (confirmar con comentarios reales)
 fuentes: respiración con exhalación más larga que la inhalación (técnica de relajación de uso común; citar una fuente divulgativa fiable en la descripción)
@@ -12,48 +13,45 @@ etiqueta_sintetico: no
 ---
 
 <!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/orden-y-caos.md -->
-<!-- Guion en inglés de EEUU (versión 2: adaptada del borrador en español) -->
-<!-- Audio guiado: ritmo muy lento. [PAUSE n] = segundos de silencio con música. -->
+<!-- Versión 3: Mongrid (audio guiado, tono místico). Ritmo muy lento. [PAUSE n] = segundos de silencio con música. -->
 
-## Gancho (0:00-0:30)
+## Gancho (0:00-0:12)
 
 What day is it today? If you had to think about it, this one's for you.
 
-Maybe you're already in bed. Or on the couch, with the TV off. Or in a chair next to another bed, in a room that isn't yours.
+Maybe you're in bed. Maybe on the couch, or in a chair beside someone else's bed. And your mind is still running, like a radio nobody turned off.
 
-It's been a long day. And your mind is still running, like a radio nobody turned off.
+## Campana (0:12-0:20)
 
-## Promesa (0:30-1:00)
+If this helps, subscribe and tap the bell, so you can find your way back here on the nights you need it.
 
-In the next few minutes, we're not going to fix anything. We're not going to get back the order you had before. We're going to do something smaller: put a little bit of new order in place, to close this day. Three anchors. Just three.
+## Apertura ritual
 
-If you fall asleep along the way, perfect. That's a good ending too.
+Take a slow breath with me. You're safe here, just for these few minutes.
+
+## Promesa
+
+We're not going to fix anything tonight. We're going to close this day, gently, with three small anchors. If you fall asleep along the way, that's a good ending too.
 
 ## Desarrollo
 
-### The chaos (1:00-2:30)
+### The storm
 
-Before everything changed, your days had a shape. What time you got up. What you had for breakfast. When you'd call someone. You didn't even think about it.
+Before the storm, your days had a shape. Now they're shaped by other things: a phone call, a worry, a night that didn't go the way you hoped. Plans don't last long. Tomorrow feels blurry.
 
-Now your days are decided by other things. An appointment. A phone call. How the person you care for got through the night. Plans don't last long. The future has gone blurry.
+It's normal to feel unsteady. When the routine falls away, part of feeling safe falls away with it.
 
-It's normal to feel dizzy from all of it. When your routine falls apart, part of your sense of being safe falls apart with it.
-
-That doesn't have to change tonight. We're just going to find somewhere to put your feet.
+We don't need to tidy up the storm tonight. We just need somewhere to put your feet.
 
 [PAUSE 5]
 
-### First anchor: your body (2:30-4:30)
+### First anchor: your body
 
-Let's start with what's closest. Your body.
-
-Notice where it's resting. Your back. Your legs. The weight of your head.
+Notice where your body is resting. Your back. Your legs. The weight of your head, held.
 
 [PAUSE 5]
 
-Now we're going to breathe a little more slowly. It doesn't have to be perfect.
-
-Breathe in through your nose, counting to four. One, two, three, four.
+Now breathe in through your nose, counting to four. One, two, three, four.
 
 And let it out slowly, a little longer, counting to six. One, two, three, four, five, six.
 
@@ -63,67 +61,59 @@ Again. In, four. Out, six.
 
 [PAUSE 8]
 
-One more time, at your own pace.
+Once more, at your own pace.
 
 [PAUSE 10]
 
-If at any point this feels uncomfortable, just go back to breathing normally. Your body knows how to do this on its own.
+If it ever feels uncomfortable, just breathe normally. Your body knows how.
 
-### Second anchor: what you did today (4:30-6:30)
+### Second anchor: what you did today
 
-At night, the mind likes to make a list of what's missing. What you didn't do. What you have to do tomorrow.
+At night, the mind makes a list of everything missing. Let's make the other list.
 
-We're going to make the other list. The list of what you did do today.
+Maybe you kept someone company. Made a call. Cooked, carried, waited. Maybe you just held on. Holding on counts.
 
-Maybe you kept someone company. You asked a question. You drove, carried, cooked, waited. Maybe you smiled at someone who needed it. Maybe you just held on. Holding on counts too.
-
-Think of three things you did today. Small things. It doesn't matter how small.
+Think of three small things you did today. However small.
 
 [PAUSE 15]
 
-Those three things are yours. Nobody can take them from you.
+Those three things are yours. Like three small stars in a dark sky. Nobody can take them from you.
 
-[PERSONAL DETAIL: an example of a "small thing" that sounds real]
+[PERSONAL DETAIL: un ejemplo de "cosa pequeña" que suene real, como algo que hiciste tú un día difícil. Una o dos frases.]
 
-### Pausa (6:30-7:00)
+### Pausa
 
-[PAUSE 20, music only]
+[PAUSE 20, solo música]
 
-### Third anchor: leaving tomorrow outside (7:00-9:00)
+### Third anchor: tomorrow's box
 
-Now, what's still waiting.
+Now, everything that's still waiting.
 
-Picture a box in front of you. A simple box, wood or cardboard, whichever you like.
+Picture a small wooden box beside you, lit by a single candle. We're going to put tomorrow inside it. The appointment. The call. The worry that has no answer tonight.
 
-We're going to put tomorrow inside it. The appointment. The call you have to make. The form that's still missing. The worry that doesn't have an answer tonight.
-
-One thing at a time. Put it in the box.
+One thing at a time. Into the box.
 
 [PAUSE 10]
 
-And now close the lid.
+And close the lid.
 
-You're not throwing it away. It'll still be there tomorrow, and you'll open it when it's time. But tonight, you don't have to carry it.
-
-If you'd like to do this for real, tomorrow you can keep a notepad on your nightstand and write down what's pending before you sleep. A paper box. It works the same way.
+You're not throwing anything away. It will be there tomorrow, when it's time. But tonight, you don't have to carry it.
 
 [PAUSE 5]
 
-### The new order (9:00-10:00)
+### The new order
 
-Three anchors. Your body, which breathes. What you did, which counts. And tomorrow, waiting in its box.
+Three anchors. Your body, which breathes. What you did, which counts. And tomorrow, resting in its box.
 
-It's not the order you had before. But it's an order. And it's yours. You can come back to it every night, even when the day was a mess.
+It isn't the order you had before. But it's yours. And you can come back to it every night, even after the messiest day.
 
-## Cierre y mensaje de consuelo (10:00-11:00)
+## Cierre ritual
 
-You don't have to do anything else today.
+You don't have to do anything else today. You did what you could.
 
-That's it. You did the best you could.
+Keep this with you tonight: you don't have to tidy up the storm. You just need somewhere to put your feet. And whenever the storm comes back, come back here. Mongrid will be waiting.
 
-You don't have to tidy up the storm. You just need somewhere to put your feet.
-
-Rest now. Tomorrow, if you want, I'll be here.
+Rest now.
 
 [Música 30 segundos, fundido a negro]
 
@@ -131,25 +121,29 @@ Rest now. Tomorrow, if you want, I'll be here.
 
 This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time or having thoughts of harming yourself, call or text 988 (free, 24/7). In an emergency, call 911.
 
+## Short (30-60 s)
+
+What day is it today? If you had to think about it, try this tonight. Breathe in for four. Out for six. Think of three small things you did today; holding on counts. Then put tomorrow in a box, and close the lid. You don't have to tidy up the storm. The full ritual is on Mongrid.
+
 ## Notas de voz, música e imágenes
 
-- Voz muy lenta y baja. Respetar los silencios: es lo que hace que funcione.
-- Imagen casi fija: una lámpara de mesilla encendida, una ventana con lluvia, una caja de madera. Pantalla oscura en los últimos minutos.
+- Voz muy lenta y baja. Respetar los silencios: es lo que hace que funcione y que se pueda escuchar cada noche.
+- Imagen casi fija: una vela en una mesilla, una ventana con estrellas, una caja de madera, tres pequeñas estrellas en el cielo. Pantalla oscura en el último minuto.
 - Música: drones o pads suaves, sin melodía marcada.
-- Valorar una versión de 30-60 min solo con música al final.
+- Valorar una versión de 30-60 min solo con música al final (muy repetible).
 
 ## Títulos y miniaturas (propuesta)
 
-- A Guided Audio to Close the Day When Everything Feels Out of Order
-- Sleep Meditation for Exhausted Caregivers: 3 Anchors to End the Day
-- When You Can't Switch Off at Night: A Calm Audio for Caregivers
-- Miniatura A: lámpara de mesilla encendida · texto "Close the day"
-- Miniatura B: caja de madera con tapa · texto "Tomorrow can wait"
+- A Night Ritual to Close a Heavy Day
+- Can't Switch Off at Night? A Gentle Ritual for Sleep
+- 3 Anchors for the Nights Your Mind Won't Stop
+- Miniatura A: vela en la mesilla bajo una ventana estrellada · texto "Close the day"
+- Miniatura B: caja de madera cerrada a la luz de una vela · texto "Tomorrow can wait"
 
 ## Revisión
 
 - [ ] Detalles propios añadidos y leído en voz alta (workflow §5)
-- [ ] Citas, datos e historias verificados (fuente de la técnica de respiración)
+- [ ] Fuente de la técnica de respiración
 - [ ] Sin consejo médico; aviso y teléfonos en la descripción (workflow §7)
 
 ## Resultados

@@ -1,6 +1,6 @@
-# Paz Durante la Tormenta
+# Mongrid
 
-Guiones y material del canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un familiar con una enfermedad grave. Para el mercado de EEUU: el contenido (guiones, títulos, descripciones) va en inglés americano; los documentos de trabajo, en español. Nombre provisional en inglés: *Peace in the Storm*.
+Guiones y material de **Mongrid**, el canal de YouTube de nico: un refugio *faceless* con tono místico para cualquier persona que esté pasando un momento difícil (las personas que cuidan a un familiar enfermo siguen siendo un grupo clave). Vídeos emocionales, ligeros y para ver varias veces. Para el mercado de EEUU: el contenido va en inglés americano; los documentos de trabajo, en español. La carpeta conserva el nombre del proyecto original (*Paz Durante la Tormenta*) para no romper rutas.
 
 ## Cómo está organizado
 
@@ -22,14 +22,14 @@ La carpeta sigue el método **ICM** (*Interpretable Context Methodology*): cada 
 
 ## Líneas de contenido
 
-| Código | Línea |
-|---|---|
-| L01 | Estoicismo aplicado al cuidado |
-| L02 | Filosofía del consuelo |
-| L03 | Cartas al cuidador |
-| L04 | Audios guiados (respiración, calma, descanso) |
-| L05 | Historias (reales con permiso, o casos compuestos declarados) |
-| L06 | Psicología práctica |
+| Código | Línea | En Mongrid |
+|---|---|---|
+| L01 | Sabiduría antigua | Estoicos y sabios antiguos, con imágenes de noche y estrellas |
+| L02 | Consuelo | Filosofía del consuelo para cuando todo pesa |
+| L03 | Cartas para ti | "A letter for when...": cartas breves para un momento concreto |
+| L04 | Rituales y audios guiados | Respiración, calma y sueño; los más largos y repetibles |
+| L05 | Parábolas e historias | Cuentos y parábolas (declarados como tales) o historias reales con permiso |
+| L06 | Pequeñas prácticas | Psicología práctica en forma de gestos sencillos |
 
 ## Identificador de cada vídeo
 
