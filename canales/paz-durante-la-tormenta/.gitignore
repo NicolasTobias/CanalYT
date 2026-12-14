@@ -1,0 +1,11 @@
+# Los archivos de audio, imagen y vídeo se quedan en local (pesan mucho).
+# En git solo van los .md que describen cada etapa.
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
