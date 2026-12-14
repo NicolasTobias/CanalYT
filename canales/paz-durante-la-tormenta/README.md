@@ -2,6 +2,8 @@
 
 Guiones y material del canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un familiar con una enfermedad grave.
 
+Cómo se produce cada vídeo, paso a paso: [WORKFLOW.md](WORKFLOW.md).
+
 ## Líneas de contenido
 
 | Carpeta | Línea |
