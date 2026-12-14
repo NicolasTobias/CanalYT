@@ -1,141 +1,134 @@
 ---
-title: You're Not Tired of Caregiving. You're Fighting on Three Fronts.
+title: You're Not Tired. You're Fighting on Three Fronts.
+channel: Mongrid
 line: 01 Stoicism
 model: The three conflicts
 status: escenas   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
-language: en-US (adapted from the Spanish draft, Dec 2026)
-target_length: 7-10 min
+language: en-US
+target_length: 4-5 min (short, made to be watched again)
 publish_date: 2027-01-04 (proposed)
-source_question: "I can't handle all of this" (a common caregiver complaint; confirm with real comments)
+source_question: "I can't handle all of this"
 sources: Epictetus, Enchiridion, ch. 1 (what is up to us and what is not)
-voice: ElevenLabs, L01 voice (see ../../CLAUDE.md)
+voice: ElevenLabs · L01 Ted (see ../../config.json)
 synthetic_label: no
+short: E01 + E07 + E22 + E32 (see the scene sheet)
 ---
 
 <!-- Stage 02-guion · Rules in ../../_referencias/workflow.md · Model in ../../_referencias/modelos/los-tres-conflictos.md -->
 
-## Hook (0:00-0:30)
+## Question and image
 
-What if you're not tired of caregiving, but tired of fighting on three fronts at once?
+What if you're not tired of carrying everything, but tired of fighting on three fronts at once?
 
-Think about an ordinary Tuesday. In the morning, your brother texts that he can't make it this weekend. Again. At noon, at the hospital, they tell you the test has been pushed back another week. And at night, when you finally sit down, a thought comes up that you'd never say out loud: "I'm doing this all wrong."
+Think of an ordinary Tuesday. In the morning, your brother texts that he can't make it this weekend. Again.
+
+## Subscribe (around 0:15)
+
+If you need a quiet place to come back to, subscribe and tap the bell, so Mongrid is here the next time the storm comes.
+
+## Question and image (continued)
+
+At noon, the hospital calls. The test has been pushed back another week.
+
+And at night, when you finally sit down, a quiet thought arrives: "I'm doing this all wrong."
 
 Three different blows. But they land together, and they weigh like one.
 
-## Promise (0:30-0:45)
+## Opening ritual
 
-Today, we're going to untangle that knot. We'll pull it apart into three threads, and see which one you can let go of, even just a little.
+Take a slow breath with me. You're safe here, just for these few minutes.
 
-## Body
+## Promise
 
-### The knot (0:45-1:30)
+Tonight, we're going to untangle that knot, thread by thread, and find the one you can set down.
 
-Almost two thousand years ago, a man who was born a slave, Epictetus, opened his little handbook for living with a very simple idea: some things are up to us, and some things are not.
+## The knot
 
-It sounds obvious. But when you're caring for someone, that line disappears. Everything feels like it's on you. That they eat. That they sleep. That they don't get upset. That the family stays in the loop. That the paperwork gets in on time. And if anything goes wrong, it feels like your fault.
+Long ago, an old sage named Epictetus wrote that some things are up to us, and some things are not.
 
-So today, we're not going to talk about doing more. We're going to talk about seeing more clearly. Because almost everything weighing on you sits on one of these three threads: other people, your circumstances, and you.
+When life gets heavy, that line disappears. Everything starts to feel like it's on you. And when something goes wrong, it feels like your fault.
 
-Let's start with the loudest one.
+But almost everything weighing on you sits on one of three threads: other people, your circumstances, and you.
 
-### First thread: other people (1:30-3:30)
+We don't have to pull all three at once. Just one at a time.
 
-The brother who doesn't show up. The friend who stopped calling. The relative with lots of opinions and very little help. The doctor who talked too fast. Sometimes, even the person you're caring for, when they won't take something, or they snap at you, or they never say thank you.
+## First thread: other people
 
-Other people hurt in a special way, because we're expecting something. And when it doesn't come, we feel like we've been left alone.
+The first thread is other people. The brother who doesn't come. The friend who stopped calling. The one with many opinions and very little help.
 
-Here's the uncomfortable part: what other people do is not up to you. What is up to you is what you ask for, and how you ask.
+Sometimes, even the person you're caring for, when they snap at you, or never say thank you.
 
-A lot of the time, we don't ask. We wait for them to notice. And people, almost always, don't notice. Not because they're bad. Because they don't see what you see every single day.
-
-So here's a practical question: have you asked for something specific? Not "I could use more help," but "Can you stay with Mom on Thursday from five to eight?"
+What they do is not up to you. What is up to you is what you ask for. Not "I need more help," but "Can you come on Thursday, from five to eight?"
 
 And if the answer is no, that no belongs to them. Not to you.
 
-[PERSONAL DETAIL: a specific time you asked for help, and what happened]
+[PERSONAL DETAIL: a moment you asked someone for help, and what happened]
 
-Let's move to the second thread. The one with no face.
+## Second thread: circumstances
 
-### Second thread: circumstances (3:30-5:30)
-
-The waiting. The calls that never come. The paperwork. The insurance. The bills. The schedules that keep changing. And above all, the illness itself, which moves at its own pace and doesn't ask permission.
+The second thread has no face. The waiting. The calls that never come. The bills. And the storm itself, which moves at its own pace.
 
 This thread wears you down because there's no one in front of you to talk to. It's like pushing against a wall.
 
-Epictetus would say this is almost entirely the territory of what's not up to you. And that sounds like giving up, but it's actually permission. If it's not up to you, you don't have to carry it as if it were yours.
+The old sage would say this is the sea, and no one can push back the sea. That isn't giving up. It's permission. If it isn't yours, you don't have to carry it.
 
-It doesn't mean you don't care. It means you stop fighting the wall, and you save your strength for what you can actually touch: writing down your questions before the next appointment, taking notes on what they tell you, asking twice if you didn't understand. The small things. The things that are yours.
+Save your strength for the small things you can hold: a question written down, a note, one phone call. Those are yours.
 
-### Pause (5:30-6:00)
+## Phrase to remember (first time)
 
-Let's stop for a moment.
+So here is something to keep: let go of what isn't yours. You're carrying enough.
 
-Think about what's weighing on you most today. Just one thing.
+## Breathing pause
 
-Now ask yourself: which thread is it on? Is it about other people, your circumstances, or something in you?
+Let's breathe for a moment. Think of the one thing that weighs most tonight. Which thread is it on?
 
-[PAUSE 5 seconds, soft music]
+[PAUSE 6 seconds, soft music]
 
-That's it. Just giving it a place makes it weigh a little differently.
+Just giving it a place makes it a little lighter.
 
-And now, the last thread. The quietest one.
+## Third thread: you
 
-### Third thread: you (6:00-8:30)
+The last thread is the quietest. It's the voice that speaks when the house goes still. "You should be more patient." "You shouldn't be this tired."
 
-It's the voice that starts talking once everyone else has gone to sleep. "You should be more patient." "You should visit more." "You shouldn't be this tired." "You shouldn't be thinking about yourself."
+This is the only thread that is truly yours. Not what you feel; that comes on its own. But how you speak to yourself.
 
-This is the conflict no one sees, and the one that wears you down the most. Because there's no break from it. It follows you into the shower, to the grocery store, to bed.
+If a friend told you they were exhausted, and lost their patience yesterday over something small, what would you say? Probably: "That's normal. You're tired. You're doing the best you can."
 
-And here's the paradox: it's the only one of the three threads that is truly up to you. Not what you feel. That just shows up. But what you do with it. Whether you believe it or not. Whether you talk to yourself the way you'd talk to a friend in your shoes.
+Those words are for you, too.
 
-Try this. If a friend told you they'd been caring for their dad for months, barely sleeping, and that yesterday they lost it over something small, what would you say? Probably something like: "That's normal. You're exhausted. You're doing the best you can."
+Tonight, try saying it to yourself once, out loud or in your head. It may feel strange. Say it anyway.
 
-That sentence is for you, too.
+## Closing
 
-[PERSONAL DETAIL: a "should" you recognize in yourself, or one you've read in the comments]
-
-## Closing and message of comfort (8:30-10:00)
-
-Let's go back to that Tuesday. The brother who doesn't come. The test that keeps getting pushed back. The voice telling you you're doing it all wrong.
-
-Now you can see them separately. Your brother: ask for something specific, and if he says no, that no is his. The test: it's not up to you. Stop pushing the wall. And the voice: that one is yours. And you can start talking back to it differently.
+Look at the knot again. Your brother: ask clearly, and let his answer be his. The waiting: that's the sea, not you. And the voice: that one you can soften, starting tonight.
 
 What's up to you is smaller than you thought. And that's good news. Because it means you can let go of the rest.
 
-Let go of what isn't yours. You're carrying enough.
+## Closing ritual (phrase to remember, second time)
 
-If this time together helped a little, I'll be back on Wednesday with another conversation for caregivers. I'll be here.
+Keep this with you tonight: let go of what isn't yours. You're carrying enough. And whenever the storm comes back, come back here. Mongrid will be waiting.
 
-## Disclaimer (voice, at the end)
+## Disclaimer (voice)
 
-This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
+This isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
 
-## Notes on voice, music and images
+## Notes
 
-- Slow, unhurried voice. A real silence in the pause block.
-- Images: three tangled colored threads that come apart; an unread text on a phone; an empty waiting room; a kitchen table at night.
-- Music: soft piano, no lyrics.
-
-## Adaptation notes (Spanish → US English)
-
-- "Mamá" → "Mom"; "el papeleo, el dinero" → "the paperwork, the insurance, the bills" (insurance is a central stress for US caregivers).
-- Spanish helplines (024, 112) → 988 Suicide & Crisis Lifeline (in the voice) and 988 + 911 in the description.
-- "Supermercado" → "grocery store". The rest is a close translation.
+- Voice: Ted, slow and warm. A real silence in the pause.
+- Mystical as metaphor only: night, moon, candles, the sea. No signs, predictions or promises.
+- Images: three tangled threads that come apart; the small light in the storm.
+- Music: soft piano or ambient pads, no lyrics.
+- Adapted from the Spanish draft (Dec 2026): US context, 988, Mongrid's opening and closing rituals, subscribe call at 0:15, shortened from ~7 to ~4.5 minutes.
 
 ## Titles and thumbnails (proposal)
 
-- You're Not Tired of Caregiving. You're Fighting on Three Fronts.
-- Caring for a Parent: What's Up to You (and What Isn't)
-- "I Can't Handle All of This": A Stoic Idea for Caregivers
-- Thumbnail A: three tangled threads in open hands · text "Not all of it is yours"
-- Thumbnail B: silhouette at a window at night · text "Three fronts"
+- You're Not Tired. You're Fighting on Three Fronts.
+- Let Go of What Isn't Yours (A Stoic Night Reflection)
+- Thumbnail A: three tangled threads in open hands under a crescent moon · text "Not all of it is yours"
+- Thumbnail B: a lantern in a stormy window · text "Three fronts"
 
 ## Review
 
-- [ ] Personal details added and read out loud (workflow §5)
-- [ ] Quotes, facts and stories checked
+- [ ] Personal detail added (E17) and read out loud (workflow §5)
+- [ ] Quotes and facts checked
 - [ ] No medical advice; disclaimer and helplines in the description (workflow §7)
-
-## Results
-
-Logged in `../../08-metricas/output/metricas.csv` (at 7 and 30 days); the ranking comes out in `../../08-metricas/output/resumen.md`.
