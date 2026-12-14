@@ -1,6 +1,6 @@
 # Workflow de producción
 
-Cómo pasamos de una idea a un vídeo publicado en *Paz Durante la Tormenta*. Sirve para las 6 líneas de contenido y para el plan de pruebas (3 vídeos por semana, 8-12 minutos).
+Cómo pasamos de una idea a un vídeo publicado en *Paz Durante la Tormenta* (en inglés, *Peace in the Storm*, para el mercado de EEUU). Sirve para las 6 líneas de contenido y para el plan de pruebas (3 vídeos por semana, 8-12 minutos).
 
 Está inspirado en un post de Reddit sobre canales *faceless* hechos con IA, pero adaptado a este canal. Las cifras de aquel post (ingresos, RPM) no están verificadas y no las usamos para nada.
 
@@ -40,75 +40,80 @@ El post tiene razón en una cosa: nada de "bienvenidos de nuevo al canal". Pero 
 
 **Regla fija: la primera frase, antes de los 5 segundos, es una pregunta** que se hace quien cuida, en sus propias palabras. Después, antes de los 30 segundos, una escena en la que se reconozca.
 
-Tipos de gancho que funcionan en este nicho:
+Tipos de gancho que funcionan en este nicho (el contenido va en inglés de EEUU):
 
-- **Escena concreta**: "Son las tres de la mañana. Por fin se ha dormido. Y tú, en vez de descansar, te quedas mirando el techo."
-- **Lo que no se dice**: "Hay un cansancio que no se cuenta, porque parece que no tienes derecho a él."
-- **La pregunta que se hace quien cuida**: "¿Es normal sentir alivio cuando por fin te vas a casa del hospital?"
-- **Permiso**: "Si hoy no has podido con todo, este vídeo es para ti."
+- **Escena concreta**: "It's three in the morning. She's finally asleep. And instead of resting, you're lying there staring at the ceiling."
+- **Lo que no se dice**: "There's a kind of tired nobody talks about, because it feels like you're not allowed to have it."
+- **La pregunta que se hace quien cuida**: "Is it normal to feel relieved when you finally leave the hospital?"
+- **Permiso**: "If you couldn't hold it all together today, this video is for you."
 
-Prohibido en el gancho: datos alarmantes sobre la enfermedad, promesas ("esto lo cambiará todo"), urgencia artificial, culpa.
+Prohibido en el gancho: datos alarmantes sobre la enfermedad, promesas ("this will change everything"), urgencia artificial, culpa.
 
-Después del gancho, en una frase: qué se va a llevar quien escucha ("en los próximos minutos te dejo tres cosas que a mí me sirven en las noches malas").
+Después del gancho, en una frase: qué se va a llevar quien escucha ("in the next few minutes, I want to share three things that help me on the hard nights").
 
 ## 4. Prompt de guion
 
-Copiar en Claude, rellenar los corchetes, pegar la ficha de tema del día 1 y añadir al final el bloque "Para el prompt" del [modelo](modelos/README.md) elegido. Es un punto de partida: el guion final siempre pasa por la sección 5.
+Copiar en Claude, rellenar los corchetes, pegar la ficha de tema de `01-ideas` y añadir al final el bloque "Para el prompt" del [modelo](modelos/README.md) elegido. El prompt está en inglés porque el guion se escribe directamente en inglés de EEUU (no se traduce del español: traducido suena a traducción). Es un punto de partida: el guion final siempre pasa por la sección 5.
 
 ```text
-Eres guionista de "Paz Durante la Tormenta", un canal de YouTube de apoyo emocional
-para personas que acompañan a un familiar con una enfermedad grave (cuidadores).
-Quien escucha suele estar agotado, con miedo, con culpa o muy solo. A menudo ve el
-vídeo de noche, en una sala de espera o en el coche.
+You are the scriptwriter for "Peace in the Storm", a YouTube channel offering
+emotional support to family caregivers in the United States: people caring for
+a parent, spouse, child or other loved one with a serious illness. The viewer is
+often exhausted, scared, guilty or very alone. They often watch at night, in a
+hospital waiting room, or in the car in a parking lot.
 
-Escribe un guion de unas [1.300-1.700] palabras (8-12 minutos narrado con calma) sobre:
-[TEMA]
-Línea de contenido: [estoicismo | filosofía del consuelo | carta al cuidador |
-audio guiado | historia real | psicología práctica]
-Pregunta real de la que sale el tema: [PREGUNTA O COMENTARIO]
-Fuentes que puedes usar: [FUENTES]. No inventes citas, datos ni historias. Si
-citas a un autor, que sea una cita que conozcas con seguridad y di de quién es.
+Write a script of about [1,250-1,600] words (8-12 minutes, read slowly) about:
+[TOPIC]
+Content line: [stoicism | philosophy of consolation | letter to the caregiver |
+guided audio | story | practical psychology]
+The real question this comes from: [QUESTION OR COMMENT]
+Sources you may use: [SOURCES]. Do not invent quotes, data or stories. Only
+quote an author if you are certain of the quote, and say who said it.
 
-Estructura:
-1. Gancho (máx. 30 s): la primera frase, en menos de 5 segundos, es una pregunta
-   que se hace quien cuida. Después, una escena concreta o algo que sienta y no
-   diga. Nada de saludos, datos alarmantes, promesas ni clickbait. El objetivo es
-   que piense "esto va de mí".
-2. Promesa sencilla: una frase que diga qué se va a llevar.
-3. Desarrollo en 3-4 partes. Cada parte se abre con una frase que conecta con la
-   anterior y anuncia con calma lo que viene (un "hilo de acompañamiento", no
-   suspense). Cada parte incluye algo concreto que se pueda hacer o pensar hoy.
-4. Una pausa explícita a mitad del vídeo: invita a respirar o a parar un momento.
-5. Cierre: un mensaje de consuelo que no minimice lo que vive, una frase para
-   recordar y una invitación suave a volver ("si te ha acompañado, aquí estaré
-   el miércoles"). Sin pedir likes de forma insistente.
+Structure:
+1. Hook (max 30 s): the very first sentence, under 5 seconds, is a question the
+   caregiver asks themselves. Then a concrete scene, or something they feel and
+   don't say out loud. No greetings, no alarming facts, no promises, no
+   clickbait. The goal is for them to think "this is about me."
+2. A simple promise: one sentence on what they will take away.
+3. A body in 3-4 parts. Each part opens with a line that connects to the last
+   one and calmly says what comes next (a "thread of companionship", not
+   suspense). Each part includes something concrete they can do or think today.
+4. An explicit pause halfway through: invite them to breathe or stop for a moment.
+5. Closing: a message of comfort that doesn't minimize what they're living, one
+   line to remember, and a gentle invitation to come back ("if this kept you
+   company, I'll be here on Wednesday"). No pushy requests for likes.
 
-Tono y estilo:
-- Segunda persona (tú), cercano, frases cortas, como alguien que habla bajito
-  a un amigo. Español de [España / neutro].
-- Valida antes de aconsejar. Nunca "deberías", "tienes que" ni "piensa en
-  positivo". No compares sufrimientos.
-- Nada de consejo médico: no hables de tratamientos, medicación, pronósticos ni
-  síntomas. Si el tema roza lo médico, remite al equipo sanitario.
-- Nada de promesas espirituales o de curación.
-- Evita frases hechas de IA ("en el mundo de hoy", "sumerjámonos", "en
-  conclusión", "no es solo X, es Y"), listas con viñetas y exceso de adjetivos.
-- Deja 2-3 huecos marcados como [DETALLE PROPIO] donde yo añadiré una observación,
-  recuerdo o ejemplo personal.
+Tone and style:
+- Natural American English, second person ("you"), warm, short sentences, like
+  someone speaking softly to a friend. Use US settings and vocabulary (ER,
+  hospice, insurance calls, the pharmacy, the parking garage, a casserole from a
+  neighbor). Avoid British spellings and idioms.
+- Validate before advising. Never "you should", "you have to" or "stay
+  positive". Never compare suffering.
+- No medical advice: no treatments, medication, prognosis or symptoms. If the
+  topic gets close to medical, point to their care team.
+- No spiritual promises or promises of healing.
+- Avoid AI clichés ("in today's world", "let's dive in", "in conclusion",
+  "it's not just X, it's Y", "journey", "navigate"), bullet lists, and too many
+  adjectives.
+- Leave 2-3 gaps marked [PERSONAL DETAIL] where I will add a real observation,
+  memory or example.
+- Write numbers in words so the voice reads them naturally.
 
-Al final, fuera del guion, añade:
-- 3 títulos (máx. 60 caracteres), honestos, que respondan a lo que la persona
-  buscaría o sentiría. Sin mayúsculas gritonas ni promesas.
-- 2 ideas de miniatura (imagen + texto de máx. 4 palabras).
-- 3-5 capítulos con marca de tiempo aproximada.
-- Cualquier afirmación del guion que convenga verificar.
+At the end, outside the script, add:
+- 3 titles (max 60 characters), honest, matching what the person would search
+  or feel. No shouting caps, no promises.
+- 2 thumbnail ideas (image + text of max 4 words).
+- 3-5 chapters with approximate timestamps.
+- Any claim in the script that should be fact-checked.
 ```
 
 ## 5. Reescritura humana (el paso que nos hace "auténticos")
 
 Antes de pasar un guion a `revisado`:
 
-- [ ] Rellenar los huecos `[DETALLE PROPIO]` con algo verdadero: una observación, una experiencia, algo leído en un comentario (anonimizado).
+- [ ] Rellenar los huecos `[PERSONAL DETAIL]` (o `[DETALLE PROPIO]` en guiones antiguos) con algo verdadero: una observación, una experiencia, algo leído en un comentario (anonimizado).
 - [ ] Leerlo en voz alta entero. Cambiar todo lo que no diríamos así.
 - [ ] Quitar frases hechas, listas y repeticiones de otros vídeos del canal.
 - [ ] Comprobar que el gancho no se parece a los de los 5 vídeos anteriores.
@@ -120,7 +125,7 @@ Antes de pasar un guion a `revisado`:
 | Tarea | Herramienta | Regla de uso |
 |---|---|---|
 | Investigación y borrador | Claude | Borrador, nunca versión final. |
-| Voz | ElevenLabs (plan de pago) | Una sola voz de librería para todo el canal, siempre la misma. Nunca imitar a una persona real. Detalles en [voz-e-imagen.md](voz-e-imagen.md). |
+| Voz | ElevenLabs (plan de pago) | Voces de librería en inglés de EEUU, una fija por línea de contenido. Nunca imitar a una persona real. Detalles en [voz-e-imagen.md](voz-e-imagen.md). |
 | Imágenes y miniaturas | Midjourney (plan de pago) + stock (Pexels) | Estilo ilustrado fijo del canal, una imagen por escena, sincronizada con la narración. Nada de pacientes realistas generados por IA. Ver [voz-e-imagen.md](voz-e-imagen.md). |
 | Movimiento | Runway / Pika, o zoom lento en CapCut | Poco y lento. Este canal se escucha más que se mira. |
 | Edición | CapCut Pro / DaVinci Resolve | Subtítulos revisados a mano, capítulos, música suave sin letra. |
@@ -134,9 +139,9 @@ Este canal lo ve gente en momentos muy frágiles. No es opcional.
 
 - **Sin consejo médico.** Ni tratamientos, ni medicación, ni pronósticos.
 - **Aviso fijo** en la descripción y, en los vídeos sensibles, también dicho en voz al final:
-  > Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales sanitarios ni de salud mental. Si estás pasando por un momento muy difícil o tienes pensamientos de hacerte daño, llama al 024 (línea de atención a la conducta suicida, gratuita y 24 h) o al 112 en caso de emergencia.
-- **Teléfonos por país**: de momento solo España (024, 112). Cuando se decida idioma y público, añadir los del resto de países aquí.
-- **Comentarios**: revisar a diario. Si alguien expresa ideas de hacerse daño, responder con calidez y con el teléfono de ayuda de su país, sin diagnosticar ni prometer. Fijar un comentario con los teléfonos en cada vídeo.
+  > This channel offers emotional support and is not a substitute for medical or mental health care. If you're going through a very hard time or having thoughts of harming yourself, call or text 988 (Suicide & Crisis Lifeline, free, 24/7). In an emergency, call 911.
+- **Teléfonos**: EEUU, 988 (llamada o SMS) y 911. Si en los comentarios escribe alguien de otro país, responder con la línea de ayuda de su país (buscarla antes de contestar).
+- **Comentarios**: revisar a diario. Si alguien expresa ideas de hacerse daño, responder con calidez (en inglés) y con el 988, o la línea de su país si no está en EEUU, sin diagnosticar ni prometer. Fijar un comentario con los teléfonos en cada vídeo.
 - **Privacidad**: nada de datos que identifiquen a quien escribe, aunque lo haya contado en público.
 
 ## 8. Títulos, miniaturas y CTR
@@ -152,12 +157,12 @@ Adaptado del comentario de r/AppBuilding sobre canales de distribución sin publ
 
 | Canal | Cómo lo usamos aquí |
 |---|---|
-| **SEO** | Títulos y descripciones que responden a búsquedas reales ("cómo cuidar sin agotarse", "culpa del cuidador"). Descripción de 150-300 palabras con capítulos. |
+| **SEO** | Títulos y descripciones en inglés que responden a búsquedas reales en EEUU ("caregiver burnout", "caregiver guilt", "how to cope when a parent has cancer"). Descripción de 150-300 palabras con capítulos. |
 | **AEO** (que los asistentes de IA nos citen) | Transcripción revisada y descripción que responde la pregunta en las 2 primeras frases. |
 | **UGC** (contenido de la audiencia) | Cartas y preguntas de espectadores, con permiso y anonimizadas, como base de "Cartas al cuidador". |
 | **Building in public** | Opcional: un post mensual en Comunidad contando qué hemos aprendido de los comentarios. Nunca cifras de ingresos. |
-| **Contacto con quien lo necesita** | Ofrecer los vídeos como recurso gratuito a asociaciones de pacientes y cuidadores. Nunca mensajes en frío a personas concretas ni en grupos de duelo. |
-| **Newsletter** | Más adelante: "Carta semanal al cuidador", un texto corto y el vídeo de la semana. |
+| **Contacto con quien lo necesita** | Ofrecer los vídeos como recurso gratuito a organizaciones de cuidadores y de pacientes de EEUU (por ejemplo, grupos locales de apoyo o trabajadores sociales de hospitales). Nunca mensajes en frío a personas concretas ni en grupos de duelo. |
+| **Newsletter** | Más adelante: "A Weekly Letter to the Caregiver", un texto corto y el vídeo de la semana. |
 | **Lead magnet** | Más adelante: un audio guiado descargable para las noches difíciles. |
 
 Empezar solo con SEO, AEO y UGC. El resto, cuando haya 20-30 vídeos.
@@ -168,8 +173,8 @@ El canal se sostiene sobre todo con el apoyo voluntario de quien quiera y pueda,
 
 - **Desde el primer vídeo:** enlace a Ko-fi en la descripción (plantilla en [plantillas/descripcion.md](plantillas/descripcion.md)).
 - **Al entrar en el Programa de Socios de YouTube** (hoy: 500 suscriptores, 3 vídeos públicos en 90 días y 3.000 horas de visualización en 12 meses; comprobar en YouTube Studio): activar Super Thanks y membresías. Los anuncios llegan más tarde (1.000 suscriptores y 4.000 horas).
-- **Cómo se menciona en voz:** una frase al final, como mucho en 1 de cada 3 vídeos, después del mensaje de consuelo. Ejemplo: *"Si alguna vez quieres y puedes apoyar este canal, tienes un enlace en la descripción. Y si no, que estés aquí ya es mucho."*
-- **Nunca:** en los audios guiados, en el gancho, en vídeos sobre los momentos más duros, ni al responder a alguien que está mal. Nada de culpa ("sin tu ayuda este canal desaparecerá").
+- **Cómo se menciona en voz:** una frase al final, como mucho en 1 de cada 3 vídeos, después del mensaje de consuelo. Ejemplo: *"If you ever want to, and you're able to, support this channel, there's a link in the description. And if not, just being here means a lot."*
+- **Nunca:** en los audios guiados, en el gancho, en vídeos sobre los momentos más duros, ni al responder a alguien que está mal. Nada de culpa ("without your help this channel will disappear").
 - Las membresías, cuando lleguen, ofrecen extras sin dejar a nadie sin el contenido de ayuda: por ejemplo, audios guiados largos o la carta semanal antes.
 
 ## 11. Revisión

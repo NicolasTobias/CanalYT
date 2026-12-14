@@ -6,7 +6,7 @@ Cómo suena y cómo se ve el canal, y cómo se junta todo escena a escena. Lo us
 
 Cada escena tiene un número (`E01`, `E02`...). Ese número se repite en el texto de la hoja de escenas, en el clip de voz (`E01.mp3`) y en la imagen (`E01.png`). Así, en el montaje, cada imagen dura exactamente lo que dura su frase y cambia cuando cambia la idea. Lo que se ve siempre va con lo que se dice.
 
-- Duración de una escena: 5-15 segundos (unas 10-35 palabras).
+- Duración de una escena: 5-15 segundos (unas 12-38 palabras en inglés).
 - Si una idea necesita más de 15 segundos, se parte en dos escenas (`E07a`, `E07b`) con dos imágenes.
 - Las pausas del guion son escenas sin voz, solo imagen y música.
 
@@ -15,21 +15,27 @@ Cada escena tiene un número (`E01`, `E02`...). Ese número se repite en el text
 ### Plan
 
 - Hace falta un plan de pago: el gratuito no permite uso comercial.
-- Cálculo de uso: 12 vídeos al mes × ~9 minutos ≈ **110 minutos de voz al mes**, más repeticiones. El plan más barato (Starter, unos 30 minutos al mes) se queda corto; hay que mirar el siguiente nivel en la página de precios de ElevenLabs antes de pagar, porque los precios cambian.
+- Cálculo de uso (en inglés se lee algo más rápido, unas 150 palabras por minuto): 12 vídeos al mes × ~9 minutos ≈ **110 minutos de voz al mes**, más repeticiones. El plan más barato (Starter, unos 30 minutos al mes) se queda corto; hay que mirar el siguiente nivel en la página de precios de ElevenLabs antes de pagar, porque los precios cambian.
 
-### Elegir la voz del canal (una sola vez)
+### Elegir las voces del canal (una sola vez)
 
-1. En la biblioteca de voces, filtrar por español y acento de España.
-2. Buscar una voz cálida, adulta, tranquila, que no suene a anuncio ni a locutor de radio.
-3. Probar 3-4 voces con el mismo párrafo (por ejemplo, el gancho del vídeo 1) y escucharlas con auriculares, de noche, como las escuchará quien cuida.
-4. Apuntar el nombre y el ID de la voz elegida en `../CLAUDE.md`. No se cambia más.
+El canal usa varias voces, **una fija por línea de contenido**, para que cada línea tenga su propia personalidad y quien escucha la reconozca. Una misma línea nunca cambia de voz.
+
+1. En la biblioteca de voces, filtrar por inglés y acento americano (*American*).
+2. Buscar voces cálidas, adultas y tranquilas, de ambos sexos, que no suenen a anuncio ni a locutor de radio.
+3. Probar varias voces con el mismo párrafo (por ejemplo, el gancho del vídeo 1 en inglés) y escucharlas con auriculares, de noche, como las escuchará quien cuida.
+4. Asignar una voz a cada línea y apuntar nombre e ID en la tabla de configuración de `../CLAUDE.md`. Sugerencia de partida:
+   - L01 Estoicismo y L02 Filosofía del consuelo: voz madura y reflexiva.
+   - L03 Cartas al cuidador y L04 Audios guiados: voz muy suave e íntima (la más tranquila de todas para L04).
+   - L05 Historias: voz de narrador cálido.
+   - L06 Psicología práctica: voz clara y cercana.
 5. Nunca usar una voz que imite a una persona real ni clonar la voz de nadie sin su permiso.
 
 ### Ajustes de partida (afinar con las primeras pruebas)
 
 | Ajuste | Valor | Por qué |
 |---|---|---|
-| Modelo | Multilingual v2 | Estable y natural en español en textos largos. Probar también el modelo más reciente y quedarse con el que suene mejor. |
+| Modelo | Multilingual v2 | Estable y natural en textos largos. Probar también el modelo más reciente y quedarse con el que suene mejor. |
 | Estabilidad | 60-70 % | Voz constante entre clips, sin altibajos. |
 | Similitud | ~75 % | |
 | Estilo | 0-10 % | Más estilo exagera la emoción. |
@@ -39,7 +45,7 @@ Una vez elegidos, los ajustes se apuntan aquí y no se tocan entre clips: si cam
 
 ### Trucos para que suene natural
 
-- Escribir los números con letras ("dos mil años", "las tres de la mañana").
+- Escribir los números con letras ("two thousand years", "three in the morning").
 - Puntos y comas para respirar. Los puntos suspensivos alargan la pausa.
 - Las pausas largas (5 segundos o más) no se generan con la voz: se ponen en el montaje.
 - Generar cada escena con la frase anterior como contexto si la herramienta lo permite, para que la entonación encaje.

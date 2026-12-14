@@ -20,11 +20,11 @@
 | 7:00-9:00 | Opción 3: enfrentarlo | Mirar el dragón con calma: nombrar la emoción, aceptarla, hablar de ella con alguien. |
 | 9:00-10:30 | Final esperanzador | No hay que elegir una sola opción para siempre. Cada día se elige otra vez. La ciudad sigue en pie. Frase para recordar. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** el agotamiento del cuidador.
-- **Pregunta (5 s):** "¿Desde cuándo no duermes una noche entera?"
-- **Frase final:** "Cuidar de tu ciudad también es cuidar de quien amas."
+- **Tema:** caregiver burnout.
+- **Pregunta (5 s):** "When was the last time you slept through the night?"
+- **Frase final:** "Taking care of your city is also taking care of the person you love."
 
 ## Trampas en este nicho
 
@@ -34,9 +34,9 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "El dragón y la ciudad": la ciudad es lo que quien cuida está
-perdiendo (salud, vínculos, calma); el dragón es [AGOTAMIENTO / SOLEDAD / CULPA /
-MIEDO], nunca la enfermedad del familiar. Presenta tres opciones (refugio,
-murallas, enfrentarlo) con su coste y su recompensa, y cierra diciendo que cada
-día se puede elegir otra vez.
+Use the "Dragon and the City" model: the city is what the caregiver is slowly
+losing (health, relationships, calm); the dragon is [EXHAUSTION / LONELINESS /
+GUILT / FEAR], never the loved one's illness. Present three options (shelter,
+walls, facing it) with their cost and their reward, and close by saying they
+get to choose again every day.
 ```

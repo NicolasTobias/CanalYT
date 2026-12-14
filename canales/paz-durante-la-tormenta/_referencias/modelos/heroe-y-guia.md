@@ -20,11 +20,11 @@
 | 7:00-9:00 | Cómo usarla mañana | Cuándo, dónde, qué hacer si no sale. |
 | 9:00-10:30 | Final esperanzador | Devolver el protagonismo: "Tú ya sabes hacer esto. Solo te faltaba ponerle nombre." |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** respiración para los minutos antes de una mala noticia.
-- **Pregunta (5 s):** "¿Qué haces con las manos mientras esperas a que salga el médico?"
-- **Frase final:** "El camino es tuyo. Yo solo te acompaño un rato."
+- **Tema:** breathing for the minutes before bad news.
+- **Pregunta (5 s):** "What do you do with your hands while you wait for the doctor to come out?"
+- **Frase final:** "The road is yours. I'm just here to walk a little of it with you."
 
 ## Trampas en este nicho
 
@@ -34,9 +34,9 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "Héroe y guía": quien escucha es el protagonista y el canal solo
-acompaña. Reconoce lo que ya hace bien, nombra el obstáculo de este tramo
-([OBSTÁCULO]) y enséñale una herramienta concreta y con base ([TÉCNICA Y
-FUENTE]), con una práctica breve a mitad del vídeo. Cierra devolviéndole el
-protagonismo.
+Use the "Hero and Guide" model: the viewer is the hero and the channel only
+walks alongside. Recognize what they already do well, name the obstacle of
+this stretch ([OBSTACLE]) and teach one concrete, evidence-based tool
+([TECHNIQUE AND SOURCE]), with a short practice halfway through. Close by
+handing the hero role back to them.
 ```

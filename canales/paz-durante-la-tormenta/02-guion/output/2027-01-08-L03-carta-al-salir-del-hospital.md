@@ -1,109 +1,110 @@
 ---
-titulo: Carta para cuando sales del hospital y sientes alivio
+titulo: A Letter for When You Leave the Hospital and Feel Relief
 linea: 03 Cartas al cuidador
 modelo: Panel emocional
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 9 min
 fecha_publicacion: 2027-01-08 (propuesta)
-pregunta_origen: "Me siento fatal por sentir alivio cuando me voy del hospital" (confirmar con comentarios reales)
+pregunta_origen: "I feel terrible for feeling relieved when I leave the hospital" (confirmar con comentarios reales)
 fuentes: ninguna externa (carta personal)
-voz: ElevenLabs (voz del canal)
+voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
 etiqueta_sintetico: no
 ---
 
 <!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/panel-emocional.md -->
+<!-- Guion en inglés de EEUU (versión 2: adaptada del borrador en español) -->
 <!-- Formato carta: se lee como si se escribiera a una sola persona. -->
 
 ## Gancho (0:00-0:30)
 
-¿Es normal sentir alivio al salir del hospital, y culpa por sentirlo?
+Is it normal to feel relieved when you leave the hospital, and guilty for feeling it?
 
-Querida persona que cuida:
+Dear caregiver,
 
-Te escribo para ese momento exacto. Cuando las puertas automáticas se abren y te da el aire de la calle en la cara. Cuando buscas las llaves del coche, o esperas el autobús, y notas que respiras distinto.
+I'm writing to you for that exact moment. When the sliding doors open and the outside air hits your face. When you're digging for your keys in the parking garage, or waiting for the elevator down, and you notice you're breathing differently.
 
 ## Promesa (0:30-0:45)
 
-Esta carta es para mirar juntos lo que sientes en ese momento. Una cosa cada vez, sin prisa. Porque es mucho para sentirlo todo a la vez y en silencio.
+This letter is for looking at what you feel in that moment, together. One thing at a time, no rush. Because it's a lot to feel all at once, and in silence.
 
 ## Desarrollo
 
-### El alivio (0:45-2:00)
+### Relief (0:45-2:00)
 
-Lo primero que llega, muchas veces, es el alivio.
+The first thing that comes, a lot of the time, is relief.
 
-Se nota en los hombros, que bajan un poco. En el pecho, que se abre. En las ganas repentinas de un café, de música, de no hablar con nadie.
+You feel it in your shoulders, which drop a little. In your chest, which opens up. In the sudden craving for a coffee, for music, for not talking to anyone at all.
 
-Y casi a la vez llega un pensamiento: "¿Cómo puedo sentirme aliviado si le he dejado ahí?".
+And almost at the same time, a thought shows up: "How can I feel relieved when I just left them there?"
 
-Quiero decirte algo con mucho cuidado: el alivio no significa que quieras menos. Significa que tu cuerpo ha estado horas en alerta, y por fin puede soltar. Es tu cuerpo diciendo "gracias". Nada más.
+I want to say something very gently: relief doesn't mean you love them less. It means your body has been on alert for hours, and it can finally let go. It's your body saying "thank you." That's all.
 
-### La culpa (2:00-3:30)
+### Guilt (2:00-3:30)
 
-Y detrás del alivio, la culpa.
+And right behind the relief comes guilt.
 
-Se nota como un peso en el estómago. Como una voz que hace inventario: "No le has preguntado si quería agua", "Te has ido diez minutos antes", "Deberías haberte quedado".
+It feels like a weight in your stomach. Like a voice taking inventory: "You didn't ask if they wanted water." "You left ten minutes early." "You should have stayed."
 
-La culpa, a veces, es el amor que no sabe dónde ponerse. Quieres hacer más porque te importa mucho, y como no puedes hacerlo todo, te lo reprochas.
+Guilt, sometimes, is love that doesn't know where to go. You want to do more because you care so much, and since you can't do everything, you blame yourself.
 
-Si te sirve: casi todas las personas que cuidan sienten esta culpa. Casi todas. No estás solo en ella, aunque nadie la cuente en voz alta.
+If it helps: almost every caregiver feels this guilt. Almost all of them. You're not alone in it, even if nobody says it out loud.
 
-[DETALLE PROPIO: una frase que hayas oído o leído de alguien que sentía esta culpa]
+[PERSONAL DETAIL: something you've heard or read from someone who felt this guilt]
 
 ### Pausa (3:30-4:00)
 
-Vamos a parar un momento.
+Let's stop for a moment.
 
-¿Cuál de estas dos has sentido hoy? ¿El alivio, la culpa, o las dos a la vez?
+Which of these have you felt today? The relief, the guilt, or both at once?
 
-[PAUSA 5 segundos]
+[PAUSE 5 seconds]
 
-Lo que sea que hayas respondido, está bien.
+Whatever your answer was, it's okay.
 
-### La rabia (4:00-5:15)
+### Anger (4:00-5:15)
 
-Hay una tercera emoción de la que se habla menos: la rabia.
+There's a third feeling people talk about less: anger.
 
-Rabia porque esto le está pasando a alguien que quieres. Rabia con la enfermedad, con el aparcamiento, con la máquina de café que no funciona. Rabia, a veces, con la propia persona enferma, y eso es lo que más cuesta admitir.
+Anger that this is happening to someone you love. Anger at the illness, at the parking ticket, at the vending machine that ate your dollar. Anger, sometimes, at the person who's sick, and that's the hardest one to admit.
 
-Se nota en la mandíbula apretada. En el volante agarrado con fuerza. En un portazo que no querías dar.
+You feel it in a tight jaw. In your hands gripping the steering wheel. In a door you didn't mean to slam.
 
-La rabia no te convierte en mala persona. Es la respuesta natural ante algo injusto. Lo que importa no es no sentirla, sino no dejar que decida por ti. A veces basta con nombrarla: "Estoy enfadado". Solo eso ya la hace un poco más pequeña.
+Anger doesn't make you a bad person. It's a natural response to something unfair. What matters isn't never feeling it; it's not letting it make your decisions. Sometimes just naming it is enough: "I'm angry." That alone makes it a little smaller.
 
-### El miedo (5:15-6:30)
+### Fear (5:15-6:30)
 
-Y por debajo de todo, a menudo, el miedo.
+And underneath all of it, very often, there's fear.
 
-El que aparece cuando suena el teléfono a una hora rara. El que te hace mirar la cara del médico buscando pistas. El que, al salir del hospital, se queda contigo en el coche.
+The fear that shows up when your phone rings at a strange hour. The fear that makes you study the doctor's face for clues. The fear that, when you leave the hospital, gets in the car with you.
 
-No voy a decirte que no tengas miedo. Sería mentira. Solo quiero que sepas que el miedo y el cariño viajan juntos. Tienes miedo porque te importa. Y que puedes tener miedo y, aun así, llegar a casa, cenar algo, y dormir un poco.
+I'm not going to tell you not to be afraid. That would be a lie. I just want you to know that fear and love travel together. You're afraid because you care. And you can be afraid and still drive home, eat something, and get a little sleep.
 
-[DETALLE PROPIO: un pequeño ritual para cuando el miedo aprieta, propio o de un espectador]
+[PERSONAL DETAIL: a small ritual for when the fear gets tight, yours or a viewer's]
 
-### Todas juntas (6:30-7:45)
+### All of them together (6:30-7:45)
 
-Alivio, culpa, rabia, miedo. Puede que en el trayecto del hospital a casa las hayas sentido todas. Puede que en el mismo semáforo.
+Relief, guilt, anger, fear. On the drive home from the hospital, you might have felt every one of them. Maybe at the same red light.
 
-Eso no significa que estés mal. Significa que estás viviendo algo enorme, y que tu corazón está intentando hacerle sitio.
+That doesn't mean something's wrong with you. It means you're living through something enormous, and your heart is trying to make room for it.
 
-Caben todas. Caben en una misma persona y en una misma tarde.
+They all fit. They fit in one person, and in one afternoon.
 
 ## Cierre y mensaje de consuelo (7:45-9:00)
 
-Así que cuando hoy, o mañana, salgas por esas puertas y notes que respiras distinto, quiero que te acuerdes de esta carta.
+So when you walk out through those doors, today or tomorrow, and notice you're breathing differently, I want you to remember this letter.
 
-Puedes sentir alivio. Puedes sentir culpa. Puedes sentirlo todo. Y debajo de todo eso, cuando se calme un poco el ruido, casi siempre queda lo mismo: ternura. Las ganas de volver mañana.
+You can feel relief. You can feel guilt. You can feel all of it. And underneath, when the noise settles a little, there's almost always the same thing left: tenderness. Wanting to come back tomorrow.
 
-Sentirlo todo no es fallar. Es querer mucho.
+Feeling all of it isn't failing. It's loving a lot.
 
-Con cariño,
-Paz Durante la Tormenta
+With love,
+Peace in the Storm
 
-Si esta carta te ha acompañado, el lunes vuelvo con otra conversación para quienes cuidan.
+If this letter kept you company, I'll be back on Monday with something for the end of the day.
 
 ## Aviso (voz, final)
 
-Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales. Si estás pasando por un momento muy difícil, en la descripción tienes teléfonos de ayuda gratuitos.
+This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
 
 ## Notas de voz, música e imágenes
 
@@ -113,11 +114,11 @@ Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesion
 
 ## Títulos y miniaturas (propuesta)
 
-- Carta para cuando sales del hospital y sientes alivio
-- Alivio y culpa al salir del hospital: una carta para quien cuida
-- ¿Es normal sentir alivio al dejar el hospital?
-- Miniatura A: puertas de hospital al atardecer · texto "Alivio y culpa"
-- Miniatura B: sobre de carta sobre un asiento de coche · texto "Para ti"
+- A Letter for When You Leave the Hospital and Feel Relief
+- Relief and Guilt After a Hospital Visit: A Letter for Caregivers
+- Is It Normal to Feel Relieved Leaving the Hospital?
+- Miniatura A: puertas de hospital al atardecer · texto "Relief and guilt"
+- Miniatura B: sobre de carta sobre un asiento de coche · texto "For you"
 
 ## Revisión
 

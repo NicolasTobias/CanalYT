@@ -19,11 +19,11 @@
 | 5:30-8:00 | Con uno mismo | Culpa, rabia, cansancio, el "debería". El conflicto más silencioso. |
 | 8:00-10:30 | Final esperanzador | Lo que depende de ti es más pequeño de lo que creías, y eso es una buena noticia: puedes soltar el resto. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** "no puedo con todo".
-- **Pregunta (5 s):** "¿Y si no estás cansado de cuidar, sino de pelear en tres frentes a la vez?"
-- **Frase final:** "Suelta lo que no es tuyo. Ya llevas bastante."
+- **Tema:** "I can't do it all."
+- **Pregunta (5 s):** "What if you're not tired of caregiving, but tired of fighting on three fronts at once?"
+- **Frase final:** "Let go of what isn't yours. You're carrying enough."
 
 ## Trampas en este nicho
 
@@ -33,8 +33,9 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "Los tres conflictos": separa la situación de [TEMA] en tres hilos
-(con los demás, con las circunstancias, con uno mismo) y para cada uno distingue
-lo que depende de quien cuida y lo que no. No busques villanos. Cierra con la
-idea de que soltar lo que no depende de uno es un alivio, no una derrota.
+Use the "Three Great Conflicts" model: split the situation of [TOPIC] into three
+threads (with other people, with circumstances, with yourself) and for each one
+separate what depends on the caregiver and what doesn't. No villains. Close
+with the idea that letting go of what doesn't depend on you is a relief, not
+a defeat.
 ```

@@ -6,12 +6,12 @@ Estructuras narrativas para los guiones del canal. Están inspiradas en táctica
 
 Todo modelo, sea cual sea, cumple esto:
 
-1. **Pregunta en los primeros 5 segundos.** La primera frase es una pregunta que se hace quien cuida, en sus palabras. Ejemplo: "¿Y si lo que sientes no es egoísmo, sino agotamiento?"
+1. **Pregunta en los primeros 5 segundos.** La primera frase es una pregunta que se hace quien cuida, en sus palabras. Ejemplo: "What if what you're feeling isn't selfishness, but exhaustion?"
 2. **Reconocimiento antes de los 30 segundos.** Una escena concreta en la que se reconozca.
 3. **Promesa sencilla.** Una frase que diga qué se va a llevar.
 4. **Hilos de acompañamiento**, no suspense: cada parte anuncia con calma la siguiente.
 5. **Una pausa a mitad del vídeo** para respirar.
-6. **Final esperanzador y honesto.** Se reconoce que la situación es dura y se deja una luz pequeña y real: una frase para recordar, un gesto para hoy, la invitación a volver. Nunca "todo saldrá bien" ni promesas de curación.
+6. **Final esperanzador y honesto.** Se reconoce que la situación es dura y se deja una luz pequeña y real: una frase para recordar, un gesto para hoy, la invitación a volver. Nunca "everything will be okay" ni promesas de curación.
 7. **Sin consejo médico**, sin datos alarmantes, sin culpa.
 
 ## Los modelos
@@ -30,7 +30,7 @@ Todo modelo, sea cual sea, cumple esto:
 ## Herramientas que se usan dentro de cualquier modelo
 
 - **Ganchos** (*Story Hooks*, *Curious Tales*, *Secrets & Puzzles*): la pregunta de los 5 segundos debe abrir algo que quien escucha quiera cerrar, sin engañar.
-- **El detalle concreto** (*Rolls Royce Moment*): un detalle pequeño y verdadero vale más que diez adjetivos. "El vaso de agua que se queda en la mesilla" en vez de "un momento muy difícil".
+- **El detalle concreto** (*Rolls Royce Moment*): un detalle pequeño y verdadero vale más que diez adjetivos. "The glass of water left on the nightstand" en vez de "a very hard moment".
 - **Tres es el número mágico** (*Three is the Magic Number*): tres ideas, tres gestos, tres frases. No más.
 - **Dejar fuera** (*Leave it Out*): no explicarlo todo. Dejar que quien escucha ponga su propia historia en el hueco.
 - **Finales** (*Happy Ever Afters*): el final cierra el círculo del gancho y devuelve la pregunta del principio, ya respondida.
@@ -39,6 +39,6 @@ Todo modelo, sea cual sea, cumple esto:
 ## Cómo usarlos
 
 1. En el día 1 del ciclo (etapa 01-ideas), asignar un modelo a cada tema.
-2. Añadir al prompt de guion de workflow §4 el bloque "Para el prompt" del modelo elegido.
+2. Añadir al prompt de guion de workflow §4 el bloque "Para el prompt" del modelo elegido (en inglés, como el prompt).
 3. Apuntar el modelo en la cabecera del guion (`modelo:`).
 4. Al revisar resultados a los 30 días, comparar también por modelo, no solo por línea.

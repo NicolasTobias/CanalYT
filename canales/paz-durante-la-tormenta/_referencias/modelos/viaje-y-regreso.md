@@ -19,11 +19,11 @@
 | 6:00-8:30 | La vuelta | Volver a casa (cada noche, o al final) y ver lo de siempre con otros ojos. |
 | 8:30-10:30 | Final esperanzador | Lo que te traes de vuelta: paciencia, ternura, saber qué importa. No compensa el dolor, pero es tuyo. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** la sala de espera.
-- **Pregunta (5 s):** "¿Por qué una sala de espera puede ser el lugar más solitario del mundo?"
-- **Frase final:** "Nadie elige este viaje. Pero lo que traes de vuelta, eso sí es tuyo."
+- **Tema:** the waiting room.
+- **Pregunta (5 s):** "Why can a hospital waiting room feel like the loneliest place on earth?"
+- **Frase final:** "Nobody chooses this trip. But what you bring back with you, that's yours."
 
 ## Trampas en este nicho
 
@@ -33,8 +33,8 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "Viaje y regreso": casa → entrada en el mundo de la enfermedad
-([HOSPITAL / CONSULTA / CASA CONVERTIDA EN HOSPITAL]) → sus reglas extrañas →
-vuelta a casa con otros ojos → lo que se trae de vuelta. No romantices el
-sufrimiento ni describas procedimientos médicos.
+Use the "Voyage and Return" model: home → entering the world of the illness
+([HOSPITAL / CLINIC / HOME TURNED INTO A HOSPITAL ROOM]) → its strange rules →
+coming home and seeing things with new eyes → what you bring back. Don't
+romanticize suffering and don't describe medical procedures.
 ```
