@@ -1,164 +1,159 @@
-# Lote 01 · Publicación
+# Lote 01 · Publicación en Mongrid
 
-Kit para subir los 6 vídeos al canal de EEUU. Todo lo que se publica va en inglés americano. Cada descripción sigue [la plantilla](../../_referencias/plantillas/descripcion.md); aquí solo va la parte propia de cada vídeo. Debajo de cada una se pega el bloque fijo (aviso con 988 y 911, Ko-fi y hashtags) y se publica el comentario fijado de la plantilla.
+Kit para subir los 6 vídeos al canal **Mongrid** (EEUU). Todo lo que se publica va en inglés americano. Cada descripción sigue [la plantilla](../../_referencias/plantillas/descripcion.md); aquí solo va la parte propia de cada vídeo. Debajo de cada una se pega el bloque fijo (Mongrid, campana, aviso con 988 y 911, Ko-fi y hashtags) y se publica el comentario fijado de la plantilla.
 
-Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados: se ajustan con los tiempos reales del montaje.
+Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados: se ajustan con los tiempos reales del montaje. Cada vídeo tiene además su Short (texto al final de cada guion), que se publica 1-2 días después enlazando al vídeo.
 
-**Miniaturas:** el prompt lleva el bloque de estilo del canal; el texto se añade en el editor (letra sans serif redondeada, blanco cálido, máximo 4 palabras, en el tercio izquierdo).
+**Miniaturas:** el prompt lleva el bloque de estilo místico del canal; el texto se añade en el editor (letra sans serif redondeada, blanco cálido o dorado suave, máximo 4 palabras, en el tercio izquierdo).
 
 ---
 
-## 1 · Monday, Jan 4 · L01 Estoicismo
+## 1 · Monday, Jan 4 · L01 Sabiduría antigua
 
-*El guion en inglés lo está preparando el hilo de automatización del vídeo 1: revisar título y capítulos cuando esté.*
+*Guion en la PR #2 (hilo de automatización del vídeo 1), que se está acortando al formato Mongrid: revisar título y capítulos cuando esté.*
 
-**Title:** You're Not Tired of Caregiving. You're Fighting on Three Fronts.
-**A/B alternative:** Caring for a Loved One: What's in Your Control (and What Isn't)
+**Title:** Not Everything Is Yours to Carry
+**A/B alternative:** An Old Sage's Answer for When You Can't Do It All
 
 **Description:**
 
-When you're caring for someone, the hits come from three places at once: other people, your circumstances, and the voice in your own head. In this video we pull those three threads apart, with an idea from the Stoic philosopher Epictetus, so you can see what you're allowed to set down.
+When everything hits at once, it can feel like you're fighting on three fronts: other people, your circumstances, and the voice in your own head. An old Stoic sage, Epictetus, left us a simple idea for nights like this: some things are up to us, and some are not.
 
-00:00 Three hits in one day
-00:48 What's up to you (and what isn't)
-01:41 The first thread: other people
-03:08 The second thread: circumstances
-04:10 A pause
-04:33 The third thread: you
-06:00 Let go of what isn't yours
+00:00 Three storms at once
+[mm:ss] What's yours, and what isn't
+[mm:ss] Letting go
 
 Source: Epictetus, *Enchiridion*, chapter 1.
 
-**Tags:** family caregiver, caregiver burnout, stoicism, Epictetus, dichotomy of control, caregiver support
+**Tags:** stoicism, Epictetus, overwhelmed, letting go, comfort, hard times
 
-**Thumbnail A:** `two hands holding a tangled knot of red, ochre and blue threads, warm lamp light, dark background` · text: **Not all of it is yours**
-**Thumbnail B:** `a person seen from behind at a night window, three thin colored threads hanging from the window frame` · text: **Three fronts**
+**Thumbnail A:** `two hands holding a tangled knot of red, ochre and blue threads under a starry sky, candlelight` · text: **Not all of it is yours**
+**Thumbnail B:** `a figure seen from behind at a night window, a crescent moon, three thin colored threads` · text: **Let it go**
 
 ---
 
-## 2 · Wednesday, Jan 6 · L02 Filosofía del consuelo
+## 2 · Wednesday, Jan 6 · L02 Consuelo
 
-**Title:** You Don't Have to Be Strong
-**A/B alternative:** "Stay Strong": What Nobody Tells Caregivers
+**Title:** You Don't Have to Be Strong Tonight
+**A/B alternative:** For the Nights When "Stay Strong" Isn't Enough
 
 **Description:**
 
-Everyone keeps telling you to stay strong. This video is here to tell you the opposite: caregiving is hard, there will be bad days, and what keeps you going isn't strength. It's meaning, company and rest.
+Everyone keeps telling you to stay strong. This is a quiet reminder of the opposite: you're allowed to be tired, scared, and still here. What carries you through hard nights isn't strength. It's meaning, company and rest.
 
-00:00 "You've got to stay strong"
-00:45 The truth about caregiving
-03:00 The bad days
-05:30 A pause
-06:00 What actually holds you up
-08:30 You don't have to be strong
+00:00 "Stay strong"
+00:30 The truth about hard seasons
+01:40 The heavier nights
+03:00 A breath
+03:20 What really holds you
+04:10 You just have to be here
 
 Source: Seneca, *Letters to Lucilius*, Letter 13.
 
-**Tags:** stay strong, family caregiver, caring for a sick parent, Seneca, comfort, toxic positivity
+**Tags:** you don't have to be strong, comfort, hard times, Seneca, toxic positivity, emotional support
 
-**Thumbnail A:** `two hands wrapped around a warm cup of tea, soft amber light, rainy window behind` · text: **You don't have to be strong**
-**Thumbnail B:** `an empty hospital corridor at golden hour, a single chair` · text: **What if I can't?**
-
----
-
-## 3 · Friday, Jan 8 · L03 Cartas al cuidador
-
-**Title:** A Letter for When You Leave the Hospital and Feel Relief
-**A/B alternative:** Is It Normal to Feel Relieved Leaving the Hospital?
-
-**Description:**
-
-A letter for the moment the hospital doors slide open and, finally, you breathe. Relief, guilt, anger, fear: we talk about everything you feel at once, and why feeling it doesn't make you a bad person.
-
-00:00 Walking out the doors
-00:45 Relief
-02:00 Guilt
-03:30 A pause
-04:00 Anger
-05:15 Fear
-06:30 There's room for all of it
-
-**Tags:** caregiver guilt, relief, leaving the hospital, letter to a caregiver, caring for a loved one, emotions
-
-**Thumbnail A:** `automatic glass hospital doors at sunset seen from outside, a figure seen from behind stepping out into warm light` · text: **Relief and guilt**
-**Thumbnail B:** `a handwritten envelope resting on a car passenger seat, evening light` · text: **For you**
+**Thumbnail A:** `a single candle burning steadily under a crescent moon` · text: **You don't have to be strong**
+**Thumbnail B:** `two hands around a warm cup under a starry window` · text: **What if I can't?**
 
 ---
 
-## 4 · Monday, Jan 11 · L04 Audios guiados
+## 3 · Friday, Jan 8 · L03 Cartas para ti
 
-**Title:** A Guided Audio to Close the Day When Everything Feels Out of Order
-**A/B alternative:** Sleep Meditation for Exhausted Caregivers: 3 Anchors to End the Day
+**Title:** A Letter for When You Feel Relief and Guilt at the Same Time
+**A/B alternative:** Is It Okay to Feel Relieved? A Letter for Hard Days
 
 **Description:**
 
-An audio to listen to in bed, or on the couch, when the day has been long and your mind won't switch off. Three simple anchors: your body, what you did today, and putting tomorrow in its box. If you fall asleep before the end, perfect.
+A letter for the moment you walk out of a hospital, or a hard room, and the night air feels like a gift. Relief, guilt, anger, fear: they can all live in one heart on one night, and none of them makes you a bad person.
+
+00:00 Walking out into the night
+00:30 Relief
+01:20 Guilt
+02:30 A breath
+02:50 Anger and fear
+03:50 What's left at the end
+
+**Tags:** relief and guilt, letter for you, caregiver guilt, comfort, emotions, hard days
+
+**Thumbnail A:** `glass doors opening onto a starry night, a figure seen from behind stepping out` · text: **Relief and guilt**
+**Thumbnail B:** `a sealed envelope in candlelight` · text: **A letter for you**
+
+---
+
+## 4 · Monday, Jan 11 · L04 Rituales y audios guiados
+
+**Title:** A Night Ritual to Close a Heavy Day
+**A/B alternative:** Can't Switch Off at Night? A Gentle Ritual for Sleep
+
+**Description:**
+
+A ritual to listen to in bed when the day was long and your mind won't stop. Three anchors: your breath, three small things you did today, and a box for tomorrow. Come back to it any night you need. If you fall asleep before the end, perfect.
 
 00:00 What day is it today?
-01:00 When your routine falls apart
-02:30 First anchor: your body
-04:30 Second anchor: what you did today
-07:00 Third anchor: tomorrow's box
-09:00 Rest now
+00:45 The storm
+01:30 First anchor: your body
+03:30 Second anchor: what you did today
+05:30 Third anchor: tomorrow's box
+07:30 Rest now
 
 [Source for the breathing technique: pending]
 
-**Tags:** guided audio, sleep meditation, caregivers, can't sleep, relaxation, end of day
+**Tags:** night ritual, sleep meditation, can't sleep, anxiety at night, guided relaxation, calm
 
-**Thumbnail A:** `a bedside lamp glowing in a dark bedroom, rain on the window` · text: **Close the day**
-**Thumbnail B:** `a small wooden box with its lid closed on a bedside table, warm light` · text: **Tomorrow can wait**
+**Thumbnail A:** `a candle on a nightstand under a window full of stars` · text: **Close the day**
+**Thumbnail B:** `a small closed wooden box in candlelight` · text: **Tomorrow can wait**
 
 **Sin mención al Ko-fi en voz** (es un audio guiado). En la descripción, sí.
 
 ---
 
-## 5 · Wednesday, Jan 13 · L05 Historias
+## 5 · Wednesday, Jan 13 · L05 Parábolas e historias
 
-**Title:** The Grocery Run the Day After
-**A/B alternative:** The Day After the Diagnosis: A Story for Caregivers
+**Title:** The Woman in the Grocery Aisle (A Story for Hard Days)
+**A/B alternative:** One Rung at a Time: A Story for When Life Falls Apart
 
 **Description:**
 
-Sarah stood in the yogurt aisle for ten minutes, unable to pick one. It was the day after her dad's diagnosis. This is the story of how she climbed out of that hole, one rung at a time, and what she brought out with her.
+Sarah stood in a grocery aisle, unable to choose a single thing. It was the day after her life changed. This is the story of how she climbed out, one rung at a time, and the small gesture that helped her begin.
 
-The story in this video is woven from many real caregivers' experiences. Names and details don't belong to any one person.
+The story in this video is woven from many real experiences. Names and details don't belong to any one person.
 
-00:00 In the yogurt aisle
-00:50 Before
-02:00 The fall
-03:45 The bottom of the hole
-05:30 A pause
-06:00 The way out
-08:15 What life looks like now
+00:00 In the grocery aisle
+00:40 Before
+01:10 The fall
+01:50 The bottom
+02:30 A breath
+02:45 The way out
+04:00 One rung at a time
 
-**Tags:** diagnosis, caring for my dad, caregiver story, asking for help, emotional support
+**Tags:** story for hard times, when life falls apart, asking for help, comfort, hope
 
-**Thumbnail A:** `a nearly empty shopping cart in a quiet American supermarket aisle, soft warm light` · text: **The day after**
-**Thumbnail B:** `a fridge door with a handwritten grocery list held by a small beach magnet` · text: **One rung at a time**
+**Thumbnail A:** `a nearly empty shopping cart in a quiet aisle, warm light` · text: **The day after**
+**Thumbnail B:** `two figures seen from behind walking under a starry sky` · text: **One rung at a time**
 
 ---
 
-## 6 · Friday, Jan 15 · L06 Psicología práctica
+## 6 · Friday, Jan 15 · L06 Pequeñas prácticas
 
-**Title:** The Dragon of Exhaustion: Protecting Your Life While You Care
-**A/B alternative:** Caregiver Burnout: 3 Roads Back When You're Running on Empty
+**Title:** When the Lights of Your Life Start Going Out
+**A/B alternative:** The Dragon of Exhaustion: 3 Gentle Ways to Protect Yourself
 
 **Description:**
 
-Caregiver exhaustion doesn't hit all at once: it turns the lights of your life off, one by one. In this video we give it a name and look at three roads to protect yourself: finding shelter, building walls, and facing it head-on.
+Exhaustion doesn't roar. It creeps in, and the lights of your life go out one by one. In this short story-meditation we give it a name, and find three gentle roads: a shelter, some walls, and the courage to say "I'm tired."
 
 00:00 When did you last sleep through the night?
-00:45 Your life as a city
-01:45 The dragon of exhaustion
-03:15 First road: shelter
-05:00 A pause
-05:30 Second road: walls
-07:30 Third road: facing it
-09:15 Your city is still standing
+00:35 Your life as a city
+01:15 The dragon of exhaustion
+02:00 First road: a shelter
+02:30 A breath
+02:50 Second road: walls
+03:20 Third road: facing it
+04:00 Your city still stands
 
-[Source on caregiver burnout: pending]
+[Source on burnout: pending]
 
-**Tags:** caregiver burnout, caregiver stress, caring for a loved one, asking for help, boundaries, self-care
+**Tags:** exhaustion, burnout, so tired, self-care, comfort, hard times
 
-**Thumbnail A:** `a small town at night seen from a hill, only a few windows still lit` · text: **Your city still stands**
-**Thumbnail B:** `a gentle storybook dragon asleep on rooftops at night, not threatening` · text: **Caregiver burnout**
+**Thumbnail A:** `a small town at night under the moon, only a few windows still lit` · text: **Your city still stands**
+**Thumbnail B:** `a gentle storybook dragon asleep on rooftops under the stars` · text: **So tired**

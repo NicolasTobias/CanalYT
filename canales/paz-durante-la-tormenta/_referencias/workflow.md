@@ -1,6 +1,6 @@
 # Workflow de producción
 
-Cómo pasamos de una idea a un vídeo publicado en *Paz Durante la Tormenta* (en inglés, *Peace in the Storm*, para el mercado de EEUU). Sirve para las 6 líneas de contenido y para el plan de pruebas (3 vídeos por semana, 8-12 minutos).
+Cómo pasamos de una idea a un vídeo publicado en **Mongrid**, el canal de nico: tono místico de ayuda, para cualquier persona en un momento difícil, mercado de EEUU, contenido en inglés americano. Sirve para las 6 líneas de contenido y para el plan de pruebas (3 vídeos por semana; 3-6 minutos la mayoría, audios guiados de 8-15).
 
 Está inspirado en un post de Reddit sobre canales *faceless* hechos con IA, pero adaptado a este canal. Las cifras de aquel post (ingresos, RPM) no están verificadas y no las usamos para nada.
 
@@ -11,7 +11,7 @@ Lo que tomamos del post y lo que cambiamos:
 | El post dice | Aquí hacemos |
 |---|---|
 | Elegir nicho por RPM | El nicho ya está elegido por a quién ayuda. El dinero es consecuencia, no criterio. |
-| Abrir con conflicto, dato impactante o giro | Abrir con **reconocimiento**: que quien cuida sienta en 5 segundos "esto va de mí". Nunca miedo, alarma ni clickbait. |
+| Abrir con conflicto, dato impactante o giro | Abrir con **reconocimiento**: que quien escucha sienta en 5 segundos "esto va de mí". Nunca miedo, alarma ni clickbait. |
 | Un *curiosity loop* cada 45 segundos | **Hilos de acompañamiento**: anunciar con calma lo que viene y cumplirlo. El ritmo es sereno, no ansioso. |
 | 10 guiones de Claude el día 1 | Claude hace el **borrador**. Cada guion se reescribe a mano hasta que suena a nosotros. |
 | Obsesión por el CTR | El CTR importa, pero la métrica principal es **espectadores recurrentes**. Un título que engaña sube el CTR y hunde la confianza. |
@@ -34,78 +34,117 @@ El trabajo está organizado como un espacio ICM (*Interpretable Context Methodol
 
 Durante las dos semanas: responder comentarios cada día (sección 7) y apuntar las preguntas nuevas en `01-ideas` para el siguiente lote.
 
-## 3. Ganchos empáticos (primeros 5-30 segundos)
+## 3. Estructura fija: gancho, campana, ritual
 
-El post tiene razón en una cosa: nada de "bienvenidos de nuevo al canal". Pero aquí el gancho no impacta, **acoge**.
+### Formato corto y repetible
 
-**Regla fija: la primera frase, antes de los 5 segundos, es una pregunta** que se hace quien cuida, en sus propias palabras. Después, antes de los 30 segundos, una escena en la que se reconozca.
+Los vídeos de Mongrid están pensados para **volver a ellos**: ligeros, emocionales, que se puedan escuchar otra vez la próxima noche difícil.
 
-Tipos de gancho que funcionan en este nicho (el contenido va en inglés de EEUU):
+| Formato | Duración | Palabras (inglés) | Para qué |
+|---|---|---|---|
+| Vídeo corto | 3-6 min | 450-850 | La mayoría: cartas, consuelo, sabiduría antigua, parábolas, prácticas |
+| Audio guiado | 8-15 min | 700-1.200 + silencios | Rituales para dormir o calmarse; los más repetibles |
+| Short | 30-60 s | 70-140 | La frase para recordar de cada vídeo, con su pregunta de gancho; enlaza al vídeo completo |
 
-- **Escena concreta**: "It's three in the morning. She's finally asleep. And instead of resting, you're lying there staring at the ceiling."
-- **Lo que no se dice**: "There's a kind of tired nobody talks about, because it feels like you're not allowed to have it."
-- **La pregunta que se hace quien cuida**: "Is it normal to feel relieved when you finally leave the hospital?"
-- **Permiso**: "If you couldn't hold it all together today, this video is for you."
+Qué los hace repetibles:
 
-Prohibido en el gancho: datos alarmantes sobre la enfermedad, promesas ("this will change everything"), urgencia artificial, culpa.
+- **Apertura ritual** siempre igual (después del gancho y la campana): una invitación a respirar. Ejemplo: *"Take a slow breath with me. You're safe here, just for these few minutes."*
+- **Una sola idea por vídeo**, sin datos que caduquen ni referencias a fechas.
+- **Una frase para recordar**, dicha dos veces: a mitad y al final.
+- **Cierre ritual** siempre igual. Ejemplo: *"Keep this with you tonight: [frase]. And whenever the storm comes back, come back here. Mongrid will be waiting."*
+- Música suave continua y un final que puede enlazar con el principio (bucle).
 
-Después del gancho, en una frase: qué se va a llevar quien escucha ("in the next few minutes, I want to share three things that help me on the hard nights").
+### Gancho (primeros 5 segundos)
+
+Nada de "bienvenidos de nuevo al canal". El gancho no impacta, **acoge**.
+
+**Regla fija: la primera frase, antes de los 5 segundos, es una pregunta** que se hace quien está pasando un mal momento, en sus propias palabras. Después, una imagen breve en la que se reconozca.
+
+Tipos de gancho (el contenido va en inglés de EEUU):
+
+- **Escena concreta**: "It's three in the morning, and your mind won't stop. Sound familiar?"
+- **Lo que no se dice**: "Why is there a kind of tired nobody talks about?"
+- **La pregunta íntima**: "Is it okay to feel relieved and guilty at the same time?"
+- **Permiso**: "What if you didn't have to hold it all together tonight?"
+
+Prohibido en el gancho: datos alarmantes, promesas ("this will change your life"), urgencia artificial, culpa, predicciones ("the universe is sending you a sign right now").
+
+### Suscripción y campana (hacia el segundo 15)
+
+**Regla fija de nico: en todos los vídeos, hacia el segundo 15, se pide suscribirse y activar la campana.** Con el tono del canal: una invitación, no una petición de favor. Una sola frase, y se sigue. Ejemplos:
+
+- *"If you need a quiet place to come back to, subscribe and tap the bell, so Mongrid is here the next time the storm comes."*
+- *"Subscribe and turn on the bell, and a little calm will find you on the nights you need it."*
+- En los audios guiados, más bajito: *"If this helps, subscribe and tap the bell, so you can find your way back here."*
+
+Variar la frase entre vídeos para que no suene a plantilla. En el guion va en su propia sección `## Campana (0:12-0:20)`.
+
+### Promesa
+
+Después de la campana, en una frase: qué se va a llevar quien escucha ("in the next few minutes, I want to leave you with one thing to hold on to tonight").
 
 ## 4. Prompt de guion
 
-Copiar en Claude, rellenar los corchetes, pegar la ficha de tema de `01-ideas` y añadir al final el bloque "Para el prompt" del [modelo](modelos/README.md) elegido. El prompt está en inglés porque el guion se escribe directamente en inglés de EEUU (no se traduce del español: traducido suena a traducción). Es un punto de partida: el guion final siempre pasa por la sección 5.
+Copiar en Claude, elegir formato, rellenar los corchetes, pegar la ficha de tema de `01-ideas` y añadir al final el bloque "Para el prompt" del [modelo](modelos/README.md) elegido. El prompt está en inglés porque el guion se escribe directamente en inglés de EEUU (no se traduce del español: traducido suena a traducción). Es un punto de partida: el guion final siempre pasa por la sección 5.
 
 ```text
-You are the scriptwriter for "Peace in the Storm", a YouTube channel offering
-emotional support to family caregivers in the United States: people caring for
-a parent, spouse, child or other loved one with a serious illness. The viewer is
-often exhausted, scared, guilty or very alone. They often watch at night, in a
-hospital waiting room, or in the car in a parking lot.
+You are the scriptwriter for "Mongrid", a faceless YouTube channel in the United
+States: a quiet, gently mystical refuge for anyone going through a hard time
+(loss, a loved one's illness, caregiving, anxiety, loneliness, heartbreak,
+exhaustion). The viewer often watches at night, alone, and comes back to the
+same video more than once.
 
-Write a script of about [1,250-1,600] words (8-12 minutes, read slowly) about:
+Write a [SHORT VIDEO of about 650-800 words, 4-5 minutes | GUIDED AUDIO of about
+900-1,200 words plus silences, 8-15 minutes] script, read slowly, about:
 [TOPIC]
-Content line: [stoicism | philosophy of consolation | letter to the caregiver |
-guided audio | story | practical psychology]
+Content line: [ancient wisdom | consolation | a letter for you | guided ritual |
+parable or story | small practice]
 The real question this comes from: [QUESTION OR COMMENT]
 Sources you may use: [SOURCES]. Do not invent quotes, data or stories. Only
-quote an author if you are certain of the quote, and say who said it.
+quote an author if you are certain of the quote (many quotes attributed to
+Rumi, Buddha or Lao Tzu online are fake), and say who said it. A parable can
+be invented, but present it as a tale ("There's an old story...").
 
-Structure:
-1. Hook (max 30 s): the very first sentence, under 5 seconds, is a question the
-   caregiver asks themselves. Then a concrete scene, or something they feel and
-   don't say out loud. No greetings, no alarming facts, no promises, no
-   clickbait. The goal is for them to think "this is about me."
-2. A simple promise: one sentence on what they will take away.
-3. A body in 3-4 parts. Each part opens with a line that connects to the last
-   one and calmly says what comes next (a "thread of companionship", not
-   suspense). Each part includes something concrete they can do or think today.
-4. An explicit pause halfway through: invite them to breathe or stop for a moment.
-5. Closing: a message of comfort that doesn't minimize what they're living, one
-   line to remember, and a gentle invitation to come back ("if this kept you
-   company, I'll be here on Wednesday"). No pushy requests for likes.
+Structure, always in this order:
+1. Hook (0:00-0:05): the very first sentence is a question the viewer asks
+   themselves. No greetings, no alarming facts, no promises, no clickbait.
+2. A brief image they recognize themselves in (until ~0:12).
+3. Subscribe + bell (~0:12-0:20): one gentle sentence in the channel's voice,
+   e.g. "If you need a quiet place to come back to, subscribe and tap the bell,
+   so Mongrid is here the next time the storm comes." Vary the wording.
+4. Opening ritual, exactly: "Take a slow breath with me. You're safe here, just
+   for these few minutes."
+5. A simple promise: one sentence on what they'll take away.
+6. A body in 2-3 short parts, one single idea for the whole video. Each part
+   flows gently into the next. Include one line to remember and say it twice:
+   once halfway through, once at the end.
+7. A short breathing pause halfway through.
+8. Closing ritual, exactly: "Keep this with you tonight: [line to remember].
+   And whenever the storm comes back, come back here. Mongrid will be waiting."
 
 Tone and style:
 - Natural American English, second person ("you"), warm, short sentences, like
-  someone speaking softly to a friend. Use US settings and vocabulary (ER,
-  hospice, insurance calls, the pharmacy, the parking garage, a casserole from a
-  neighbor). Avoid British spellings and idioms.
+  someone speaking softly by candlelight. Light, not heavy: comforting images,
+  room to breathe.
+- Mystical as metaphor only: the night sky, the moon, stars, candles, the sea,
+  old sages, the universe as a poetic image. Never predictions, signs, fate,
+  astrology or tarot presented as truth, and no religious preaching.
+- Timeless: no dates, news or numbers that will age, so it can be rewatched.
 - Validate before advising. Never "you should", "you have to" or "stay
   positive". Never compare suffering.
-- No medical advice: no treatments, medication, prognosis or symptoms. If the
-  topic gets close to medical, point to their care team.
-- No spiritual promises or promises of healing.
-- Avoid AI clichés ("in today's world", "let's dive in", "in conclusion",
-  "it's not just X, it's Y", "journey", "navigate"), bullet lists, and too many
-  adjectives.
-- Leave 2-3 gaps marked [PERSONAL DETAIL] where I will add a real observation,
-  memory or example.
+- No medical advice: no treatments, medication, prognosis or symptoms.
+- No promises of healing or of things getting better by a certain time.
+- Avoid AI clichés ("in today's world", "let's dive in", "journey",
+  "navigate", "it's not just X, it's Y"), bullet lists, and too many adjectives.
+- Leave 1-2 gaps marked [PERSONAL DETAIL] for a real observation or memory.
 - Write numbers in words so the voice reads them naturally.
 
 At the end, outside the script, add:
-- 3 titles (max 60 characters), honest, matching what the person would search
-  or feel. No shouting caps, no promises.
+- 3 titles (max 60 characters), honest and gentle. No shouting caps, no promises.
 - 2 thumbnail ideas (image + text of max 4 words).
-- 3-5 chapters with approximate timestamps.
+- Chapters with approximate timestamps.
+- A Short (30-60 seconds): the hook question, the line to remember and a
+  one-line invitation to the full video.
 - Any claim in the script that should be fact-checked.
 ```
 
@@ -116,7 +155,8 @@ Antes de pasar un guion a `revisado`:
 - [ ] Rellenar los huecos `[PERSONAL DETAIL]` (o `[DETALLE PROPIO]` en guiones antiguos) con algo verdadero: una observación, una experiencia, algo leído en un comentario (anonimizado).
 - [ ] Leerlo en voz alta entero. Cambiar todo lo que no diríamos así.
 - [ ] Quitar frases hechas, listas y repeticiones de otros vídeos del canal.
-- [ ] Comprobar que el gancho no se parece a los de los 5 vídeos anteriores.
+- [ ] Comprobar que el gancho y la frase de la campana no se parecen a los de los 5 vídeos anteriores.
+- [ ] Comprobar que lo místico es metáfora: nada de predicciones, señales ni promesas.
 - [ ] Verificar cada cita, dato e historia contra su fuente. Si no se puede verificar, fuera.
 - [ ] Historias reales (línea 05): solo con fuente pública o con permiso explícito. Si es un caso compuesto o ficticio, se dice en el vídeo.
 
@@ -148,7 +188,7 @@ Este canal lo ve gente en momentos muy frágiles. No es opcional.
 
 - 3 títulos por vídeo. Elegir el que diría quien cuida, no el más llamativo.
 - Usar "Probar y comparar" de YouTube Studio con 2 miniaturas (o títulos) en los vídeos en que dudemos.
-- Estética de miniatura constante: luz cálida, mucho espacio, máximo 4 palabras.
+- Estética de miniatura constante: noche índigo, luz dorada, mucho espacio, máximo 4 palabras.
 - Un título que promete algo que el vídeo no da está prohibido, aunque suba el CTR.
 
 ## 9. Distribución orgánica
@@ -157,12 +197,12 @@ Adaptado del comentario de r/AppBuilding sobre canales de distribución sin publ
 
 | Canal | Cómo lo usamos aquí |
 |---|---|
-| **SEO** | Títulos y descripciones en inglés que responden a búsquedas reales en EEUU ("caregiver burnout", "caregiver guilt", "how to cope when a parent has cancer"). Descripción de 150-300 palabras con capítulos. |
+| **SEO** | Títulos y descripciones en inglés que responden a búsquedas reales en EEUU ("can't sleep anxiety", "feeling overwhelmed", "caregiver burnout", "comfort for hard times"). Descripción de 150-300 palabras con capítulos. |
 | **AEO** (que los asistentes de IA nos citen) | Transcripción revisada y descripción que responde la pregunta en las 2 primeras frases. |
 | **UGC** (contenido de la audiencia) | Cartas y preguntas de espectadores, con permiso y anonimizadas, como base de "Cartas al cuidador". |
 | **Building in public** | Opcional: un post mensual en Comunidad contando qué hemos aprendido de los comentarios. Nunca cifras de ingresos. |
 | **Contacto con quien lo necesita** | Ofrecer los vídeos como recurso gratuito a organizaciones de cuidadores y de pacientes de EEUU (por ejemplo, grupos locales de apoyo o trabajadores sociales de hospitales). Nunca mensajes en frío a personas concretas ni en grupos de duelo. |
-| **Newsletter** | Más adelante: "A Weekly Letter to the Caregiver", un texto corto y el vídeo de la semana. |
+| **Newsletter** | Más adelante: "A Letter from Mongrid", semanal, un texto corto y el vídeo de la semana. |
 | **Lead magnet** | Más adelante: un audio guiado descargable para las noches difíciles. |
 
 Empezar solo con SEO, AEO y UGC. El resto, cuando haya 20-30 vídeos.

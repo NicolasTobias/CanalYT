@@ -12,7 +12,8 @@ In this video:
 [If it's a composite story: "The story in this video is woven from many real caregivers' experiences. Names and details don't belong to any one person."]
 
 —
-Peace in the Storm keeps family caregivers company: people caring for a loved one with a serious illness. New videos every Monday, Wednesday and Friday.
+Mongrid is a quiet place for hard moments. Come back whenever the storm comes back. New videos every Monday, Wednesday and Friday.
+🔔 Subscribe and tap the bell so you can find your way back here.
 
 ⚠️ This channel offers emotional support and is not a substitute for medical or mental health care.
 If you're going through a very hard time or having thoughts of harming yourself:
@@ -21,7 +22,7 @@ If you're going through a very hard time or having thoughts of harming yourself:
 ☕ If you ever want to, and you're able to, support the channel: [KO-FI LINK]
 And if not, just being here means a lot.
 
-#caregiver #familycaregiver #caregiversupport
+#comfort #hardtimes #mongrid
 
 ---
 COMENTARIO FIJADO (publicarlo desde el canal y fijarlo):
