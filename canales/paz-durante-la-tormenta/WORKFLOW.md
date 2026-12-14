@@ -25,7 +25,7 @@ Trabajar por lotes, como dice el post, pero con un día de revisión que el post
 
 | Día | Tarea | Resultado |
 |---|---|---|
-| **1. Ideas e investigación** | Elegir 6 temas siguiendo la rotación del plan de pruebas. Sacar cada tema de una pregunta real de cuidadores (comentarios del canal, foros, asociaciones, autocompletado de YouTube). Apuntar 1-2 fuentes fiables por tema. | 6 fichas de tema |
+| **1. Ideas e investigación** | Elegir 6 temas siguiendo la rotación del plan de pruebas. Sacar cada tema de una pregunta real de cuidadores (comentarios del canal, foros, asociaciones, autocompletado de YouTube). Apuntar 1-2 fuentes fiables por tema. Asignar a cada tema un [modelo de guion](plantillas/modelos/README.md). | 6 fichas de tema con modelo |
 | **2. Guiones** | Borrador con el prompt de la sección 4. Reescritura humana con la checklist de la sección 5. Leer cada guion en voz alta. | 6 guiones en `estado: revisado` |
 | **3. Revisión, títulos y miniaturas** | Pasar la checklist de seguridad (sección 7). Escribir 3 títulos y 2 conceptos de miniatura por vídeo (sección 8). | Guiones aprobados, títulos y miniaturas |
 | **4. Voz y visuales** | Grabar o generar la narración. Preparar imágenes, B-roll y música. | Audio + carpeta de recursos por vídeo |
@@ -36,6 +36,8 @@ Durante las dos semanas: responder comentarios cada día (sección 7) y apuntar 
 ## 3. Ganchos empáticos (primeros 5-30 segundos)
 
 El post tiene razón en una cosa: nada de "bienvenidos de nuevo al canal". Pero aquí el gancho no impacta, **acoge**.
+
+**Regla fija: la primera frase, antes de los 5 segundos, es una pregunta** que se hace quien cuida, en sus propias palabras. Después, antes de los 30 segundos, una escena en la que se reconozca.
 
 Tipos de gancho que funcionan en este nicho:
 
@@ -50,7 +52,7 @@ Después del gancho, en una frase: qué se va a llevar quien escucha ("en los pr
 
 ## 4. Prompt de guion
 
-Copiar en Claude, rellenar los corchetes y pegar la ficha de tema del día 1. Es un punto de partida: el guion final siempre pasa por la sección 5.
+Copiar en Claude, rellenar los corchetes, pegar la ficha de tema del día 1 y añadir al final el bloque "Para el prompt" del [modelo](plantillas/modelos/README.md) elegido. Es un punto de partida: el guion final siempre pasa por la sección 5.
 
 ```text
 Eres guionista de "Paz Durante la Tormenta", un canal de YouTube de apoyo emocional
@@ -67,9 +69,10 @@ Fuentes que puedes usar: [FUENTES]. No inventes citas, datos ni historias. Si
 citas a un autor, que sea una cita que conozcas con seguridad y di de quién es.
 
 Estructura:
-1. Gancho (máx. 30 s): empieza con una escena concreta, una pregunta que se haga
-   quien cuida, o algo que sienta y no diga. Nada de saludos, datos alarmantes,
-   promesas ni clickbait. El objetivo es que piense "esto va de mí".
+1. Gancho (máx. 30 s): la primera frase, en menos de 5 segundos, es una pregunta
+   que se hace quien cuida. Después, una escena concreta o algo que sienta y no
+   diga. Nada de saludos, datos alarmantes, promesas ni clickbait. El objetivo es
+   que piense "esto va de mí".
 2. Promesa sencilla: una frase que diga qué se va a llevar.
 3. Desarrollo en 3-4 partes. Cada parte se abre con una frase que conecta con la
    anterior y anuncia con calma lo que viene (un "hilo de acompañamiento", no

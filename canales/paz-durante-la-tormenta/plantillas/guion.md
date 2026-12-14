@@ -1,6 +1,7 @@
 ---
 titulo:
 linea:
+modelo:            # ver plantillas/modelos/
 estado: borrador   # borrador | revisado | grabado | publicado
 duracion_objetivo:
 fecha_publicacion:
@@ -13,6 +14,8 @@ etiqueta_sintetico: no   # sí si hay voz o imágenes realistas que puedan confu
 <!-- Proceso completo en ../WORKFLOW.md -->
 
 ## Gancho (0:00-0:30)
+
+<!-- Primera frase: una pregunta, antes de los 5 segundos -->
 
 ## Desarrollo
 
