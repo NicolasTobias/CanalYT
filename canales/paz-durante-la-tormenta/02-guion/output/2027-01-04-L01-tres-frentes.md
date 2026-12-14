@@ -4,7 +4,7 @@ linea: 01 Estoicismo
 modelo: Los tres conflictos
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 10 min
-fecha_publicacion: 2027-01-04 (propuesta)
+fecha_publicacion: 2027-01-05 5 p. m. ET (propuesta; el id conserva la fecha original)
 pregunta_origen: "No puedo con todo" (queja frecuente de cuidadores; confirmar con comentarios reales)
 fuentes: Epicteto, Enquiridión, cap. 1 (distinción entre lo que depende de nosotros y lo que no)
 voz: ElevenLabs (voz del canal)
@@ -131,4 +131,4 @@ Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesion
 
 ## Resultados
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+Se apuntan en `../../09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../09-metricas/output/resumen.md`.

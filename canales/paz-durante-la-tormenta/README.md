@@ -17,7 +17,8 @@ La carpeta sigue el método **ICM** (*Interpretable Context Methodology*): cada 
 | `05-visuales/` | Imágenes, una por escena (en local) |
 | `06-montaje/` | Notas de montaje de cada vídeo |
 | `07-publicacion/` | Títulos, descripciones, miniaturas y comentario fijado |
-| `08-metricas/` | Métricas a 7 y 30 días, ranking por vídeo, línea y modelo |
+| `08-distribucion/` | Shorts, TikTok, Reels, Pinterest, podcast, playlists y calendario de publicación |
+| `09-metricas/` | Métricas a 7 y 30 días, ranking por vídeo, línea y modelo |
 | `_referencias/` | Workflow, modelos de guion, guía de voz e imagen y plantillas |
 
 ## Líneas de contenido

@@ -5,7 +5,7 @@ modelo: En el pozo
 formato: corto (3-6 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 5 min
-fecha_publicacion: 2027-01-13 (propuesta)
+fecha_publicacion: 2027-01-14 5 p. m. ET (propuesta; el id conserva la fecha original)
 pregunta_origen: "How do you keep going the day after your whole life changes?" (confirmar con comentarios reales)
 fuentes: CASO COMPUESTO, presentado como relato. Sustituir por una historia real con permiso cuando la haya.
 voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
@@ -111,4 +111,4 @@ How do you keep going the day after your whole life changes? For Sarah, it start
 
 ## Resultados
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+Se apuntan en `../../09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../09-metricas/output/resumen.md`.

@@ -5,7 +5,7 @@ modelo: El dragón y la ciudad
 formato: corto (3-6 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 5-6 min
-fecha_publicacion: 2027-01-15 (propuesta)
+fecha_publicacion: 2027-01-17 9 a. m. ET (propuesta; el id conserva la fecha original)
 pregunta_origen: "I'm exhausted but I can't stop" (confirmar con comentarios reales)
 fuentes: Pendiente: una fuente fiable de EEUU sobre el agotamiento (burnout) para enlazar en la descripción. No citar cifras sin fuente.
 voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
@@ -119,4 +119,4 @@ When was the last time you slept through the night? Exhaustion is like a dragon:
 
 ## Resultados
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+Se apuntan en `../../09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../09-metricas/output/resumen.md`.

@@ -1,4 +1,4 @@
-# 08 · Métricas
+# 09 · Métricas
 
 Para saber cómo responde cada vídeo, cada línea y cada modelo.
 
@@ -35,3 +35,7 @@ La puntuación es por puesto: en cada métrica, el mejor vídeo saca la nota má
 
 ## Revisión
 - [ ] Al final de las 6 semanas del plan: elegir las 2 líneas núcleo del canal.
+
+## Nota sobre "espectadores recurrentes"
+
+Desde julio de 2025 YouTube Studio ya no muestra "espectadores nuevos y recurrentes": los sustituyó por espectadores **ocasionales** (ven el canal 1-5 de los últimos 12 meses) y **habituales** (6 o más). Mientras el canal sea nuevo, usar en `recurrentes_pct` el % de espectadores del vídeo que no son nuevos (ocasionales + habituales), y anotar la fuente en `resumen.md`.

@@ -50,4 +50,4 @@ Take a slow breath with me. You're safe here, just for these few minutes.
 
 ## Resultados
 
-Se apuntan en `08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `08-metricas/output/resumen.md`.
+Se apuntan en `09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `09-metricas/output/resumen.md`.

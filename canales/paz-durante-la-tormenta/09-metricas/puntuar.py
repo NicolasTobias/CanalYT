@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Puntúa los vídeos a 30 días según el plan de pruebas y escribe output/resumen.md.
 
-Uso: python3 puntuar.py  (desde la carpeta 08-metricas)
+Uso: python3 puntuar.py  (desde la carpeta 09-metricas)
 Solo usa la biblioteca estándar.
 """
 import csv
