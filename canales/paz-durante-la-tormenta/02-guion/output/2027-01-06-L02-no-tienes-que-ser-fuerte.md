@@ -5,7 +5,7 @@ modelo: No hay camino fácil
 formato: corto (3-6 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 5 min
-fecha_publicacion: 2027-01-06 (propuesta)
+fecha_publicacion: 2027-01-07 5 p. m. ET (propuesta; el id conserva la fecha original)
 pregunta_origen: "Everyone keeps telling me to stay strong" (confirmar con comentarios reales)
 fuentes: Seneca, Letters to Lucilius (Moral Letters), Letter 13 ("We suffer more often in imagination than in reality")
 voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
@@ -111,4 +111,4 @@ How many times has someone told you to stay strong? Here's what I wish someone h
 
 ## Resultados
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+Se apuntan en `../../09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../09-metricas/output/resumen.md`.

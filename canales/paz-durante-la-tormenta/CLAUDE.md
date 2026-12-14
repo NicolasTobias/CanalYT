@@ -8,7 +8,7 @@ Se publica en el canal de YouTube existente de nico, **Mongrid** (el nombre no s
 
 Mongrid es un refugio *faceless*, con un **tono místico de ayuda**, para **cualquier persona que esté pasando un momento difícil**: una pérdida, la enfermedad de alguien querido, la ansiedad, la soledad, una ruptura, el agotamiento. Las personas que cuidan a un familiar enfermo siguen siendo un grupo clave. **Mercado: Estados Unidos; todo lo que ve o escucha el público va en inglés americano.** Los documentos de trabajo del repo siguen en español.
 
-Vídeos **emocionales, ligeros y para ver varias veces**: 3-6 minutos en la mayoría, audios guiados más largos (8-15 min) y un Short de 30-60 s por vídeo. 3 vídeos por semana (lunes, miércoles, viernes). Métrica principal: espectadores recurrentes.
+Vídeos **emocionales, ligeros y para ver varias veces**: 3-6 minutos en la mayoría, audios guiados más largos (8-15 min) y 2-3 clips verticales de 30-60 s por vídeo (1-2 a YouTube Shorts, todos a TikTok y Reels). 3 vídeos por semana (lunes, miércoles, viernes). Métrica principal: espectadores recurrentes.
 
 **Tono místico**: noche, luna, estrellas, velas, el mar, sabiduría antigua (estoicos, místicos, cuentos y parábolas), el universo como imagen poética. Siempre como metáfora y consuelo: nunca predicciones, promesas sobrenaturales, astrología o tarot presentados como verdad, ni proselitismo religioso.
 
@@ -26,7 +26,7 @@ Vídeos **emocionales, ligeros y para ver varias veces**: 3-6 minutos en la mayo
 ## Cómo moverse
 
 - El mapa de etapas está en [CONTEXT.md](CONTEXT.md). Empieza siempre por ahí.
-- Cada etapa (`01-ideas` ... `08-metricas`) tiene su `CONTEXT.md` con lo que lee, lo que hace y lo que escribe en su `output/`.
+- Cada etapa (`01-ideas` ... `09-metricas`) tiene su `CONTEXT.md` con lo que lee, lo que hace y lo que escribe en su `output/`.
 - Lo que sirve para todas las etapas está en `_referencias/`.
 - Cada vídeo tiene un identificador que se repite en todas las etapas: `AAAA-MM-DD-Lnn-titulo-corto` (fecha de publicación, línea 01-06, título corto).
 
@@ -36,7 +36,7 @@ Vídeos **emocionales, ligeros y para ver varias veces**: 3-6 minutos en la mayo
 |---|---|
 | Nombre del canal | Mongrid (canal existente de nico; no se cambia) |
 | Idioma del contenido | Inglés de EEUU |
-| Horario de publicación | Lunes, miércoles y viernes, 7 p. m. hora del Este (punto de partida, ajustar con los datos) |
+| Horario de publicación | Martes y jueves 5 p. m. y domingo 9 a. m., hora del Este (punto de partida, ajustar con los datos; ver `08-distribucion`) |
 | Voz L01 Estoicismo | *pendiente* |
 | Voz L02 Filosofía del consuelo | *pendiente* |
 | Voz L03 Cartas al cuidador | *pendiente* |

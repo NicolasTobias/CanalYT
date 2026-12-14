@@ -2,13 +2,13 @@
 
 Kit para subir los 6 vídeos al canal **Mongrid** (EEUU). Todo lo que se publica va en inglés americano. Cada descripción sigue [la plantilla](../../_referencias/plantillas/descripcion.md); aquí solo va la parte propia de cada vídeo. Debajo de cada una se pega el bloque fijo (Mongrid, campana, aviso con 988 y 911, Ko-fi y hashtags) y se publica el comentario fijado de la plantilla.
 
-Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados: se ajustan con los tiempos reales del montaje. Cada vídeo tiene además su Short (texto al final de cada guion), que se publica 1-2 días después enlazando al vídeo.
+Hora de programación: martes y jueves a las 5 p. m. y domingos a las 9 a. m., hora del Este (ET), según `../../08-distribucion/CONTEXT.md`. Los ids conservan su fecha original. Los capítulos son estimados: se ajustan con los tiempos reales del montaje. Cada vídeo tiene además su Short (texto al final de cada guion), que se publica en los días de Shorts de `08-distribucion` enlazando al vídeo.
 
 **Miniaturas:** el prompt lleva el bloque de estilo místico del canal; el texto se añade en el editor (letra sans serif redondeada, blanco cálido o dorado suave, máximo 4 palabras, en el tercio izquierdo).
 
 ---
 
-## 1 · Monday, Jan 4 · L01 Sabiduría antigua
+## 1 · Tuesday, Jan 5 · L01 Sabiduría antigua
 
 *Guion en la PR #2 (hilo de automatización del vídeo 1), que se está acortando al formato Mongrid: revisar título y capítulos cuando esté.*
 
@@ -32,7 +32,7 @@ Source: Epictetus, *Enchiridion*, chapter 1.
 
 ---
 
-## 2 · Wednesday, Jan 6 · L02 Consuelo
+## 2 · Thursday, Jan 7 · L02 Consuelo
 
 **Title:** You Don't Have to Be Strong Tonight
 **A/B alternative:** For the Nights When "Stay Strong" Isn't Enough
@@ -57,7 +57,7 @@ Source: Seneca, *Letters to Lucilius*, Letter 13.
 
 ---
 
-## 3 · Friday, Jan 8 · L03 Cartas para ti
+## 3 · Sunday, Jan 10 · L03 Cartas para ti
 
 **Title:** A Letter for When You Feel Relief and Guilt at the Same Time
 **A/B alternative:** Is It Okay to Feel Relieved? A Letter for Hard Days
@@ -80,7 +80,7 @@ A letter for the moment you walk out of a hospital, or a hard room, and the nigh
 
 ---
 
-## 4 · Monday, Jan 11 · L04 Rituales y audios guiados
+## 4 · Tuesday, Jan 12 · L04 Rituales y audios guiados
 
 **Title:** A Night Ritual to Close a Heavy Day
 **A/B alternative:** Can't Switch Off at Night? A Gentle Ritual for Sleep
@@ -107,7 +107,7 @@ A ritual to listen to in bed when the day was long and your mind won't stop. Thr
 
 ---
 
-## 5 · Wednesday, Jan 13 · L05 Parábolas e historias
+## 5 · Thursday, Jan 14 · L05 Parábolas e historias
 
 **Title:** The Woman in the Grocery Aisle (A Story for Hard Days)
 **A/B alternative:** One Rung at a Time: A Story for When Life Falls Apart
@@ -133,7 +133,7 @@ The story in this video is woven from many real experiences. Names and details d
 
 ---
 
-## 6 · Friday, Jan 15 · L06 Pequeñas prácticas
+## 6 · Sunday, Jan 17 · L06 Pequeñas prácticas
 
 **Title:** When the Lights of Your Life Start Going Out
 **A/B alternative:** The Dragon of Exhaustion: 3 Gentle Ways to Protect Yourself

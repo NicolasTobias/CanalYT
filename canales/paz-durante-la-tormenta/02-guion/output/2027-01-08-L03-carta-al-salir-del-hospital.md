@@ -5,7 +5,7 @@ modelo: Panel emocional
 formato: corto (3-6 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 5 min
-fecha_publicacion: 2027-01-08 (propuesta)
+fecha_publicacion: 2027-01-10 9 a. m. ET (propuesta; el id conserva la fecha original)
 pregunta_origen: "I feel terrible for feeling relieved when I leave the hospital" (confirmar con comentarios reales)
 fuentes: ninguna externa (carta personal)
 voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
@@ -111,4 +111,4 @@ Is it okay to feel relief and guilt at the same time? Relief doesn't mean you lo
 
 ## Resultados
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+Se apuntan en `../../09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../09-metricas/output/resumen.md`.

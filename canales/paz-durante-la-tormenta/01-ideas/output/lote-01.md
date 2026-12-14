@@ -1,6 +1,6 @@
 # Lote 01 · Fichas de tema
 
-Publicación propuesta: del 4 al 15 de enero de 2027 (lunes, miércoles y viernes, 7 p. m. hora del Este). Un vídeo por línea, como pide el plan de pruebas. Canal: Mongrid (EEUU, inglés americano), tono místico, formato corto (3-6 min) salvo el audio guiado.
+Publicación propuesta: del 5 al 17 de enero de 2027 (martes y jueves 5 p. m., domingo 9 a. m., hora del Este; ver `08-distribucion`). Los ids conservan la fecha del primer calendario. Un vídeo por línea, como pide el plan de pruebas. Canal: Mongrid (EEUU, inglés americano), tono místico, formato corto (3-6 min) salvo el audio guiado.
 
 | Id | Línea | Tema | Pregunta de origen (en inglés) | Modelo | Fuentes |
 |---|---|---|---|---|---|

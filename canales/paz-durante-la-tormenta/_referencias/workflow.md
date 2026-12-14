@@ -29,8 +29,9 @@ El trabajo está organizado como un espacio ICM (*Interpretable Context Methodol
 | **2** | `02-guion` | 6 guiones reescritos a mano (`estado: revisado`) |
 | **3** | `03-escenas` | Cada guion dividido en escenas, con texto de voz y prompt visual por escena |
 | **4** | `04-voz` + `05-visuales` | Un clip de voz y una imagen por escena, con el mismo número |
-| **5** | `06-montaje` + `07-publicacion` | 6 vídeos montados y programados (lunes, miércoles, viernes) |
-| **+7 y +30 días** | `08-metricas` | Ficha de cada vídeo y comparativa por línea y por modelo |
+| **5** | `06-montaje` + `07-publicacion` | 6 vídeos montados y programados (martes, jueves, domingo) |
+| **Cada día de las 2 semanas** | `08-distribucion` | Shorts, clips para TikTok y Reels, pines, podcast y comunidad, según el calendario |
+| **+7 y +30 días** | `09-metricas` | Ficha de cada vídeo y comparativa por línea y por modelo |
 
 Durante las dos semanas: responder comentarios cada día (sección 7) y apuntar las preguntas nuevas en `01-ideas` para el siguiente lote.
 
@@ -207,6 +208,8 @@ Adaptado del comentario de r/AppBuilding sobre canales de distribución sin publ
 
 Empezar solo con SEO, AEO y UGC. El resto, cuando haya 20-30 vídeos.
 
+El reparto por plataformas (Shorts, TikTok, Reels, Pinterest, podcast en Spotify y Reddit), los horarios y las playlists están en la etapa [`08-distribucion`](../08-distribucion/CONTEXT.md).
+
 ## 10. Apoyo directo
 
 El canal se sostiene sobre todo con el apoyo voluntario de quien quiera y pueda, no con presión.
@@ -219,7 +222,7 @@ El canal se sostiene sobre todo con el apoyo voluntario de quien quiera y pueda,
 
 ## 11. Revisión
 
-Se hace en la etapa [`08-metricas`](../08-metricas/CONTEXT.md):
+Se hace en la etapa [`09-metricas`](../09-metricas/CONTEXT.md):
 
 - **A los 7 días**: primera lectura de cada vídeo (señal temprana, no se puntúa).
 - **A los 30 días**: puntuación según el plan de pruebas (recurrentes 30 %, % medio visto 20 %, comentarios de ayuda por 1.000 vistas 20 %, CTR 15 %, suscriptores por 1.000 vistas 15 %).

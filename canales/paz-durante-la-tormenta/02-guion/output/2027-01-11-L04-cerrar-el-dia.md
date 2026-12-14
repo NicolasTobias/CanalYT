@@ -5,7 +5,7 @@ modelo: Orden y caos
 formato: audio guiado (8-15 min)
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 9 min (con pausas largas)
-fecha_publicacion: 2027-01-11 (propuesta)
+fecha_publicacion: 2027-01-12 5 p. m. ET (propuesta; el id conserva la fecha original)
 pregunta_origen: "I don't even know what day it is anymore" / "I can't switch off at night" (confirmar con comentarios reales)
 fuentes: respiración con exhalación más larga que la inhalación (técnica de relajación de uso común; citar una fuente divulgativa fiable en la descripción)
 voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
@@ -148,4 +148,4 @@ What day is it today? If you had to think about it, try this tonight. Breathe in
 
 ## Resultados
 
-Se apuntan en `../../08-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../08-metricas/output/resumen.md`.
+Se apuntan en `../../09-metricas/output/metricas.csv` (a 7 y 30 días) y el ranking sale en `../../09-metricas/output/resumen.md`.
