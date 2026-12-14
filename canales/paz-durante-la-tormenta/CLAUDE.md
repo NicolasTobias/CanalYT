@@ -4,16 +4,16 @@
 
 ## Qué es
 
-Canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un familiar con una enfermedad grave. Vídeos de 8-12 minutos, 3 por semana (lunes, miércoles, viernes). Métrica principal: espectadores recurrentes.
+Canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un familiar con una enfermedad grave (*family caregivers*). **Mercado: Estados Unidos. Todo lo que ve o escucha el público va en inglés americano.** Los documentos de trabajo del repo siguen en español. Vídeos de 8-12 minutos, 3 por semana (lunes, miércoles, viernes). Métrica principal: espectadores recurrentes.
 
 ## Reglas que nunca se rompen
 
 1. **Sin consejo médico.** Ni tratamientos, ni medicación, ni pronósticos. Se remite al equipo sanitario.
-2. **Aviso y teléfonos** en cada descripción (España: 024 y 112) y comentario fijado con ellos.
+2. **Aviso y teléfonos** en cada descripción y comentario fijado: **988** (Suicide & Crisis Lifeline, llamada o SMS, 24 h) y **911** en emergencias.
 3. **Ganchos empáticos**: la primera frase, antes de los 5 segundos, es una pregunta que se hace quien cuida. Nunca miedo, alarma ni clickbait.
 4. **Final esperanzador y honesto**. Nada de promesas de curación ni positividad tóxica.
 5. **Autenticidad**: la IA hace borradores; cada guion se reescribe a mano con detalles propios. Nada de historias inventadas presentadas como reales.
-6. **Una sola voz** de ElevenLabs para todo el canal y **un solo estilo visual** (ver `_referencias/voz-e-imagen.md`).
+6. **Voces fijas**: varias voces de ElevenLabs en inglés de EEUU, una por línea de contenido, siempre la misma para cada línea. **Un solo estilo visual** para todo el canal (ver `_referencias/voz-e-imagen.md`).
 7. **Apoyo económico, solo con suavidad**: Ko-fi en la descripción y una mención breve, como mucho en 1 de cada 3 vídeos. Nunca en audios guiados ni a quien está mal.
 
 ## Cómo moverse
@@ -27,7 +27,14 @@ Canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un
 
 | Ajuste | Valor |
 |---|---|
-| Idioma | Español de España (pendiente de confirmar público) |
-| Voz ElevenLabs | *pendiente: nombre e ID de la voz elegida* |
+| Nombre del canal | *provisional: "Peace in the Storm" (comprobar disponibilidad en YouTube)* |
+| Idioma del contenido | Inglés de EEUU |
+| Horario de publicación | Lunes, miércoles y viernes, 7 p. m. hora del Este (punto de partida, ajustar con los datos) |
+| Voz L01 Estoicismo | *pendiente* |
+| Voz L02 Filosofía del consuelo | *pendiente* |
+| Voz L03 Cartas al cuidador | *pendiente* |
+| Voz L04 Audios guiados | *pendiente* |
+| Voz L05 Historias | *pendiente* |
+| Voz L06 Psicología práctica | *pendiente* |
 | Imagen ancla de estilo (Midjourney `--sref`) | *pendiente: URL de la imagen ancla* |
 | Enlace Ko-fi | *pendiente* |

@@ -1,133 +1,134 @@
 ---
-titulo: El dragón del agotamiento (y cómo proteger tu vida mientras cuidas)
+titulo: The Dragon of Exhaustion (and How to Protect Your Life While You Care)
 linea: 06 Psicología práctica
 modelo: El dragón y la ciudad
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 11 min
 fecha_publicacion: 2027-01-15 (propuesta)
-pregunta_origen: "Estoy agotado pero no puedo parar" (confirmar con comentarios reales)
-fuentes: Pendiente: una fuente fiable y divulgativa sobre la sobrecarga del cuidador (p. ej., material de una sociedad médica o asociación de cuidadores) para enlazar en la descripción. No citar cifras sin fuente.
-voz: ElevenLabs (voz del canal)
+pregunta_origen: "I'm exhausted but I can't stop" (confirmar con comentarios reales)
+fuentes: Pendiente: una fuente fiable de EEUU sobre caregiver burnout (p. ej., material de una organización de cuidadores o de salud pública) para enlazar en la descripción. Verificar el Eldercare Locator / Area Agencies on Aging antes de publicar. No citar cifras sin fuente.
+voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
 etiqueta_sintetico: no
 ---
 
 <!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/el-dragon-y-la-ciudad.md -->
+<!-- Guion en inglés de EEUU (versión 2: adaptada del borrador en español) -->
 <!-- El dragón es el agotamiento de quien cuida, NUNCA la enfermedad del familiar. -->
 
 ## Gancho (0:00-0:30)
 
-¿Desde cuándo no duermes una noche entera?
+When was the last time you slept through the night?
 
-No hace falta que contestes. Probablemente ni te acuerdas. Igual que no te acuerdas de la última vez que comiste sentado, o que leíste algo que no fuera un prospecto, o que quedaste con alguien solo por el gusto de verle.
+You don't have to answer. You probably don't even remember. Just like you don't remember the last time you ate sitting down, or read something that wasn't a pharmacy printout, or met up with someone just because you wanted to see them.
 
-Todo eso no ha desaparecido de golpe. Se ha ido apagando, poco a poco, como las luces de una ciudad.
+None of that disappeared all at once. It faded, little by little, like the lights of a city going out.
 
 ## Promesa (0:30-0:45)
 
-Hoy vamos a mirar de frente lo que está apagando esas luces. Vamos a ponerle nombre. Y vamos a ver qué puedes hacer para proteger lo que todavía está encendido.
+Today we're going to look straight at what's turning those lights off. We're going to give it a name. And we're going to see what you can do to protect what's still lit.
 
 ## Desarrollo
 
-### La ciudad (0:45-1:45)
+### The city (0:45-1:45)
 
-Imagina que tu vida es una ciudad.
+Imagine your life is a city.
 
-Hay un barrio que es tu cuerpo: el sueño, la comida, moverte un poco. Otro que son tus personas: tu pareja, tus hijos, tus amigos. Otro que es tu trabajo. Y otro, más pequeño y escondido, que es solo tuyo: lo que te gusta, lo que te calma, lo que eras antes de todo esto.
+There's a neighborhood that's your body: sleep, food, moving a little. Another one is your people: your partner, your kids, your friends. Another is your work. And there's one more, small and tucked away, that's only yours: the things you love, the things that calm you, who you were before all this.
 
-Cuando alguien a quien quieres enferma, es natural que casi toda la energía de la ciudad vaya a un solo sitio. Es lo que toca. Pero mientras tanto, los otros barrios se quedan a oscuras.
+When someone you love gets sick, it's natural for almost all of the city's power to go to one place. That's what the moment asks for. But meanwhile, the other neighborhoods go dark.
 
-Y ahí, en la oscuridad, aparece algo.
+And there, in the dark, something shows up.
 
-### El dragón (1:45-3:15)
+### The dragon (1:45-3:15)
 
-Vamos a llamarlo el dragón del agotamiento.
+Let's call it the dragon of exhaustion.
 
-No llega rugiendo. Llega despacio. Primero es un cansancio que no se va con una noche de sueño. Luego es la paciencia, que se acorta. Después, la sensación de que todo da igual, o de que todo te desborda. Te olvidas de cosas. Te cuesta disfrutar de lo que antes te gustaba. A veces, sin saber por qué, lloras en el coche. O no lloras nada y te notas como anestesiado.
+It doesn't arrive roaring. It arrives slowly. First it's a tiredness that a night's sleep doesn't fix. Then it's your patience, getting shorter. Then the feeling that nothing matters, or that everything is too much. You forget things. It's hard to enjoy what you used to love. Sometimes, for no clear reason, you cry in the car. Or you don't cry at all, and you just feel numb.
 
-Si te reconoces en esto, quiero que sepas dos cosas.
+If you recognize yourself in this, I want you to know two things.
 
-La primera: no es debilidad. Es lo que le pasa a cualquier persona que sostiene demasiado durante demasiado tiempo. Le pasa a muchísima gente que cuida.
+First: it's not weakness. It's what happens to anyone who holds up too much for too long. It happens to so many people who care for someone.
 
-La segunda: si estas señales duran semanas, o si sientes que ya no puedes más, merece la pena contárselo a tu médico de cabecera. No para que te digan que lo dejes, sino para que alguien te cuide a ti también.
+Second: if these signs last for weeks, or you feel like you just can't anymore, it's worth telling your own doctor. Not so they'll tell you to stop, but so someone takes care of you too.
 
-Ante un dragón, en las historias, hay tres caminos. Huir a un refugio. Reforzar las murallas. O salir a mirarlo de frente. Vamos con el primero.
+In the old stories, when there's a dragon, there are three roads. Run to a shelter. Build up the walls. Or go out and face it. Let's start with the first.
 
-### Primer camino: el refugio (3:15-5:00)
+### First road: the shelter (3:15-5:00)
 
-Huir no es rendirse. En las historias, quien se refugia a tiempo es quien sobrevive para luchar otro día.
+Running isn't giving up. In the stories, the ones who find shelter in time are the ones who live to fight another day.
 
-Para ti, un refugio es cualquier lugar donde el dragón no entra durante un rato. No hace falta irse de vacaciones. Puede ser un paseo de veinte minutos sin el móvil. Una ducha larga. Un café con alguien que no te pregunte por la enfermedad. Una hora a la semana en la que, pase lo que pase, eres tú y no "el cuidador" o "la cuidadora".
+For you, a shelter is any place the dragon can't get into, for a while. You don't need a vacation. It can be a twenty-minute walk without your phone. A long shower. Coffee with someone who doesn't ask about the illness. One hour a week when, no matter what, you're you, and not "the caregiver."
 
-El coste del refugio es la culpa: vas a sentir que deberías estar en otro sitio. La recompensa es que vuelves con algo de luz.
+The cost of the shelter is guilt: you'll feel like you should be somewhere else. The reward is that you come back with a little light.
 
-Elige un refugio pequeño. Uno que puedas tener esta semana.
+Pick one small shelter. One you can have this week.
 
-[DETALLE PROPIO: un refugio que te funcione o que te hayan contado]
+[PERSONAL DETAIL: a shelter that works for you, or one someone told you about]
 
 ### Pausa (5:00-5:30)
 
-Vamos a parar un momento.
+Let's stop for a moment.
 
-¿Qué barrio de tu ciudad necesita más cuidado hoy? ¿Tu cuerpo, tus personas, tu trabajo, o ese rincón que es solo tuyo?
+Which neighborhood of your city needs the most care today? Your body, your people, your work, or that little corner that's only yours?
 
-[PAUSA 5]
+[PAUSE 5]
 
-Quédate con la respuesta. La vamos a usar ahora.
+Hold on to that answer. We're going to use it now.
 
-### Segundo camino: las murallas (5:30-7:30)
+### Second road: the walls (5:30-7:30)
 
-Las murallas son los límites. Y la ayuda.
+The walls are your limits. And your help.
 
-Una muralla es decir "esta tarde no puedo" sin dar mil explicaciones. Es pedirle a tu hermana que se encargue de los papeles. Es aceptar que la vecina traiga una comida, aunque te dé apuro. Es preguntar en el centro de salud o en los servicios sociales de tu ayuntamiento qué apoyos existen para quien cuida, porque muchas veces existen y nadie te lo ha dicho.
+A wall is saying "I can't this afternoon" without a long explanation. It's asking your sister to handle the insurance calls. It's saying yes when a neighbor offers to drop off a casserole, even if it feels awkward. It's asking the hospital social worker what support exists for caregivers. And if the person you care for is older, it's calling your local Area Agency on Aging, because there's often help out there that nobody has told you about.
 
-El coste de las murallas es incómodo: hay que pedir, y a veces te dirán que no. La recompensa es que el dragón tiene menos sitios por donde entrar.
+The cost of the walls is uncomfortable: you have to ask, and sometimes people will say no. The reward is that the dragon has fewer ways to get in.
 
-Piensa en una sola cosa que podrías pedir esta semana. Concreta. Con día y hora.
+Think of one thing you could ask for this week. Something specific. With a day and a time.
 
-### Tercer camino: mirarlo de frente (7:30-9:15)
+### Third road: facing it (7:30-9:15)
 
-El tercer camino es el más valiente, y también el más tranquilo. Consiste en dejar de fingir que el dragón no está.
+The third road is the bravest one, and also the quietest. It means you stop pretending the dragon isn't there.
 
-Mirarlo de frente es decir en voz alta, aunque sea a ti: "Estoy agotado". Es contárselo a alguien de confianza. Es hablar con un profesional si lo necesitas. Es dejar de responder "bien, liado" cuando alguien te pregunta cómo estás.
+Facing it means saying out loud, even if only to yourself: "I'm exhausted." It means telling someone you trust. It means talking to a professional if you need to. It means you stop answering "fine, just busy" when someone asks how you're doing.
 
-Parece poco. Pero un dragón al que nadie mira crece en la sombra. Uno al que miras de frente ocupa su tamaño real.
+It sounds like a small thing. But a dragon nobody looks at grows in the shadows. A dragon you look at directly shrinks back to its real size.
 
-El coste es la vulnerabilidad: mostrar que no puedes con todo. La recompensa es que dejas de cargarlo en secreto.
+The cost is vulnerability: showing that you can't do it all. The reward is that you stop carrying it in secret.
 
-[DETALLE PROPIO: la primera vez que dijiste en voz alta "no puedo más", o cómo lo contó alguien]
+[PERSONAL DETAIL: the first time you said "I can't do this anymore" out loud, or how someone else described it]
 
 ## Cierre y mensaje de consuelo (9:15-11:00)
 
-Refugio, murallas, mirarlo de frente. No tienes que elegir uno para siempre. Cada día puedes elegir otra vez. Hay días de refugio, días de muralla y días en los que solo te da para mirar al dragón y decir "te veo".
+Shelter, walls, facing it. You don't have to pick one forever. Every day, you get to choose again. Some days are shelter days, some are wall days, and some days all you can manage is to look at the dragon and say, "I see you."
 
-Y algo importante: la ciudad sigue en pie. Aunque haya barrios a oscuras, sigue ahí. Las luces se pueden volver a encender, una a una, empezando por la más pequeña.
+And one more thing: the city is still standing. Even with whole neighborhoods in the dark, it's still there. The lights can come back on, one by one, starting with the smallest.
 
-Cuidar de tu ciudad también es cuidar de quien amas. Porque es desde ahí desde donde cuidas.
+Taking care of your city is also taking care of the person you love. Because that's where you care from.
 
-Si este rato te ha acompañado, el lunes vuelvo. Aquí estaré. Y si alguna vez quieres y puedes apoyar el canal, tienes un enlace en la descripción.
+If this kept you company, I'll be back on Monday. I'll be here. And if you ever want to, and you're able to, support the channel, there's a link in the description.
 
 ## Aviso (voz, final)
 
-Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales. Si sientes que no puedes más o tienes pensamientos de hacerte daño, llama al 024, gratuito y disponible las 24 horas. En la descripción tienes más teléfonos.
+This channel offers emotional support and isn't a substitute for professional care. If you feel like you can't go on, or you're having thoughts of harming yourself, call or text 988. It's free and open twenty-four seven. In an emergency, call 911.
 
 ## Notas de voz, música e imágenes
 
 - Tono sereno, nunca épico. El "dragón" se dice con suavidad, no con dramatismo.
-- Imágenes: una ciudad de noche con luces que se apagan y vuelven a encenderse; ilustración sencilla de un dragón dormido sobre tejados (estilo cuento, no amenazante); una muralla de piedra baja; un banco al sol.
+- Imágenes: una ciudad de noche con luces que se apagan y vuelven a encenderse; ilustración sencilla de un dragón dormido sobre tejados (estilo cuento, no amenazante); un muro de piedra bajo; un banco al sol; una cazuela tapada en la puerta de una casa.
 - Música: piano y cuerdas; más luminosa al final.
 
 ## Títulos y miniaturas (propuesta)
 
-- El dragón del agotamiento: cómo proteger tu vida mientras cuidas
-- Agotamiento del cuidador: 3 caminos para no apagarte
-- Cuando cuidar te está apagando por dentro
-- Miniatura A: ciudad nocturna con pocas luces · texto "Tu ciudad sigue en pie"
-- Miniatura B: dragón de cuento dormido sobre tejados · texto "El agotamiento"
+- The Dragon of Exhaustion: Protecting Your Life While You Care
+- Caregiver Burnout: 3 Roads Back When You're Running on Empty
+- When Caregiving Is Slowly Turning Your Lights Off
+- Miniatura A: ciudad nocturna con pocas luces · texto "Your city still stands"
+- Miniatura B: dragón de cuento dormido sobre tejados · texto "Caregiver burnout"
 
 ## Revisión
 
 - [ ] Detalles propios añadidos y leído en voz alta (workflow §5)
-- [ ] Fuente sobre sobrecarga del cuidador añadida a la descripción
+- [ ] Fuente sobre caregiver burnout añadida a la descripción; recurso Area Agency on Aging verificado
 - [ ] Sin consejo médico; aviso y teléfonos en la descripción (workflow §7)
 
 ## Resultados

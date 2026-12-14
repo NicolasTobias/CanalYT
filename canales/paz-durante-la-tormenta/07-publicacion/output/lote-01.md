@@ -1,162 +1,164 @@
 # Lote 01 · Publicación
 
-Kit para subir los 6 vídeos. Cada descripción sigue [la plantilla](../../_referencias/plantillas/descripcion.md); aquí solo va la parte propia de cada vídeo. Debajo de cada una se pega el bloque fijo (aviso, teléfonos, Ko-fi y hashtags) y se publica el comentario fijado de la plantilla.
+Kit para subir los 6 vídeos al canal de EEUU. Todo lo que se publica va en inglés americano. Cada descripción sigue [la plantilla](../../_referencias/plantillas/descripcion.md); aquí solo va la parte propia de cada vídeo. Debajo de cada una se pega el bloque fijo (aviso con 988 y 911, Ko-fi y hashtags) y se publica el comentario fijado de la plantilla.
 
-Los capítulos son estimados: se ajustan con los tiempos reales del montaje.
+Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados: se ajustan con los tiempos reales del montaje.
 
 **Miniaturas:** el prompt lleva el bloque de estilo del canal; el texto se añade en el editor (letra sans serif redondeada, blanco cálido, máximo 4 palabras, en el tercio izquierdo).
 
 ---
 
-## 1 · Lunes 4 de enero · L01 Estoicismo
+## 1 · Monday, Jan 4 · L01 Estoicismo
 
-**Título:** No estás cansado de cuidar, estás peleando en tres frentes
-**Alternativa para probar y comparar:** Cuidar a un familiar: lo que depende de ti (y lo que no)
+*El guion en inglés lo está preparando el hilo de automatización del vídeo 1: revisar título y capítulos cuando esté.*
 
-**Descripción:**
+**Title:** You're Not Tired of Caregiving. You're Fighting on Three Fronts.
+**A/B alternative:** Caring for a Loved One: What's in Your Control (and What Isn't)
 
-Cuando cuidas a alguien, los golpes llegan de tres sitios a la vez: los demás, las circunstancias y tu propia voz interior. En este vídeo los separamos, con una idea del filósofo Epicteto, para ver qué puedes soltar.
+**Description:**
 
-00:00 Tres golpes en un mismo día
-00:48 Lo que depende de ti (y lo que no)
-01:41 Primer hilo: los demás
-03:08 Segundo hilo: las circunstancias
-04:10 Una pausa
-04:33 Tercer hilo: tú
-06:00 Suelta lo que no es tuyo
+When you're caring for someone, the hits come from three places at once: other people, your circumstances, and the voice in your own head. In this video we pull those three threads apart, with an idea from the Stoic philosopher Epictetus, so you can see what you're allowed to set down.
 
-Fuente: Epicteto, *Enquiridión*, capítulo 1.
+00:00 Three hits in one day
+00:48 What's up to you (and what isn't)
+01:41 The first thread: other people
+03:08 The second thread: circumstances
+04:10 A pause
+04:33 The third thread: you
+06:00 Let go of what isn't yours
 
-**Etiquetas:** cuidar a un familiar, cuidador agotado, estoicismo, Epicteto, lo que depende de ti, apoyo emocional cuidadores
+Source: Epictetus, *Enchiridion*, chapter 1.
 
-**Miniatura A:** `two hands holding a tangled knot of red, ochre and blue threads, warm lamp light, dark background` · texto: **No todo es tuyo**
-**Miniatura B:** `a person seen from behind at a night window, three thin colored threads hanging from the window frame` · texto: **Tres frentes**
+**Tags:** family caregiver, caregiver burnout, stoicism, Epictetus, dichotomy of control, caregiver support
 
----
-
-## 2 · Miércoles 6 de enero · L02 Filosofía del consuelo
-
-**Título:** No tienes que ser fuerte
-**Alternativa:** "Tienes que ser fuerte": lo que nadie le dice a quien cuida
-
-**Descripción:**
-
-Todo el mundo te dice que tienes que ser fuerte. Este vídeo es para decirte lo contrario: cuidar es difícil, va a haber días malos, y lo que te sostiene no es la fuerza, sino el sentido, la compañía y el descanso.
-
-00:00 "Tienes que ser fuerte"
-00:45 La verdad sobre cuidar
-03:00 Los días malos
-05:30 Una pausa
-06:00 Lo que de verdad sostiene
-08:30 No tienes que ser fuerte
-
-Fuente: Séneca, *Cartas a Lucilio*, carta 13.
-
-**Etiquetas:** tienes que ser fuerte, cuidador, cuidar a un familiar enfermo, Séneca, consuelo, positividad tóxica
-
-**Miniatura A:** `two hands wrapped around a warm cup of tea, soft amber light, rainy window behind` · texto: **No tienes que ser fuerte**
-**Miniatura B:** `an empty hospital corridor at golden hour, a single chair` · texto: **¿Y si no puedo?**
+**Thumbnail A:** `two hands holding a tangled knot of red, ochre and blue threads, warm lamp light, dark background` · text: **Not all of it is yours**
+**Thumbnail B:** `a person seen from behind at a night window, three thin colored threads hanging from the window frame` · text: **Three fronts**
 
 ---
 
-## 3 · Viernes 8 de enero · L03 Cartas al cuidador
+## 2 · Wednesday, Jan 6 · L02 Filosofía del consuelo
 
-**Título:** Carta para cuando sales del hospital y sientes alivio
-**Alternativa:** ¿Es normal sentir alivio al dejar el hospital?
+**Title:** You Don't Have to Be Strong
+**A/B alternative:** "Stay Strong": What Nobody Tells Caregivers
 
-**Descripción:**
+**Description:**
 
-Una carta para ese momento en que se abren las puertas del hospital y, por fin, respiras. Alivio, culpa, rabia, miedo: hablamos de todo lo que se siente a la vez, y de por qué sentirlo no te hace mala persona.
+Everyone keeps telling you to stay strong. This video is here to tell you the opposite: caregiving is hard, there will be bad days, and what keeps you going isn't strength. It's meaning, company and rest.
 
-00:00 Al salir por las puertas
-00:45 El alivio
-02:00 La culpa
-03:30 Una pausa
-04:00 La rabia
-05:15 El miedo
-06:30 Caben todas
+00:00 "You've got to stay strong"
+00:45 The truth about caregiving
+03:00 The bad days
+05:30 A pause
+06:00 What actually holds you up
+08:30 You don't have to be strong
 
-**Etiquetas:** culpa del cuidador, alivio, salir del hospital, carta, cuidar a un familiar, emociones
+Source: Seneca, *Letters to Lucilius*, Letter 13.
 
-**Miniatura A:** `automatic glass hospital doors at sunset seen from outside, a figure seen from behind stepping out into warm light` · texto: **Alivio y culpa**
-**Miniatura B:** `a handwritten envelope resting on a car passenger seat, evening light` · texto: **Para ti**
+**Tags:** stay strong, family caregiver, caring for a sick parent, Seneca, comfort, toxic positivity
+
+**Thumbnail A:** `two hands wrapped around a warm cup of tea, soft amber light, rainy window behind` · text: **You don't have to be strong**
+**Thumbnail B:** `an empty hospital corridor at golden hour, a single chair` · text: **What if I can't?**
 
 ---
 
-## 4 · Lunes 11 de enero · L04 Audios guiados
+## 3 · Friday, Jan 8 · L03 Cartas al cuidador
 
-**Título:** Audio guiado para cerrar el día cuando todo se ha desordenado
-**Alternativa:** Para dormir cuando cuidas a alguien: 3 anclas para cerrar el día
+**Title:** A Letter for When You Leave the Hospital and Feel Relief
+**A/B alternative:** Is It Normal to Feel Relieved Leaving the Hospital?
 
-**Descripción:**
+**Description:**
 
-Un audio para escuchar en la cama, o en el sofá, cuando el día ha sido largo y la cabeza no se apaga. Tres anclas sencillas: el cuerpo, lo que has hecho hoy y dejar lo de mañana en su caja. Si te duermes antes del final, perfecto.
+A letter for the moment the hospital doors slide open and, finally, you breathe. Relief, guilt, anger, fear: we talk about everything you feel at once, and why feeling it doesn't make you a bad person.
 
-00:00 ¿Qué día es hoy?
-01:00 Cuando se cae la rutina
-02:30 Primera ancla: el cuerpo
-04:30 Segunda ancla: lo que has hecho hoy
-07:00 Tercera ancla: la caja de mañana
-09:00 Descansa
+00:00 Walking out the doors
+00:45 Relief
+02:00 Guilt
+03:30 A pause
+04:00 Anger
+05:15 Fear
+06:30 There's room for all of it
 
-[Fuente de la técnica de respiración: pendiente]
+**Tags:** caregiver guilt, relief, leaving the hospital, letter to a caregiver, caring for a loved one, emotions
 
-**Etiquetas:** audio guiado, dormir, cuidadores, ansiedad nocturna, relajación, cerrar el día
+**Thumbnail A:** `automatic glass hospital doors at sunset seen from outside, a figure seen from behind stepping out into warm light` · text: **Relief and guilt**
+**Thumbnail B:** `a handwritten envelope resting on a car passenger seat, evening light` · text: **For you**
 
-**Miniatura A:** `a bedside lamp glowing in a dark bedroom, rain on the window` · texto: **Cierra el día**
-**Miniatura B:** `a small wooden box with its lid closed on a bedside table, warm light` · texto: **Mañana espera**
+---
+
+## 4 · Monday, Jan 11 · L04 Audios guiados
+
+**Title:** A Guided Audio to Close the Day When Everything Feels Out of Order
+**A/B alternative:** Sleep Meditation for Exhausted Caregivers: 3 Anchors to End the Day
+
+**Description:**
+
+An audio to listen to in bed, or on the couch, when the day has been long and your mind won't switch off. Three simple anchors: your body, what you did today, and putting tomorrow in its box. If you fall asleep before the end, perfect.
+
+00:00 What day is it today?
+01:00 When your routine falls apart
+02:30 First anchor: your body
+04:30 Second anchor: what you did today
+07:00 Third anchor: tomorrow's box
+09:00 Rest now
+
+[Source for the breathing technique: pending]
+
+**Tags:** guided audio, sleep meditation, caregivers, can't sleep, relaxation, end of day
+
+**Thumbnail A:** `a bedside lamp glowing in a dark bedroom, rain on the window` · text: **Close the day**
+**Thumbnail B:** `a small wooden box with its lid closed on a bedside table, warm light` · text: **Tomorrow can wait**
 
 **Sin mención al Ko-fi en voz** (es un audio guiado). En la descripción, sí.
 
 ---
 
-## 5 · Miércoles 13 de enero · L05 Historias
+## 5 · Wednesday, Jan 13 · L05 Historias
 
-**Título:** La compra del día después
-**Alternativa:** El día después del diagnóstico: una historia para quien cuida
+**Title:** The Grocery Run the Day After
+**A/B alternative:** The Day After the Diagnosis: A Story for Caregivers
 
-**Descripción:**
+**Description:**
 
-Marta se quedó diez minutos delante de la estantería de los yogures sin saber cuál coger. Era el día después del diagnóstico de su padre. Esta es la historia de cómo salió de ese pozo, peldaño a peldaño, y de lo que se llevó.
+Sarah stood in the yogurt aisle for ten minutes, unable to pick one. It was the day after her dad's diagnosis. This is the story of how she climbed out of that hole, one rung at a time, and what she brought out with her.
 
-La historia de este vídeo está hecha con pedazos de muchas historias reales. Los nombres y detalles no corresponden a una persona concreta.
+The story in this video is woven from many real caregivers' experiences. Names and details don't belong to any one person.
 
-00:00 Delante de los yogures
-00:50 Antes
-02:00 La caída
-03:45 El fondo del pozo
-05:30 Una pausa
-06:00 La salida
-08:15 Cómo es ahora
+00:00 In the yogurt aisle
+00:50 Before
+02:00 The fall
+03:45 The bottom of the hole
+05:30 A pause
+06:00 The way out
+08:15 What life looks like now
 
-**Etiquetas:** diagnóstico, cuidar a mi padre, historia de cuidadores, pedir ayuda, apoyo emocional
+**Tags:** diagnosis, caring for my dad, caregiver story, asking for help, emotional support
 
-**Miniatura A:** `a nearly empty shopping trolley in a quiet supermarket aisle, soft warm light` · texto: **El día después**
-**Miniatura B:** `a fridge door with a handwritten shopping list held by a small magnet` · texto: **Peldaño a peldaño**
+**Thumbnail A:** `a nearly empty shopping cart in a quiet American supermarket aisle, soft warm light` · text: **The day after**
+**Thumbnail B:** `a fridge door with a handwritten grocery list held by a small beach magnet` · text: **One rung at a time**
 
 ---
 
-## 6 · Viernes 15 de enero · L06 Psicología práctica
+## 6 · Friday, Jan 15 · L06 Psicología práctica
 
-**Título:** El dragón del agotamiento: cómo proteger tu vida mientras cuidas
-**Alternativa:** Agotamiento del cuidador: 3 caminos para no apagarte
+**Title:** The Dragon of Exhaustion: Protecting Your Life While You Care
+**A/B alternative:** Caregiver Burnout: 3 Roads Back When You're Running on Empty
 
-**Descripción:**
+**Description:**
 
-El agotamiento de quien cuida no llega de golpe: va apagando las luces de tu vida poco a poco. En este vídeo le ponemos nombre y vemos tres caminos para protegerte: buscar refugio, levantar murallas y mirarlo de frente.
+Caregiver exhaustion doesn't hit all at once: it turns the lights of your life off, one by one. In this video we give it a name and look at three roads to protect yourself: finding shelter, building walls, and facing it head-on.
 
-00:00 ¿Desde cuándo no duermes?
-00:45 Tu vida como una ciudad
-01:45 El dragón del agotamiento
-03:15 Primer camino: el refugio
-05:00 Una pausa
-05:30 Segundo camino: las murallas
-07:30 Tercer camino: mirarlo de frente
-09:15 Tu ciudad sigue en pie
+00:00 When did you last sleep through the night?
+00:45 Your life as a city
+01:45 The dragon of exhaustion
+03:15 First road: shelter
+05:00 A pause
+05:30 Second road: walls
+07:30 Third road: facing it
+09:15 Your city is still standing
 
-[Fuente sobre la sobrecarga del cuidador: pendiente]
+[Source on caregiver burnout: pending]
 
-**Etiquetas:** agotamiento del cuidador, síndrome del cuidador quemado, cuidar a un familiar, pedir ayuda, límites, autocuidado
+**Tags:** caregiver burnout, caregiver stress, caring for a loved one, asking for help, boundaries, self-care
 
-**Miniatura A:** `a small city at night seen from a hill, only a few windows still lit` · texto: **Tu ciudad sigue en pie**
-**Miniatura B:** `a gentle storybook dragon asleep on rooftops at night, not threatening` · texto: **El agotamiento**
+**Thumbnail A:** `a small town at night seen from a hill, only a few windows still lit` · text: **Your city still stands**
+**Thumbnail B:** `a gentle storybook dragon asleep on rooftops at night, not threatening` · text: **Caregiver burnout**

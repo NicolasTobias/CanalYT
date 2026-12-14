@@ -19,11 +19,11 @@
 | 6:00-8:30 | Lo que sostiene | Lo que de verdad ayuda a seguir: no la fuerza, sino el sentido, la compañía, el descanso. |
 | 8:30-10:30 | Final esperanzador | No hay atajo, pero no estás solo en el camino. Frase para recordar. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** "tienes que ser fuerte".
-- **Pregunta (5 s):** "¿Cuántas veces te han dicho que tienes que ser fuerte esta semana?"
-- **Frase final:** "No tienes que ser fuerte. Tienes que ser tú, y descansar cuando puedas."
+- **Tema:** "You have to be strong."
+- **Pregunta (5 s):** "How many times this week has someone told you to stay strong?"
+- **Frase final:** "You don't have to be strong. You just have to be you, and rest when you can."
 
 ## Trampas en este nicho
 
@@ -32,8 +32,8 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "No hay camino fácil": empieza por los consejos vacíos que oye
-quien cuida, di la verdad sobre lo difícil de [TEMA], normaliza los retrocesos
-y cierra con lo que de verdad sostiene. Sin positividad tóxica, pero con un
-final esperanzador y creíble.
+Use the "No Easy Way" model: start with the empty advice caregivers hear, tell
+the truth about how hard [TOPIC] is, normalize setbacks, and close with what
+really keeps people going. No toxic positivity, but a hopeful, believable
+ending.
 ```

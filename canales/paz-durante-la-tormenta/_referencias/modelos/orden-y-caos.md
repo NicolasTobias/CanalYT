@@ -19,11 +19,11 @@
 | 5:30-8:30 | Orden nuevo | Tres anclas pequeñas: un ritual de mañana, un momento fijo para uno, una forma de cerrar el día. |
 | 8:30-10:30 | Final esperanzador | El orden nuevo no es el de antes, pero es tuyo y puedes llevarlo contigo. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** cuando ya no hay rutina.
-- **Pregunta (5 s):** "¿Qué día es hoy? Si has tenido que pensarlo, este vídeo es para ti."
-- **Frase final:** "No hace falta ordenar la tormenta. Basta con encontrar dónde poner los pies."
+- **Tema:** when there's no routine left.
+- **Pregunta (5 s):** "What day is it today? If you had to think about it, this one's for you."
+- **Frase final:** "You don't have to tidy up the storm. You just need somewhere to put your feet."
 
 ## Trampas en este nicho
 
@@ -32,8 +32,8 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "Orden y caos": el orden de antes → el caos que trajo [SITUACIÓN]
-→ lo que el caos deja ver → tres anclas pequeñas de orden nuevo → final: no es
-el orden de antes, pero es tuyo. Incluye un ejercicio breve de anclaje a mitad
-del vídeo.
+Use the "Order and Chaos" model: the order of before → the chaos that [SITUATION]
+brought → what the chaos reveals → three small anchors of new order → closing:
+it's not the old order, but it's yours. Include a short grounding exercise
+halfway through.
 ```

@@ -9,7 +9,7 @@
 1. Elegir título y miniatura (si hay dudas, preparar 2-3 para "Probar y comparar" de YouTube Studio).
 2. Rellenar la descripción con la plantilla: resumen, capítulos, fuentes, aviso, teléfonos, Ko-fi.
 3. Preparar el comentario fijado con los teléfonos.
-4. Subir, marcar o no la casilla de contenido alterado o sintético (ver `voz-e-imagen.md`), y programar.
+4. Subir, marcar o no la casilla de contenido alterado o sintético (ver `voz-e-imagen.md`), y programar a la hora fijada en `../CLAUDE.md` (hora del Este de EEUU). Título, descripción, etiquetas y subtítulos, en inglés de EEUU.
 
 ## Salidas
 - `output/lote-NN.md`: título, descripción, etiquetas, comentario fijado y fecha de cada vídeo.

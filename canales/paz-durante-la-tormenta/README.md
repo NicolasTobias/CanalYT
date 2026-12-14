@@ -1,6 +1,6 @@
 # Paz Durante la Tormenta
 
-Guiones y material del canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un familiar con una enfermedad grave.
+Guiones y material del canal de YouTube *faceless* de apoyo emocional para personas que acompañan a un familiar con una enfermedad grave. Para el mercado de EEUU: el contenido (guiones, títulos, descripciones) va en inglés americano; los documentos de trabajo, en español. Nombre provisional en inglés: *Peace in the Storm*.
 
 ## Cómo está organizado
 

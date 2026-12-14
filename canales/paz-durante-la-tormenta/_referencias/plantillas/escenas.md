@@ -2,7 +2,7 @@
 id:                 # AAAA-MM-DD-Lnn-titulo-corto (el mismo que el guion)
 guion: ../../02-guion/output/<id>.md
 escenas:
-duracion_estimada:  # suma de escenas (palabras ÷ 2,3 s + pausas)
+duracion_estimada:  # suma de escenas (palabras ÷ 2,5 s + pausas)
 ---
 
 <!-- Se guarda en 03-escenas/output/<id>.escenas.md -->

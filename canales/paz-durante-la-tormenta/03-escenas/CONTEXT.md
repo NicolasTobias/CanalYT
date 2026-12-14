@@ -8,10 +8,10 @@ Aquí el guion se convierte en la hoja de producción: lo que se dice y lo que s
 - `../_referencias/plantillas/escenas.md`.
 
 ## Proceso
-1. Dividir la narración en escenas: una idea = una escena = una imagen. Entre 5 y 15 segundos cada una (unas 10-35 palabras).
+1. Dividir la narración en escenas: una idea = una escena = una imagen. Entre 5 y 15 segundos cada una (unas 12-38 palabras en inglés).
 2. Para cada escena escribir: número (`E01`...), texto exacto de voz, prompt visual con el estilo del canal y movimiento (zoom, paneo o clip animado).
 3. Las pausas del guion son escenas sin voz: se indica la duración y la imagen.
-4. Calcular la duración estimada (palabras ÷ 2,3 segundos). La duración real la da después el clip de voz.
+4. Calcular la duración estimada (palabras ÷ 2,5 segundos). La duración real la da después el clip de voz.
 
 ## Salidas
 - `output/<id>.escenas.md`.

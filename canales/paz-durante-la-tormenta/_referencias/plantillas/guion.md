@@ -7,7 +7,7 @@ duracion_objetivo:
 fecha_publicacion:
 pregunta_origen:   # pregunta real de cuidadores de la que sale el tema
 fuentes:
-voz: ElevenLabs (voz del canal)
+voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
 etiqueta_sintetico: no   # sí si hay voz o imágenes realistas que puedan confundirse con reales
 ---
 
@@ -15,13 +15,13 @@ etiqueta_sintetico: no   # sí si hay voz o imágenes realistas que puedan confu
 
 ## Gancho (0:00-0:30)
 
-<!-- Primera frase: una pregunta, antes de los 5 segundos -->
+<!-- Guion en inglés de EEUU. Primera frase: una pregunta, antes de los 5 segundos -->
 
 ## Desarrollo
 
 ## Cierre y mensaje de consuelo
 
-<!-- Opcional, como mucho en 1 de cada 3 vídeos y nunca en audios guiados: "Si alguna vez quieres y puedes apoyar este canal, tienes un enlace en la descripción. Y si no, que estés aquí ya es mucho." -->
+<!-- Opcional, como mucho en 1 de cada 3 vídeos y nunca en audios guiados: "If you ever want to, and you're able to, support this channel, there's a link in the description. And if not, just being here means a lot." -->
 
 ## Notas de voz, música e imágenes
 

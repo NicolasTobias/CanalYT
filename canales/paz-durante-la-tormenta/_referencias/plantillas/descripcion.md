@@ -1,30 +1,30 @@
-<!-- Se usa en 07-publicacion. Copiar en YouTube Studio y rellenar los corchetes. -->
+<!-- Se usa en 07-publicacion. Todo en inglés de EEUU. Copiar en YouTube Studio y rellenar los corchetes. -->
 
-[2-3 frases que respondan a la pregunta del vídeo, en el tono del canal. La primera frase debe poder leerse sola: es la que aparece en la búsqueda.]
+[2-3 sentences that answer the video's question, in the channel's tone. The first sentence must stand on its own: it's what shows up in search.]
 
-En este vídeo:
-00:00 [Capítulo 1]
-[mm:ss] [Capítulo 2]
-[mm:ss] [Capítulo 3]
-[mm:ss] [Cierre]
+In this video:
+00:00 [Chapter 1]
+[mm:ss] [Chapter 2]
+[mm:ss] [Chapter 3]
+[mm:ss] [Closing]
 
-[Si hay fuentes o citas: "Fuentes: ..." con enlace]
-[Si es un caso compuesto: "La historia de este vídeo está hecha con pedazos de muchas historias reales. Los nombres y detalles no corresponden a una persona concreta."]
+[If there are sources or quotes: "Sources: ..." with link]
+[If it's a composite story: "The story in this video is woven from many real caregivers' experiences. Names and details don't belong to any one person."]
 
 —
-Paz Durante la Tormenta acompaña a quienes cuidan de un familiar con una enfermedad grave. Vídeos nuevos los lunes, miércoles y viernes.
+Peace in the Storm keeps family caregivers company: people caring for a loved one with a serious illness. New videos every Monday, Wednesday and Friday.
 
-⚠️ Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales sanitarios ni de salud mental.
-Si estás pasando por un momento muy difícil o tienes pensamientos de hacerte daño:
-• España: 024 (atención a la conducta suicida, gratuito, 24 h) · Emergencias: 112
+⚠️ This channel offers emotional support and is not a substitute for medical or mental health care.
+If you're going through a very hard time or having thoughts of harming yourself:
+• Call or text 988 (Suicide & Crisis Lifeline, free, 24/7) · In an emergency, call 911
 
-☕ Si alguna vez quieres y puedes apoyar el canal: [ENLACE KO-FI]
-Y si no, que estés aquí ya es mucho.
+☕ If you ever want to, and you're able to, support the channel: [KO-FI LINK]
+And if not, just being here means a lot.
 
-#cuidadores #cuidarafamiliares #apoyoemocional
+#caregiver #familycaregiver #caregiversupport
 
 ---
 COMENTARIO FIJADO (publicarlo desde el canal y fijarlo):
 
-Si hoy estás en un momento muy difícil, no tienes que pasarlo a solas. En España puedes llamar gratis al 024, a cualquier hora. En una emergencia, al 112. 💛
-Y si te apetece, cuéntanos aquí cómo estás. Leemos todos los comentarios.
+If today is a really hard day, you don't have to get through it alone. You can call or text 988, any time, for free. In an emergency, call 911. 💛
+And if you'd like, tell us how you're doing. We read every comment.

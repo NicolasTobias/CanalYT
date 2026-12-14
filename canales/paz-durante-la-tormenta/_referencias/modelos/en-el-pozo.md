@@ -19,11 +19,11 @@
 | 6:00-8:30 | La salida | Lo que ayudó: casi siempre pequeño y casi siempre otra persona. |
 | 8:30-10:30 | Final esperanzador | Cómo es ahora. No "como antes", sino distinto. Lo que aprendió, en una frase. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** la primera semana después del diagnóstico.
-- **Pregunta (5 s):** "¿Cómo se sigue haciendo la compra el día después de que te cambie la vida?"
-- **Frase final:** "Del pozo no se sale de un salto. Se sale peldaño a peldaño, y a veces alguien te tiende la mano."
+- **Tema:** the first week after the diagnosis.
+- **Pregunta (5 s):** "How do you go grocery shopping the day after your whole life changes?"
+- **Frase final:** "You don't climb out of the hole in one jump. You climb out one rung at a time, and sometimes someone reaches down a hand."
 
 ## Trampas en este nicho
 
@@ -33,8 +33,9 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "En el pozo": vida normal → caída → fondo (intentos fallidos,
-momento más bajo) → salida gracias a algo pequeño o a otra persona → cómo es
-ahora, distinto. La historia es de quien cuida, no del paciente. Basada en:
-[FUENTE O PERMISO]. Si es un caso compuesto, dilo en el guion.
+Use the "Man in a Hole" model: normal life → the fall → the bottom (failed
+attempts, lowest moment) → the way out, thanks to something small or another
+person → what life looks like now, different. The story belongs to the
+caregiver, not the patient. Based on: [SOURCE OR PERMISSION]. If it's a
+composite story, say so in the script.
 ```

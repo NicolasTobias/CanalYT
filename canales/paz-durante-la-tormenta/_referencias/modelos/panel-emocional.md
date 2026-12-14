@@ -18,11 +18,11 @@
 | 7:30-9:00 | Todas juntas | Todas caben en una misma persona y en una misma noche. Eso no te hace mala persona: te hace humano. |
 | 9:00-10:30 | Final esperanzador | La emoción que queda al final: ternura, o calma. Frase para recordar. |
 
-## Ejemplo
+## Ejemplo (en inglés de EEUU)
 
-- **Tema:** volver a casa después de una visita al hospital.
-- **Pregunta (5 s):** "¿Es normal sentir alivio al salir del hospital, y culpa por sentirlo?"
-- **Frase final:** "Sentirlo todo no es fallar. Es querer mucho."
+- **Tema:** coming home after a hospital visit.
+- **Pregunta (5 s):** "Is it normal to feel relieved when you leave the hospital, and guilty for feeling it?"
+- **Frase final:** "Feeling all of it isn't failing. It's loving a lot."
 
 ## Trampas en este nicho
 
@@ -31,9 +31,9 @@
 ## Para el prompt
 
 ```text
-Usa el modelo "Panel emocional": toma un momento concreto ([MOMENTO]) y
-recórrelo emoción a emoción (4-5, incluida alguna difícil de admitir como el
-alivio o la rabia). Para cada una: cómo se siente en el cuerpo, qué pensamiento
-la acompaña y una frase que la valide. Sin diagnosticar. Cierra con la emoción
-que queda al final.
+Use the "Emotional Dashboard" model: take one specific moment ([MOMENT]) and walk
+through it one emotion at a time (4-5, including one that's hard to admit,
+like relief or anger). For each: how it feels in the body, what thought comes
+with it, and one line that validates it. No diagnosing. Close with the emotion
+that's left at the end.
 ```

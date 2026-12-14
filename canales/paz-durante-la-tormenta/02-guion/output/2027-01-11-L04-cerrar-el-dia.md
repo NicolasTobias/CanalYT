@@ -1,134 +1,135 @@
 ---
-titulo: Audio guiado para cerrar el día cuando todo se ha desordenado
+titulo: A Guided Audio to Close the Day When Everything Feels Out of Order
 linea: 04 Audios guiados
 modelo: Orden y caos
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 11 min (con pausas largas)
 fecha_publicacion: 2027-01-11 (propuesta)
-pregunta_origen: "Ya no sé ni qué día es" / "No consigo desconectar por la noche" (confirmar con comentarios reales)
+pregunta_origen: "I don't even know what day it is anymore" / "I can't switch off at night" (confirmar con comentarios reales)
 fuentes: respiración con exhalación más larga que la inhalación (técnica de relajación de uso común; citar una fuente divulgativa fiable en la descripción)
-voz: ElevenLabs (voz del canal)
+voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
 etiqueta_sintetico: no
 ---
 
 <!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/orden-y-caos.md -->
-<!-- Audio guiado: ritmo muy lento. [PAUSA n] = segundos de silencio con música. -->
+<!-- Guion en inglés de EEUU (versión 2: adaptada del borrador en español) -->
+<!-- Audio guiado: ritmo muy lento. [PAUSE n] = segundos de silencio con música. -->
 
 ## Gancho (0:00-0:30)
 
-¿Qué día es hoy? Si has tenido que pensarlo, este audio es para ti.
+What day is it today? If you had to think about it, this one's for you.
 
-Quizá ya estás en la cama. O en el sofá, con la tele apagada. O en una silla al lado de otra cama, en una habitación que no es la tuya.
+Maybe you're already in bed. Or on the couch, with the TV off. Or in a chair next to another bed, in a room that isn't yours.
 
-El día ha sido largo. Y la cabeza sigue funcionando, como una radio que nadie apaga.
+It's been a long day. And your mind is still running, like a radio nobody turned off.
 
 ## Promesa (0:30-1:00)
 
-En los próximos minutos no vamos a arreglar nada. No vamos a recuperar el orden de antes. Vamos a hacer algo más pequeño: poner un poco de orden nuevo para cerrar este día. Tres anclas. Solo tres.
+In the next few minutes, we're not going to fix anything. We're not going to get back the order you had before. We're going to do something smaller: put a little bit of new order in place, to close this day. Three anchors. Just three.
 
-Si en algún momento te duermes, perfecto. Ese también es un buen final.
+If you fall asleep along the way, perfect. That's a good ending too.
 
 ## Desarrollo
 
-### El caos (1:00-2:30)
+### The chaos (1:00-2:30)
 
-Antes de que todo cambiara, tus días tenían una forma. A qué hora te levantabas. Qué desayunabas. Cuándo llamabas a alguien. Ni siquiera lo pensabas.
+Before everything changed, your days had a shape. What time you got up. What you had for breakfast. When you'd call someone. You didn't even think about it.
 
-Ahora los días los deciden otras cosas. Una cita. Una llamada. Cómo ha pasado la noche la persona a la que cuidas. Los planes duran poco. El futuro se ha vuelto borroso.
+Now your days are decided by other things. An appointment. A phone call. How the person you care for got through the night. Plans don't last long. The future has gone blurry.
 
-Es normal sentir vértigo. Cuando se cae la rutina, se cae también una parte de la sensación de estar a salvo.
+It's normal to feel dizzy from all of it. When your routine falls apart, part of your sense of being safe falls apart with it.
 
-No hace falta que eso cambie esta noche. Solo vamos a encontrar dónde poner los pies.
+That doesn't have to change tonight. We're just going to find somewhere to put your feet.
 
-[PAUSA 5]
+[PAUSE 5]
 
-### Primera ancla: el cuerpo (2:30-4:30)
+### First anchor: your body (2:30-4:30)
 
-Empecemos por lo más cercano. Tu cuerpo.
+Let's start with what's closest. Your body.
 
-Nota dónde está apoyado. La espalda. Las piernas. El peso de la cabeza.
+Notice where it's resting. Your back. Your legs. The weight of your head.
 
-[PAUSA 5]
+[PAUSE 5]
 
-Ahora vamos a respirar un poco más despacio. No hace falta hacerlo perfecto.
+Now we're going to breathe a little more slowly. It doesn't have to be perfect.
 
-Toma aire por la nariz, contando hasta cuatro. Uno, dos, tres, cuatro.
+Breathe in through your nose, counting to four. One, two, three, four.
 
-Y suéltalo despacio, más largo, contando hasta seis. Uno, dos, tres, cuatro, cinco, seis.
+And let it out slowly, a little longer, counting to six. One, two, three, four, five, six.
 
-[PAUSA 3]
+[PAUSE 3]
 
-Otra vez. Toma aire, cuatro. Suéltalo, seis.
+Again. In, four. Out, six.
 
-[PAUSA 8]
+[PAUSE 8]
 
-Una vez más, a tu ritmo.
+One more time, at your own pace.
 
-[PAUSA 10]
+[PAUSE 10]
 
-Si en algún momento te resulta incómodo, vuelve a respirar normal. Tu cuerpo sabe hacerlo solo.
+If at any point this feels uncomfortable, just go back to breathing normally. Your body knows how to do this on its own.
 
-### Segunda ancla: lo que has hecho hoy (4:30-6:30)
+### Second anchor: what you did today (4:30-6:30)
 
-La cabeza, de noche, suele hacer la lista de lo que falta. Lo que no hiciste. Lo que tienes que hacer mañana.
+At night, the mind likes to make a list of what's missing. What you didn't do. What you have to do tomorrow.
 
-Vamos a hacer la otra lista. La de lo que sí has hecho hoy.
+We're going to make the other list. The list of what you did do today.
 
-Quizá has acompañado. Has preguntado algo. Has llevado, traído, cocinado, esperado. Quizá has sonreído a alguien que lo necesitaba. Quizá solo has aguantado. Aguantar también cuenta.
+Maybe you kept someone company. You asked a question. You drove, carried, cooked, waited. Maybe you smiled at someone who needed it. Maybe you just held on. Holding on counts too.
 
-Piensa en tres cosas que hayas hecho hoy. Pequeñas. Da igual lo pequeñas que sean.
+Think of three things you did today. Small things. It doesn't matter how small.
 
-[PAUSA 15]
+[PAUSE 15]
 
-Esas tres cosas son tuyas. Nadie te las puede quitar.
+Those three things are yours. Nobody can take them from you.
 
-[DETALLE PROPIO: una "cosa pequeña" de ejemplo que suene real]
+[PERSONAL DETAIL: an example of a "small thing" that sounds real]
 
 ### Pausa (6:30-7:00)
 
-[PAUSA 20, solo música]
+[PAUSE 20, music only]
 
-### Tercera ancla: dejar lo de mañana fuera (7:00-9:00)
+### Third anchor: leaving tomorrow outside (7:00-9:00)
 
-Ahora, lo que queda pendiente.
+Now, what's still waiting.
 
-Imagina que tienes delante una caja. Una caja sencilla, de madera o de cartón, como prefieras.
+Picture a box in front of you. A simple box, wood or cardboard, whichever you like.
 
-Vamos a meter dentro lo de mañana. La cita. La llamada que tienes que hacer. El papel que falta. La preocupación que no tiene respuesta esta noche.
+We're going to put tomorrow inside it. The appointment. The call you have to make. The form that's still missing. The worry that doesn't have an answer tonight.
 
-Una cosa cada vez. Métela en la caja.
+One thing at a time. Put it in the box.
 
-[PAUSA 10]
+[PAUSE 10]
 
-Y ahora cierra la tapa.
+And now close the lid.
 
-No la estás tirando. Mañana seguirá ahí, y la abrirás cuando toque. Pero esta noche no hace falta llevarla encima.
+You're not throwing it away. It'll still be there tomorrow, and you'll open it when it's time. But tonight, you don't have to carry it.
 
-Si quieres hacerlo de verdad, mañana puedes tener un papel en la mesilla y escribir ahí lo pendiente antes de dormir. Una caja de papel. Funciona igual.
+If you'd like to do this for real, tomorrow you can keep a notepad on your nightstand and write down what's pending before you sleep. A paper box. It works the same way.
 
-[PAUSA 5]
+[PAUSE 5]
 
-### El orden nuevo (9:00-10:00)
+### The new order (9:00-10:00)
 
-Tres anclas. El cuerpo, que respira. Lo que has hecho, que cuenta. Y lo de mañana, que espera en su caja.
+Three anchors. Your body, which breathes. What you did, which counts. And tomorrow, waiting in its box.
 
-No es el orden de antes. Pero es un orden. Y es tuyo. Puedes volver a él cada noche, aunque el día haya sido un desastre.
+It's not the order you had before. But it's an order. And it's yours. You can come back to it every night, even when the day was a mess.
 
 ## Cierre y mensaje de consuelo (10:00-11:00)
 
-Ya no tienes que hacer nada más hoy.
+You don't have to do anything else today.
 
-Ya está. Lo has hecho lo mejor que has podido.
+That's it. You did the best you could.
 
-No hace falta ordenar la tormenta. Basta con encontrar dónde poner los pies.
+You don't have to tidy up the storm. You just need somewhere to put your feet.
 
-Descansa. Mañana, si quieres, aquí estaré.
+Rest now. Tomorrow, if you want, I'll be here.
 
 [Música 30 segundos, fundido a negro]
 
 ## Aviso (en pantalla y en la descripción, no en voz para no romper el clima)
 
-Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales. Si estás pasando por un momento muy difícil, llama al 024 (gratuito, 24 h) o al 112 en caso de emergencia.
+This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time or having thoughts of harming yourself, call or text 988 (free, 24/7). In an emergency, call 911.
 
 ## Notas de voz, música e imágenes
 
@@ -139,11 +140,11 @@ Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesion
 
 ## Títulos y miniaturas (propuesta)
 
-- Audio guiado para cerrar el día cuando todo se ha desordenado
-- Para dormir cuando cuidas a alguien: 3 anclas para cerrar el día
-- Meditación para cuidadores agotados (cerrar el día)
-- Miniatura A: lámpara de mesilla encendida · texto "Cierra el día"
-- Miniatura B: caja de madera con tapa · texto "Mañana espera"
+- A Guided Audio to Close the Day When Everything Feels Out of Order
+- Sleep Meditation for Exhausted Caregivers: 3 Anchors to End the Day
+- When You Can't Switch Off at Night: A Calm Audio for Caregivers
+- Miniatura A: lámpara de mesilla encendida · texto "Close the day"
+- Miniatura B: caja de madera con tapa · texto "Tomorrow can wait"
 
 ## Revisión
 

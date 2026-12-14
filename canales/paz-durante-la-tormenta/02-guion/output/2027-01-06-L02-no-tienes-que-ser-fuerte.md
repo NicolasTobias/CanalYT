@@ -1,115 +1,116 @@
 ---
-titulo: No tienes que ser fuerte
+titulo: You Don't Have to Be Strong
 linea: 02 Filosofía del consuelo
 modelo: No hay camino fácil
 estado: borrador   # borrador | revisado | escenas | voz | visuales | montado | programado | publicado
 duracion_objetivo: 10 min
 fecha_publicacion: 2027-01-06 (propuesta)
-pregunta_origen: "Todo el mundo me dice que tengo que ser fuerte" (confirmar con comentarios reales)
-fuentes: Séneca, Cartas a Lucilio, carta 13 ("sufrimos más en la opinión que en la realidad")
-voz: ElevenLabs (voz del canal)
+pregunta_origen: "Everyone keeps telling me to stay strong" (confirmar con comentarios reales)
+fuentes: Seneca, Letters to Lucilius (Moral Letters), Letter 13 ("We suffer more often in imagination than in reality")
+voz: ElevenLabs (voz de la línea, ver CLAUDE.md)
 etiqueta_sintetico: no
 ---
 
 <!-- Etapa 02-guion · Reglas en ../../_referencias/workflow.md · Modelo en ../../_referencias/modelos/no-hay-camino-facil.md -->
+<!-- Guion en inglés de EEUU (versión 2: adaptada del borrador en español) -->
 
 ## Gancho (0:00-0:30)
 
-¿Cuántas veces te han dicho esta semana que tienes que ser fuerte?
+How many times this week has someone told you to stay strong?
 
-En el pasillo del hospital. Por teléfono, una tía a la que hace años que no ves. En un mensaje con un corazón al final. "Ánimo, tienes que ser fuerte."
+In the hospital hallway. On the phone, from a cousin you haven't talked to in years. In a text with a heart emoji at the end. "Hang in there. You've got to stay strong."
 
-Y tú asientes. Das las gracias. Y por dentro piensas: ¿y si no puedo? ¿Y si ya no me queda?
+And you nod. You say thank you. And inside, you're thinking: what if I can't? What if there's nothing left?
 
 ## Promesa (0:30-0:45)
 
-Hoy no te voy a decir que esto es fácil. No lo es. Te voy a decir por qué, aun así, se puede. Y no tiene nada que ver con ser fuerte.
+Today I'm not going to tell you this is easy. It isn't. I'm going to tell you why, even so, you can get through it. And it has nothing to do with being strong.
 
 ## Desarrollo
 
-### La verdad (0:45-3:00)
+### The truth (0:45-3:00)
 
-Empecemos por decir las cosas como son.
+Let's start by saying it plainly.
 
-Cuidar a alguien que quieres mientras está gravemente enfermo es de las cosas más duras que le pueden pasar a una persona. Es cansancio físico: dormir poco, cargar, ir y venir. Es cansancio mental: recordar horarios, citas, papeles. Y es un cansancio más hondo, más difícil de explicar: ver sufrir a alguien que quieres y no poder quitárselo.
+Caring for someone you love while they're seriously ill is one of the hardest things a person can go through. It's physical: short nights, lifting, driving back and forth. It's mental: the appointments, the medications list on the fridge, the calls with the insurance company that put you on hold for forty minutes. And it's something deeper, something harder to explain: watching someone you love suffer, and not being able to take it away.
 
-Nadie te preparó para esto. No hay manual. Y casi todo el mundo a tu alrededor, con la mejor intención, intenta animarte con frases que no ayudan. "Piensa en positivo." "Todo pasa por algo." "Tienes que ser fuerte."
+Nobody prepared you for this. There's no manual. And almost everyone around you, with the best of intentions, tries to cheer you up with words that don't help. "Stay positive." "Everything happens for a reason." "You've got to be strong."
 
-Esas frases nacen del cariño. Pero a veces, sin querer, te dejan más solo. Porque te dicen, entre líneas, que lo que sientes no cabe. Que el miedo, el cansancio o las ganas de llorar son un fallo.
+Those words come from love. But sometimes, without meaning to, they leave you more alone. Because between the lines, they're telling you there's no room for what you feel. That the fear, the exhaustion, the urge to cry, are a kind of failure.
 
-No lo son.
+They're not.
 
-Y eso nos lleva a lo que nadie cuenta.
+And that brings us to the part nobody talks about.
 
-### Los días malos (3:00-5:30)
+### The bad days (3:00-5:30)
 
-Va a haber días malos. Ya los habrá habido.
+There are going to be bad days. There already have been.
 
-Días en que pierdes la paciencia. En que contestas mal a quien no se lo merece. En que te escondes cinco minutos en el baño porque no puedes más. En que piensas cosas que te dan vergüenza.
+Days when you lose your patience. When you snap at someone who didn't deserve it. When you sit in the car in the hospital parking garage for five minutes because you just can't go in yet. When you think things you'd be ashamed to say out loud.
 
-Esos días no significan que lo estés haciendo mal. Significan que eres una persona, no una máquina.
+Those days don't mean you're doing it wrong. They mean you're a person, not a machine.
 
-Hace dos mil años, el filósofo Séneca le escribía a su amigo Lucilio que nos asustan más cosas de las que de verdad nos aplastan, y que muchas veces sufrimos más por lo que imaginamos que por lo que pasa. Cuando cuidas, la cabeza se adelanta: ¿y si empeora?, ¿y si no llego?, ¿y si me pongo malo yo? Y ese sufrimiento por adelantado cansa tanto como el de hoy.
+About two thousand years ago, the philosopher Seneca wrote to his friend Lucilius that there are more things that frighten us than things that actually crush us, and that we suffer more often in imagination than in reality. When you're caregiving, your mind runs ahead. What if it gets worse? What if I can't keep up? What if I get sick too? And that suffering in advance wears you out just as much as today's.
 
-No se trata de dejar de pensar en el futuro. Se trata de darte cuenta de cuándo estás viviendo un día que todavía no ha llegado. Y volver, si puedes, a este.
+It's not about never thinking about the future. It's about noticing when you're living a day that hasn't come yet. And coming back, if you can, to this one.
 
-[DETALLE PROPIO: un día malo, propio o contado en comentarios, y cómo se pasó]
+[PERSONAL DETAIL: a bad day, yours or one shared in the comments, and how it passed]
 
 ### Pausa (5:30-6:00)
 
-Vamos a parar un momento.
+Let's stop for a moment.
 
-Piensa en un día que creíste que no ibas a poder. Uno concreto.
+Think of one day when you were sure you weren't going to make it. One specific day.
 
-[PAUSA 5 segundos]
+[PAUSE 5 seconds]
 
-Y pudiste. Quizá no bien. Quizá a trompicones. Pero llegaste a la noche.
+And you did. Maybe not well. Maybe stumbling. But you made it to the night.
 
-Eso no fue fuerza. Fue otra cosa. Vamos a ver qué.
+That wasn't strength. It was something else. Let's look at what.
 
-### Lo que de verdad sostiene (6:00-8:30)
+### What actually holds you up (6:00-8:30)
 
-Si no es la fuerza, ¿qué es lo que te ha traído hasta aquí?
+If it isn't strength, what has carried you this far?
 
-Lo primero es el sentido. Sabes por qué lo haces. Lo haces por amor, o por lealtad, o porque es lo que te sale. Ese "por qué" no te quita el cansancio, pero le da un lugar.
+The first thing is meaning. You know why you're doing this. Out of love, or loyalty, or because it's simply who you are. That "why" doesn't take the tiredness away, but it gives it a place.
 
-Lo segundo es la compañía. Casi nunca salimos de algo así solos. A veces es una persona que pregunta y escucha de verdad. A veces es una enfermera que te mira a los ojos. A veces es alguien en un comentario que dice "a mí me pasa lo mismo". No hace falta mucha gente. Hace falta alguien.
+The second is company. We almost never get through something like this alone. Sometimes it's one person who asks and really listens. Sometimes it's a nurse who looks you in the eye. Sometimes it's a stranger in the comments who writes, "Me too." You don't need a lot of people. You need someone.
 
-Lo tercero es el descanso. No como premio por haberlo hecho todo, sino como parte del cuidado. Un cuerpo agotado no cuida mejor; cuida peor y se rompe antes. Descansar no es abandonar. Es poder seguir.
+The third is rest. Not as a reward for getting everything done, but as part of the care. An exhausted body doesn't care better; it cares worse, and it breaks sooner. Resting isn't giving up. It's how you keep going.
 
-Sentido, compañía y descanso. Ninguna de las tres cosas es ser fuerte. Las tres se pueden pedir, buscar y cuidar.
+Meaning, company and rest. None of the three is "being strong." All three can be asked for, looked for and protected.
 
-[DETALLE PROPIO: alguien o algo que te sostuvo en un momento difícil]
+[PERSONAL DETAIL: someone or something that held you up in a hard moment]
 
 ## Cierre y mensaje de consuelo (8:30-10:00)
 
-Así que la próxima vez que alguien te diga "tienes que ser fuerte", puedes darle las gracias. Y recordar, por dentro, que no es verdad.
+So the next time someone tells you to stay strong, you can thank them. And remember, quietly, that it isn't true.
 
-No hay atajo. Esto es difícil, y va a seguir siéndolo un tiempo. Pero no tienes que hacerlo con los dientes apretados ni con una sonrisa que no sientes. Puedes hacerlo cansado. Puedes hacerlo con miedo. Puedes hacerlo llorando a ratos.
+There's no shortcut. This is hard, and it's going to stay hard for a while. But you don't have to do it with your jaw clenched or a smile you don't feel. You can do it tired. You can do it scared. You can do it crying now and then.
 
-No tienes que ser fuerte. Tienes que ser tú, y descansar cuando puedas.
+You don't have to be strong. You just have to be you, and rest when you can.
 
-Y no estás solo en el camino. Si este rato te ha acompañado, el viernes vuelvo con una carta para ti.
+And you're not alone on this road. If this kept you company, I'll be back on Friday with a letter for you.
 
-Y si alguna vez quieres y puedes apoyar este canal, tienes un enlace en la descripción. Si no, que estés aquí ya es mucho.
+And if you ever want to, and you're able to, support this channel, there's a link in the description. If not, just being here means a lot.
 
 ## Aviso (voz, final)
 
-Este canal ofrece acompañamiento emocional y no sustituye la ayuda de profesionales. Si estás pasando por un momento muy difícil, en la descripción tienes teléfonos de ayuda gratuitos.
+This channel offers emotional support and isn't a substitute for professional care. If you're going through a really hard time, you can call or text 988, any time. The numbers are in the description.
 
 ## Notas de voz, música e imágenes
 
-- Voz cálida, más lenta en "No lo son" y en la frase final.
-- Imágenes: pasillo de hospital con luz de tarde; un móvil con un mensaje de ánimo; manos sujetando una taza; un banco en un parque.
+- Voz cálida, más lenta en "They're not." y en la frase final.
+- Imágenes: pasillo de hospital con luz de tarde; un móvil con un mensaje de ánimo; manos sujetando una taza; un coche en un parking de hospital; un banco en un parque.
 - Música: cuerdas suaves, sin letra.
 
 ## Títulos y miniaturas (propuesta)
 
-- No tienes que ser fuerte
-- "Tienes que ser fuerte": lo que nadie le dice a quien cuida
-- Cuidar cuando ya no te quedan fuerzas
-- Miniatura A: taza entre dos manos, luz cálida · texto "No tienes que ser fuerte"
-- Miniatura B: pasillo de hospital vacío · texto "¿Y si no puedo?"
+- You Don't Have to Be Strong
+- "Stay Strong": What Nobody Tells Caregivers
+- Caregiving When You Have Nothing Left
+- Miniatura A: taza entre dos manos, luz cálida · texto "You don't have to be strong"
+- Miniatura B: pasillo de hospital vacío · texto "What if I can't?"
 
 ## Revisión
 
