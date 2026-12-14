@@ -10,7 +10,7 @@ Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados:
 
 ## 1 · Monday, Jan 4 · L01 Estoicismo
 
-*El guion en inglés lo está preparando el hilo de automatización del vídeo 1: revisar título y capítulos cuando esté.*
+*Guion en inglés en la PR #2 (hilo de automatización del vídeo 1). Capítulos provisionales a 2,5 palabras por segundo: ajustar con la duración real de la voz.*
 
 **Title:** You're Not Tired of Caregiving. You're Fighting on Three Fronts.
 **A/B alternative:** Caring for a Loved One: What's in Your Control (and What Isn't)
@@ -20,11 +20,11 @@ Hora de programación: 7 p. m. hora del Este (ET). Los capítulos son estimados:
 When you're caring for someone, the hits come from three places at once: other people, your circumstances, and the voice in your own head. In this video we pull those three threads apart, with an idea from the Stoic philosopher Epictetus, so you can see what you're allowed to set down.
 
 00:00 Three hits in one day
-00:48 What's up to you (and what isn't)
-01:41 The first thread: other people
-03:08 The second thread: circumstances
+00:45 What's up to you (and what isn't)
+01:38 The first thread: other people
+03:05 The second thread: circumstances
 04:10 A pause
-04:33 The third thread: you
+04:34 The third thread: you
 06:00 Let go of what isn't yours
 
 Source: Epictetus, *Enchiridion*, chapter 1.
